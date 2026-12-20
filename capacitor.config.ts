@@ -22,6 +22,11 @@ const config: CapacitorConfig = {
     cleartext: false,
   },
   plugins: {
+    // Notificaciones con la app en primer plano: también se muestran
+    // (iOS: banner + centro de notificaciones; Android: "alert").
+    PushNotifications: {
+      presentationOptions: ["badge", "sound", "banner", "list", "alert"],
+    },
     // Con shell de URL remota, el splash debe persistir hasta que la página
     // pinte; el fondo iguala resources/splash.png para que el splash de
     // sistema (Android 12+) y el del plugin sean una sola superficie.

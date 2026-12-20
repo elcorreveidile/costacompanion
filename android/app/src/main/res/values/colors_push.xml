@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Color de acento de las notificaciones (verde de marca). -->
+    <color name="cc_verde">#2C4A3B</color>
+</resources>

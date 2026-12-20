@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { suscribirseAPush } from "@/lib/push/actions";
+import { esNativo, estadoPermisoNativo, registrarPushNativo } from "@/lib/push/nativo";
 
 type Estado = "inicial" | "activando" | "activadas" | "error";
 
@@ -27,6 +28,15 @@ export function ActivarPush({
   const [estado, setEstado] = useState<Estado>("inicial");
 
   useEffect(() => {
+    // App nativa: el estado sale del permiso del sistema.
+    if (esNativo()) {
+      estadoPermisoNativo()
+        .then((e) => {
+          if (e === "concedido") setEstado("activadas");
+        })
+        .catch(() => undefined);
+      return;
+    }
     // Ya suscrito en este navegador ⇒ mostrar como activadas.
     if (
       typeof window === "undefined" ||
@@ -45,6 +55,13 @@ export function ActivarPush({
 
   async function activar() {
     setEstado("activando");
+    // App nativa (Android/iOS): permiso del sistema + token FCM. Los
+    // WebView no soportan web push, así que aquí nunca se usa VAPID.
+    if (esNativo()) {
+      const ok = await registrarPushNativo({ pedirPermiso: true }).catch(() => false);
+      setEstado(ok ? "activadas" : "error");
+      return;
+    }
     try {
       const clave = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
       if (!clave || !("serviceWorker" in navigator) || !("PushManager" in window)) {

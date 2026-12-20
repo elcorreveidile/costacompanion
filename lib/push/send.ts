@@ -5,13 +5,14 @@ import { and, eq, isNull } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { pushSubscriptions } from "@/lib/db/schema";
 import type { PushPayload } from "@/lib/push/strings";
+import { enviarFcm, fcmConfigurado } from "@/lib/push/fcm";
 
 /**
  * Envío web push (VAPID) a todas las suscripciones activas de un perfil.
  * Best-effort: nunca lanza; los fallos transitorios se registran y una
  * suscripción muerta (404/410 del push service) se revoca en BD.
- * En Etapa 9 la plataforma 'fcm' (shell nativo) se enviará vía FCM; aquí solo
- * se tocan las filas con claves p256dh/auth (plataforma 'web').
+ * Dos canales: plataforma 'web' (VAPID) y plataforma 'fcm' (app nativa
+ * Android/iOS, lib/push/fcm.ts). Cada uno es no-op si no está configurado.
  */
 
 let configurado = false;
@@ -35,27 +36,46 @@ export async function enviarPushAPerfil(
   profileId: string,
   payload: PushPayload
 ): Promise<number> {
-  if (!asegurarVapid()) return 0;
+  const webOk = asegurarVapid();
+  const fcmOk = fcmConfigurado();
+  if (!webOk && !fcmOk) return 0;
 
   const subs = await db
     .select({
       id: pushSubscriptions.id,
+      plataforma: pushSubscriptions.plataforma,
       endpoint: pushSubscriptions.endpoint,
       p256dh: pushSubscriptions.p256dh,
       auth: pushSubscriptions.auth,
+      tokenFcm: pushSubscriptions.tokenFcm,
     })
     .from(pushSubscriptions)
     .where(
       and(
         eq(pushSubscriptions.profileId, profileId),
-        isNull(pushSubscriptions.revocadaAt),
-        eq(pushSubscriptions.plataforma, "web")
+        isNull(pushSubscriptions.revocadaAt)
       )
     );
 
+  const revocar = (id: string) =>
+    db
+      .update(pushSubscriptions)
+      .set({ revocadaAt: new Date() })
+      .where(eq(pushSubscriptions.id, id));
+
   let enviados = 0;
   for (const s of subs) {
-    if (!s.p256dh || !s.auth) continue;
+    // ── App nativa (Android/iOS) vía FCM ──
+    if (s.plataforma === "fcm") {
+      if (!fcmOk || !s.tokenFcm) continue;
+      const r = await enviarFcm(s.tokenFcm, payload);
+      if (r === "ok") enviados++;
+      else if (r === "token_invalido") await revocar(s.id);
+      continue;
+    }
+
+    // ── Navegador vía web push (VAPID) ──
+    if (!webOk || !s.p256dh || !s.auth) continue;
     try {
       await webpush.sendNotification(
         { endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } },
@@ -66,10 +86,7 @@ export async function enviarPushAPerfil(
       const status = (e as { statusCode?: number }).statusCode;
       if (status === 404 || status === 410) {
         // Suscripción muerta: el navegador ya no la reconoce ⇒ revocar.
-        await db
-          .update(pushSubscriptions)
-          .set({ revocadaAt: new Date() })
-          .where(eq(pushSubscriptions.id, s.id));
+        await revocar(s.id);
       } else {
         console.error(`web-push fallo (${status ?? "sin estado"}):`, e);
       }

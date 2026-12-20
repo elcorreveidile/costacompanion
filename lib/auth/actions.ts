@@ -9,6 +9,7 @@ import { db } from "@/lib/db";
 import { profiles } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
 import { permitir, permitirPorIp } from "@/lib/seguridad/rateLimit";
+import { revocarDispositivoActual } from "@/lib/push/actions";
 
 type IdiomaPreferido = "es" | "en" | "fr" | "de" | "nl" | "ru" | "uk";
 const IDIOMAS_VALIDOS: IdiomaPreferido[] = ["es", "en", "fr", "de", "nl", "ru", "uk"];
@@ -91,6 +92,8 @@ export async function signInWithGoogle(formData: FormData): Promise<void> {
 
 /** Cierra la sesión y redirige al inicio. */
 export async function signOut(): Promise<void> {
+  // App nativa: el dispositivo deja de recibir avisos de esta cuenta.
+  await revocarDispositivoActual();
   await authSignOut({ redirectTo: "/" });
 }
 
