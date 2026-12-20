@@ -1,4 +1,4 @@
-import { eq, like } from "drizzle-orm";
+import { and, eq, like, ne } from "drizzle-orm";
 import { db } from "./index";
 import { profiles, rateLimits } from "./schema";
 
@@ -31,7 +31,7 @@ async function main() {
   const [ocupado] = await db
     .select({ id: profiles.id, rol: profiles.rol, creado: profiles.createdAt })
     .from(profiles)
-    .where(eq(profiles.email, nuevo))
+    .where(and(eq(profiles.email, nuevo), ne(profiles.id, perfil.id)))
     .limit(1);
   if (ocupado) {
     console.error(
