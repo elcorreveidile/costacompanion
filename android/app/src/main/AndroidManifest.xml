@@ -20,6 +20,17 @@
             </intent-filter>
         </activity>
 
+        <!-- Push (FCM): icono, color y canal por defecto de las notificaciones. -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_stat_avisos" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/cc_verde" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="avisos" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -32,4 +43,6 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 13+: permiso de notificaciones (se pide al pulsar «Activar notificaciones»). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 </manifest>

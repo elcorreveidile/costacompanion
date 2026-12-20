@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { CapacitorPushBridge } from "@/components/push/CapacitorPushBridge";
+import { getSessionUser } from "@/lib/auth/session";
 import { getLocale } from "@/lib/i18n/server";
 import { htmlLang, alternatesFor, isLocale, type Locale } from "@/lib/i18n/config";
 
@@ -69,6 +70,8 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const locale = await getLocale();
+  // Solo el id: el puente nativo re-registra el dispositivo al cambiar de usuario.
+  const sessionUser = await getSessionUser();
   return (
     <html lang={htmlLang[locale]}>
       <head>
@@ -80,7 +83,7 @@ export default async function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-(--bone) text-(--ink) font-sans antialiased flex flex-col">
-        <CapacitorPushBridge />
+        <CapacitorPushBridge userId={sessionUser?.id ?? null} />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

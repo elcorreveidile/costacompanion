@@ -64,9 +64,11 @@ La app nativa **NO empaqueta la web**: es un WebView de Capacitor que carga la U
 
 ## 4. POR HACER (orden recomendado)
 
-### 4.1 Push nativo vía FCM (punto 4 aplazado de la sesión)
-- `components/push/CapacitorPushBridge.tsx` ya registra tokens FCM en nativo (`Capacitor.isNativePlatform()` guard; import dinámico; POST a `lib/push/actions`).
-- **Falta**: proyecto Firebase → `google-services.json` (Android) + `GoogleService-Info.plist` (iOS), credenciales de servidor FCM (OAuth2 service account), e implementar el envío en `lib/push/send.ts` para `plataforma='fcm'` (hoy solo envía por web-push VAPID). El fichero ya documenta «Etapa 9».
+### 4.1 Push nativo vía FCM — CÓDIGO HECHO, falta configuración
+- **Servidor**: `lib/push/fcm.ts` (HTTP v1, JWT RS256 con la cuenta de servicio, sin dependencias) + `lib/push/fcmCore.ts` (partes puras, tests en `tests/fcm.test.ts`). `lib/push/send.ts` envía por web push o FCM según `plataforma`; tokens muertos se revocan. Variable: `FIREBASE_SERVICE_ACCOUNT`.
+- **Cliente**: `lib/push/nativo.ts`. El permiso se pide SOLO con el botón «Activar notificaciones» (`ActivarPush`). `CapacitorPushBridge` re-registra en silencio al cambiar de usuario si el permiso ya estaba concedido, y navega a `data.url` al pulsar una notificación. Al cerrar sesión se revoca el token del dispositivo (cookie `cc_fcm`).
+- **Android**: canal `avisos` (prioridad alta), icono `ic_stat_avisos`, permiso `POST_NOTIFICATIONS`. Falta `android/app/google-services.json`.
+- **iOS**: `AppDelegate.swift` pasa el token APNs a Firebase y entrega el token FCM a Capacitor (compila sin Firebase gracias a `#if canImport`). `App.entitlements` con `aps-environment`. Falta: añadir en Xcode el paquete `firebase-ios-sdk` (FirebaseCore + FirebaseMessaging) al target App, `GoogleService-Info.plist` en el target, y subir la clave APNs (.p8) a Firebase.
 
 ### 4.2 OAuth dentro del WebView (riesgo alto — probar en dispositivo)
 - Google bloquea logins en WebViews (`disallowed_useragent`). Con `server.url` sobre HTTPS suele mitigarse, pero hay que probarlo en Android/iOS reales.
