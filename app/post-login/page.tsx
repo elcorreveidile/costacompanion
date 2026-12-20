@@ -12,6 +12,8 @@ const DESTINOS: Record<string, string> = {
   acompanante: "/acompanante",
   anunciante: "/anunciante",
   superadmin: "/admin",
+  // Superadmin con el segundo factor pendiente.
+  superadmin_2fa: "/auth/2fa",
 };
 
 export default async function PostLoginPage() {

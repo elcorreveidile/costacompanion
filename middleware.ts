@@ -1,6 +1,7 @@
 import NextAuth from "next-auth";
 import { NextResponse } from "next/server";
-import authConfig from "@/auth.config";
+import authConfig, { ROL_SUPERADMIN_PENDIENTE_2FA } from "@/auth.config";
+import { construirCsp } from "@/lib/seguridad/csp";
 import {
   defaultLocale,
   prefixedLocales,
@@ -68,6 +69,14 @@ export default auth((req) => {
       url.searchParams.set("redirect", path);
       return NextResponse.redirect(url);
     }
+    // Superadmin sin segundo factor verificado ⇒ a verificarlo (o darlo de alta).
+    if (user.rol === ROL_SUPERADMIN_PENDIENTE_2FA) {
+      const url = nextUrl.clone();
+      url.pathname = localePath(locale, "/auth/2fa");
+      url.search = "";
+      if (matchesPrefix(path, "/admin")) url.searchParams.set("redirect", path);
+      return NextResponse.redirect(url);
+    }
     for (const [rol, route] of Object.entries(ROLE_ROUTES)) {
       if (matchesPrefix(path, route) && user.rol !== rol) {
         const url = nextUrl.clone();
@@ -83,12 +92,23 @@ export default auth((req) => {
   // Ruta sin prefijo de idioma, para construir canonical + hreflang en el layout.
   requestHeaders.set("x-pathname", path);
 
+  // CSP con nonce por petición. Next lee la cabecera de la PETICIÓN para poner
+  // el nonce a sus propios <script>; la de la RESPUESTA es la que aplica el navegador.
+  const nonce = btoa(crypto.randomUUID());
+  const csp = construirCsp(nonce, process.env.NODE_ENV !== "production");
+  requestHeaders.set("x-nonce", nonce);
+  requestHeaders.set("Content-Security-Policy", csp);
+
+  let res: NextResponse;
   if (path !== pathname) {
     const url = nextUrl.clone();
     url.pathname = path;
-    return NextResponse.rewrite(url, { request: { headers: requestHeaders } });
+    res = NextResponse.rewrite(url, { request: { headers: requestHeaders } });
+  } else {
+    res = NextResponse.next({ request: { headers: requestHeaders } });
   }
-  return NextResponse.next({ request: { headers: requestHeaders } });
+  res.headers.set("Content-Security-Policy", csp);
+  return res;
 });
 
 export const config = {

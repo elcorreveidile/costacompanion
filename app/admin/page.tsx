@@ -72,6 +72,13 @@ export default async function AdminDashboard() {
               {t.shared.verPerfil}
             </Link>
 
+            <Link
+              href={localePath(locale, "/admin/seguridad")}
+              className="inline-flex items-center justify-center px-6 py-3 bg-(--bone-2) border border-(--line) hover:opacity-70 text-(--ink) font-medium rounded-md transition-opacity duration-200"
+            >
+              Verificación en dos pasos
+            </Link>
+
             <form action={signOut}>
               <button
                 type="submit"

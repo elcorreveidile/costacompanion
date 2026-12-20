@@ -13,6 +13,7 @@
     "db:seed:users": "tsx lib/db/seed-usuarios.ts",
     "db:seed:tarifas": "tsx lib/db/seed-tarifas.ts",
     "db:studio": "drizzle-kit studio",
+    "admin:reset-2fa": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --import tsx lib/db/reset-2fa.ts",
     "icons": "node scripts/gen-icons.mjs",
     "cap:sync": "cap sync"
   },
@@ -35,6 +36,7 @@
     "next-auth": "^5.0.0-beta.32",
     "nodemailer": "^10.6.8",
     "pg": "^8.23.0",
+    "qrcode": "^1.5.4",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "recharts": "^3.10.1",
@@ -49,6 +51,7 @@
     "@types/node": "^20",
     "@types/nodemailer": "^8.0.1",
     "@types/pg": "^8.23.1",
+    "@types/qrcode": "^1.5.6",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/web-push": "^3.6.4",

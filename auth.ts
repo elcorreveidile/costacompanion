@@ -16,6 +16,7 @@ import {
 import { MAIL_FROM } from "@/lib/mailer";
 import { emailMagicLink } from "@/lib/email";
 import { permitir, permitirPorIp } from "@/lib/seguridad/rateLimit";
+import { verificarSegundoFactor } from "@/lib/seguridad/dosFactores";
 
 /**
  * Motor de Auth.js completo (runtime Node): adaptador Drizzle + providers.
@@ -27,7 +28,7 @@ const BLOQUEO_MIN = 15;
 /** Cada cuánto se revalida el rol del token contra la BD (rol cambiado / cuenta borrada). */
 const REVALIDAR_ROL_MS = 5 * 60_000;
 
-export const { handlers, auth, signIn, signOut } = NextAuth({
+export const { handlers, auth, signIn, signOut, unstable_update } = NextAuth({
   ...authConfig,
   adapter: DrizzleAdapter(db, {
     usersTable: profiles,
@@ -41,7 +42,17 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     // Versión Node del jwt: si el login por magic link no trajo el rol en el
     // objeto `user`, lo busca en la BD (aquí sí se puede; corre en el handler,
     // no en el edge). El middleware sigue usando la versión de auth.config.ts.
-    async jwt({ token, user }) {
+    async jwt({ token, user, trigger, session }) {
+      // Segundo factor del superadmin: llega por update() (servidor o cliente).
+      // NUNCA se confía en un flag: se verifica aquí el código contra la BD.
+      if (trigger === "update") {
+        const codigo = (session as { codigo2fa?: unknown } | undefined)?.codigo2fa;
+        const uid = (token.uid as string | undefined) ?? token.sub;
+        if (typeof codigo === "string" && uid && token.rol === "superadmin") {
+          if (await verificarSegundoFactor(uid, codigo)) token.mfaAt = Date.now();
+        }
+        return token;
+      }
       if (user) {
         token.uid = user.id;
         token.rol = user.rol;
@@ -54,6 +65,8 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
           token.rol = rows[0]?.rol;
         }
         token.rolAt = Date.now();
+        // Login nuevo ⇒ el segundo factor se vuelve a pedir.
+        delete token.mfaAt;
         return token;
       }
       // Revalidación periódica: un cambio de rol (o el borrado del perfil) se
