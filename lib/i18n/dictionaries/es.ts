@@ -804,6 +804,8 @@ const es = {
       cardPeticionesDesc: "Peticiones de clientes sin asignar: revisa y acepta las que quieras realizar.",
       cardMensajesTitulo: "Mis mensajes",
       cardMensajesDesc: "Chat directo con tus clientes para coordinar detalles.",
+      cardFormacionTitulo: "Formación",
+      cardFormacionDesc: "Curso de acompañante: unidades, glosario en tus idiomas, sesión en vivo y certificado.",
       badgeMensajes: "Mensajes sin leer",
       badgePeticiones: "Peticiones sin asignar",
       suscripcionTitulo: "Tu suscripción",

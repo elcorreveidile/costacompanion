@@ -167,6 +167,17 @@ export default async function AcompananteDashboard() {
       ),
       color: 'var(--green-deep)',
     },
+    {
+      href: '/acompanante/formacion',
+      title: t.dashboard.cardFormacionTitulo,
+      description: t.dashboard.cardFormacionDesc,
+      icon: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="white" strokeWidth={1.8}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m-6.5-9.4V16c0 1.1 2.9 3 6.5 3s6.5-1.9 6.5-3v-5.4" />
+        </svg>
+      ),
+      color: 'var(--terra)',
+    },
   ];
 
   return (

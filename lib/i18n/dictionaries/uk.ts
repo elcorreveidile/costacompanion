@@ -803,6 +803,8 @@ const uk: Dictionary = {
       cardPeticionesDesc: "Неназначені запити клієнтів: переглядайте та приймайте ті, які хочете виконати.",
       cardMensajesTitulo: "Мої повідомлення",
       cardMensajesDesc: "Прямий чат з клієнтами для узгодження деталей.",
+      cardFormacionTitulo: "Навчання",
+      cardFormacionDesc: "Курс супровідника: модулі, глосарій вашими мовами, заняття наживо та сертифікат.",
       badgeMensajes: "Непрочитані повідомлення",
       badgePeticiones: "Непризначені запити",
       suscripcionTitulo: "Ваша підписка",

@@ -173,6 +173,23 @@ export default async function AdminDashboard() {
           </Link>
 
           <Link
+            href={localePath(locale, "/admin/formacion")}
+            className="group rounded-xl border p-6 shadow-sm transition-opacity hover:opacity-80"
+            style={{ background: 'var(--bone-2)', borderColor: 'var(--line)' }}
+          >
+            <div
+              className="w-10 h-10 rounded-lg flex items-center justify-center mb-4"
+              style={{ background: 'var(--green)' }}
+            >
+              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="white" strokeWidth={1.8}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m-6.5-9.4V16c0 1.1 2.9 3 6.5 3s6.5-1.9 6.5-3v-5.4" />
+              </svg>
+            </div>
+            <h3 className="font-display text-lg font-medium text-(--green) mb-1">Formación</h3>
+            <p className="text-sm text-(--ink)/60">Curso de acompañantes: alumnos, formadores y contenido.</p>
+          </Link>
+
+          <Link
             href={localePath(locale, "/admin/tarifas")}
             className="group rounded-xl border p-6 shadow-sm transition-opacity hover:opacity-80"
             style={{ background: 'var(--bone-2)', borderColor: 'var(--line)' }}

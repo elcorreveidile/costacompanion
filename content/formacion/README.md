@@ -51,3 +51,11 @@ Borrador. Antes de publicar:
 - Revisión de contenido por Javier.
 - Revisión de los glosarios por hablantes nativos (`"revisado": false`).
 - Verificar los puntos de "Pendiente de verificar" de cada unidad.
+
+## En la app
+
+- Alumno (rol acompañante): `/acompanante/formacion`. Se inscribe solo al entrar. Lección, documentos, ejercicios, glosario (en sus idiomas, con columna propia para los demás), test por unidad (aprobado 8/10, repetible), evaluación final y certificado PDF.
+- Formador (acompañante marcado como formador, o superadmin): `/acompanante/formacion/formador`. Ve solucionarios, puntúa la sesión en vivo con la rúbrica y califica la evaluación final.
+- Superadmin: `/admin/formacion`. Inscribe, marca formadores, asigna formador a cada alumno y revisa el contenido completo.
+- Itinerario: 11 unidades aprobadas → sesión en vivo apta (≥16/24, sin 0 en fidelidad ni límites) → evaluación final → apto → certificado.
+- PDF con la marca Costa Companion en `pdf/`. Si cambias un documento o unos ejercicios, regenera con `npm run formacion:pdf` (necesita Playwright con Chromium).

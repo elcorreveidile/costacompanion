@@ -803,6 +803,8 @@ const fr: Dictionary = {
       cardPeticionesDesc: "Demandes de clients non assignées : examinez et acceptez celles que vous voulez réaliser.",
       cardMensajesTitulo: "Mes messages",
       cardMensajesDesc: "Chat direct avec vos clients pour coordonner les détails.",
+      cardFormacionTitulo: "Formation",
+      cardFormacionDesc: "Cours d'accompagnateur : unités, glossaire dans vos langues, séance en direct et certificat.",
       badgeMensajes: "Messages non lus",
       badgePeticiones: "Demandes non assignées",
       suscripcionTitulo: "Votre abonnement",

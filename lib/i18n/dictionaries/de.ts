@@ -803,6 +803,8 @@ const de: Dictionary = {
       cardPeticionesDesc: "Nicht zugewiesene Kundenanliegen: Prüfen und übernehmen Sie die, die Sie erledigen möchten.",
       cardMensajesTitulo: "Meine Nachrichten",
       cardMensajesDesc: "Direkter Chat mit Ihren Kunden zur Abstimmung von Details.",
+      cardFormacionTitulo: "Schulung",
+      cardFormacionDesc: "Begleiterkurs: Einheiten, Glossar in Ihren Sprachen, Live-Sitzung und Zertifikat.",
       badgeMensajes: "Ungelesene Nachrichten",
       badgePeticiones: "Nicht zugewiesene Anliegen",
       suscripcionTitulo: "Ihr Abonnement",

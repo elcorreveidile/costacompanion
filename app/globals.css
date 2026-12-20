@@ -32,3 +32,25 @@ body {
   font-family: "Plus Jakarta Sans", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
+
+/* Contenido del curso de formación (Markdown renderizado) */
+.curso-prose { color: var(--ink); line-height: 1.65; font-size: 0.97rem; overflow-wrap: anywhere; }
+.curso-prose h1 { font-family: var(--font-display); color: var(--green); font-size: 1.6rem; font-weight: 600; margin: 1.6em 0 0.6em; }
+.curso-prose h2 { font-family: var(--font-display); color: var(--green); font-size: 1.35rem; font-weight: 600; margin: 1.8em 0 0.6em; padding-bottom: 0.3em; border-bottom: 1px solid var(--line); }
+.curso-prose h3 { color: var(--green-deep); font-size: 1.08rem; font-weight: 600; margin: 1.4em 0 0.5em; }
+.curso-prose h4 { font-weight: 600; margin: 1.2em 0 0.4em; }
+.curso-prose p { margin: 0.7em 0; }
+.curso-prose ul, .curso-prose ol { margin: 0.6em 0 0.6em 1.4em; }
+.curso-prose ul { list-style: disc; }
+.curso-prose ol { list-style: decimal; }
+.curso-prose li { margin: 0.25em 0; }
+.curso-prose strong { font-weight: 600; }
+.curso-prose blockquote { border-left: 3px solid var(--terra); background: rgba(201,123,74,0.07); padding: 0.6em 1em; margin: 1em 0; border-radius: 0 8px 8px 0; }
+.curso-prose code { background: var(--bone-2); padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+.curso-prose pre { background: var(--bone-2); padding: 0.8em 1em; border-radius: 8px; overflow-x: auto; }
+.curso-prose pre code { background: none; padding: 0; }
+.curso-prose hr { border: 0; border-top: 1px solid var(--line); margin: 1.6em 0; }
+.curso-prose table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.92em; display: block; overflow-x: auto; }
+.curso-prose th, .curso-prose td { border: 1px solid var(--line); padding: 0.45em 0.6em; text-align: left; vertical-align: top; }
+.curso-prose th { background: var(--bone-2); font-weight: 600; }
+.curso-prose a { color: var(--terra); text-decoration: underline; }

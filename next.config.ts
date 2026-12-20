@@ -20,6 +20,14 @@ const nextConfig: NextConfig = {
     root: __dirname,
   },
   poweredByHeader: false,
+  // El curso de formación se lee del disco en tiempo de ejecución (markdown, JSON y PDF).
+  outputFileTracingIncludes: {
+    "/acompanante/formacion": ["./content/formacion/**/*"],
+    "/acompanante/formacion/**": ["./content/formacion/**/*"],
+    "/admin/formacion": ["./content/formacion/**/*"],
+    "/admin/formacion/**": ["./content/formacion/**/*"],
+    "/api/formacion/**": ["./content/formacion/**/*"],
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
