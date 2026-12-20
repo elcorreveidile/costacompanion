@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSessionUser } from "@/lib/auth/session";
-import { getConversaciones } from "@/lib/mensajes/actions";
+import { getConversaciones } from "@/lib/mensajes/queries";
 
 export async function GET() {
   const user = await getSessionUser();

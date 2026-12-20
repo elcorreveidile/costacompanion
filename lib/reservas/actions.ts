@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { and, eq } from "drizzle-orm";
+import { and, eq, gt, inArray, isNull } from "drizzle-orm";
 import { db } from "@/lib/db";
 import {
   reservas,
@@ -28,6 +28,10 @@ import {
 import { enviarPushAPerfil } from "@/lib/push/send";
 import { pushStrings } from "@/lib/push/strings";
 import { fechaHoraMadrid } from "@/lib/tiempo";
+import { permitir } from "@/lib/seguridad/rateLimit";
+
+const MODALIDADES: readonly string[] = ["presencial", "remoto", "ambos"];
+const TEXTO_MAX = 2000;
 
 function formatFecha(iso: string | Date) {
   return new Date(iso).toLocaleString("es-ES", {
@@ -65,13 +69,71 @@ export async function crearReserva(formData: FormData): Promise<void> {
   const user = await getSessionUser();
   if (!user) redirect("/auth/login");
 
-  const acompananteId = formData.get("acompanante_id") as string;
+  const acompananteId = ((formData.get("acompanante_id") as string | null) || "").trim();
   const servicioId = (formData.get("servicio_id") as string | null) || null;
   const disponibilidadId = (formData.get("disponibilidad_id") as string | null) || null;
-  const fechaHora = formData.get("fecha_hora") as string;
-  const modalidad = formData.get("modalidad") as Modalidad;
-  const zona = (formData.get("zona") as string | null) || null;
-  const detalleServicio = (formData.get("detalle_servicio") as string | null) || null;
+  const fechaHoraRaw = formData.get("fecha_hora") as string;
+  const modalidadRaw = formData.get("modalidad") as string;
+  const zona = ((formData.get("zona") as string | null) || "").slice(0, 200) || null;
+  const detalleServicio =
+    ((formData.get("detalle_servicio") as string | null) || "").slice(0, TEXTO_MAX) || null;
+
+  // ── Validación en servidor (antes no había ninguna) ──
+  const [acompValido] = acompananteId
+    ? await db
+        .select({ slug: acompanantes.slug, profileId: acompanantes.profileId })
+        .from(acompanantes)
+        .where(and(eq(acompanantes.id, acompananteId), eq(acompanantes.activo, true)))
+        .limit(1)
+    : [];
+  if (!acompValido) redirect("/directorio");
+  const volver = `/${acompValido.slug}/reservar`;
+  if (acompValido.profileId === user.id) redirect(volver);
+
+  if (!MODALIDADES.includes(modalidadRaw)) redirect(volver);
+  const modalidad = modalidadRaw as Modalidad;
+
+  let fechaHora = new Date(fechaHoraRaw);
+
+  if (servicioId) {
+    const [svc] = await db
+      .select({ id: servicios.id })
+      .from(servicios)
+      .where(
+        and(
+          eq(servicios.id, servicioId),
+          eq(servicios.acompananteId, acompananteId),
+          eq(servicios.activo, true)
+        )
+      )
+      .limit(1);
+    if (!svc) redirect(volver);
+  }
+
+  if (disponibilidadId) {
+    // La franja debe ser del acompañante, estar abierta y ser futura; la hora
+    // de la reserva es la de la franja (no la que mande el formulario).
+    const [franja] = await db
+      .select({ fechaHora: disponibilidad.fechaHora })
+      .from(disponibilidad)
+      .where(
+        and(
+          eq(disponibilidad.id, disponibilidadId),
+          eq(disponibilidad.acompananteId, acompananteId),
+          eq(disponibilidad.estado, "abierto"),
+          gt(disponibilidad.fechaHora, new Date())
+        )
+      )
+      .limit(1);
+    if (!franja) redirect(volver);
+    fechaHora = franja.fechaHora;
+  }
+
+  if (Number.isNaN(fechaHora.getTime()) || fechaHora.getTime() <= Date.now()) {
+    redirect(volver);
+  }
+
+  if (!(await permitir(`reserva:user:${user.id}`, 10, 60 * 60))) redirect(volver);
 
   const [nueva] = await db
     .insert(reservas)
@@ -80,7 +142,7 @@ export async function crearReserva(formData: FormData): Promise<void> {
       clienteId: user.id,
       servicioId,
       disponibilidadId,
-      fechaHora: new Date(fechaHora),
+      fechaHora,
       modalidad,
       zona,
       detalleServicio,
@@ -151,22 +213,27 @@ export async function cancelarReserva(formData: FormData): Promise<void> {
 
   const reservaId = formData.get("reserva_id") as string;
 
-  const [reserva] = await db
-    .select({ disponibilidadId: reservas.disponibilidadId })
-    .from(reservas)
-    .where(and(eq(reservas.id, reservaId), eq(reservas.clienteId, user.id)))
-    .limit(1);
-
-  await db
+  // Solo reservas ANTIGUAS (sin método de pago) y activas. Las gestiones se
+  // cancelan por cancelarReservaGestion, que aplica la política y reembolsa.
+  const canceladas = await db
     .update(reservas)
-    .set({ estado: "cancelada", canceladaAt: new Date() })
-    .where(and(eq(reservas.id, reservaId), eq(reservas.clienteId, user.id)));
+    .set({ estado: "cancelada", canceladaAt: new Date(), canceladaPor: "cliente" })
+    .where(
+      and(
+        eq(reservas.id, reservaId),
+        eq(reservas.clienteId, user.id),
+        isNull(reservas.metodoPago),
+        inArray(reservas.estado, ["pendiente", "confirmada"])
+      )
+    )
+    .returning({ disponibilidadId: reservas.disponibilidadId });
 
-  if (reserva?.disponibilidadId) {
+  const disponibilidadId = canceladas[0]?.disponibilidadId;
+  if (disponibilidadId) {
     await db
       .update(disponibilidad)
       .set({ estado: "abierto" })
-      .where(eq(disponibilidad.id, reserva.disponibilidadId));
+      .where(eq(disponibilidad.id, disponibilidadId));
   }
 
   revalidatePath("/cliente/reservas");
@@ -203,10 +270,24 @@ export async function confirmarReserva(formData: FormData): Promise<void> {
     .where(and(eq(reservas.id, reservaId), eq(reservas.acompananteId, acompananteId)))
     .limit(1);
 
-  await db
+  // Solo pendientes y sin cobro con tarjeta pendiente: una gestión con tarjeta
+  // se confirma SOLO por el webhook de Stripe al pagarse.
+  const confirmadas = await db
     .update(reservas)
     .set({ estado: "confirmada" })
-    .where(and(eq(reservas.id, reservaId), eq(reservas.acompananteId, acompananteId)));
+    .where(
+      and(
+        eq(reservas.id, reservaId),
+        eq(reservas.acompananteId, acompananteId),
+        eq(reservas.estado, "pendiente"),
+        inArray(reservas.estadoPago, ["no_aplica", "pendiente_cobro"])
+      )
+    )
+    .returning({ id: reservas.id });
+  if (confirmadas.length === 0) {
+    revalidatePath("/acompanante/reservas");
+    return;
+  }
 
   // Gestión remota sin enlace ⇒ sala Jitsi autogenerada (no-op en legacy/presencial).
   await asignarEnlaceSiRemota(reservaId);
@@ -284,19 +365,35 @@ export async function rechazarReserva(formData: FormData): Promise<void> {
     .where(and(eq(reservas.id, reservaId), eq(reservas.acompananteId, acompananteId)))
     .limit(1);
 
-  await db
+  // Transición condicional ANTES de reembolsar: solo pendientes/confirmadas
+  // (nunca completadas o ya canceladas) y una sola vez.
+  const rechazadas = await db
     .update(reservas)
     .set({ estado: "rechazada", canceladaPor: "acompanante" })
-    .where(and(eq(reservas.id, reservaId), eq(reservas.acompananteId, acompananteId)));
+    .where(
+      and(
+        eq(reservas.id, reservaId),
+        eq(reservas.acompananteId, acompananteId),
+        inArray(reservas.estado, ["pendiente", "confirmada"])
+      )
+    )
+    .returning({ id: reservas.id });
+  if (rechazadas.length === 0) {
+    revalidatePath("/acompanante/reservas");
+    return;
+  }
 
   // Gestión ya pagada ⇒ reembolso íntegro automático. Si el reembolso falla,
   // la reserva queda «pagada» para la cola de /admin/reservas.
   if (reserva?.estadoPago === "pagada" && reserva.paymentIntentId) {
     try {
-      const refund = await getStripe().refunds.create({
-        payment_intent: reserva.paymentIntentId,
-        amount: reserva.precioTotalCents ?? 0,
-      });
+      const refund = await getStripe().refunds.create(
+        {
+          payment_intent: reserva.paymentIntentId,
+          amount: reserva.precioTotalCents ?? 0,
+        },
+        { idempotencyKey: `rechazo-${reservaId}` }
+      );
       await db
         .update(reservas)
         .set({
@@ -304,7 +401,7 @@ export async function rechazarReserva(formData: FormData): Promise<void> {
           reembolsoCents: reserva.precioTotalCents ?? 0,
           stripeRefundId: refund.id,
         })
-        .where(eq(reservas.id, reservaId));
+        .where(and(eq(reservas.id, reservaId), eq(reservas.estadoPago, "pagada")));
     } catch (e) {
       console.error("rechazarReserva: reembolso fallido:", e);
     }

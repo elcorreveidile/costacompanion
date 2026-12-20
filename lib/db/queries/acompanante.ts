@@ -44,6 +44,22 @@ export async function getMiAcompananteId(
   return row?.id ?? null;
 }
 
+/**
+ * Como getMiAcompananteId, pero solo si la ficha está ACTIVA. Úsalo para el
+ * acceso a datos sensibles de clientes (documentos de citación): un
+ * acompañante desactivado por el admin pierde ese acceso de inmediato.
+ */
+export async function getMiAcompananteIdActivo(
+  profileId: string
+): Promise<string | null> {
+  const [row] = await db
+    .select({ id: acompanantes.id })
+    .from(acompanantes)
+    .where(and(eq(acompanantes.profileId, profileId), eq(acompanantes.activo, true)))
+    .limit(1);
+  return row?.id ?? null;
+}
+
 function mapServicio(r: typeof tServicios.$inferSelect): Servicio {
   return {
     id: r.id,

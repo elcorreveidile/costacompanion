@@ -133,6 +133,7 @@ const fr: Dictionary = {
       generico: "Une erreur s’est produite. Veuillez réessayer.",
       invalid_email: "Veuillez saisir un email valide.",
       send_failed: "Impossible d’envoyer le lien. Veuillez réessayer.",
+      demasiados: "Trop de tentatives. Patientez quelques minutes puis réessayez.",
       invalid_token: "Le lien a expiré ou n’est pas valide. Demandez-en un nouveau.",
       no_user: "Nous n’avons pas pu vérifier votre identité. Veuillez réessayer.",
       no_profile: "Profil introuvable. Contactez le support.",

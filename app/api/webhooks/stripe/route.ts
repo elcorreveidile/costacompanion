@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import type Stripe from 'stripe';
-import { and, eq } from 'drizzle-orm';
+import { and, eq, inArray } from 'drizzle-orm';
 import { getStripe, mapStripeStatus } from '@/lib/stripe';
 import { db } from '@/lib/db';
 import { acompanantes, anunciantes, profiles, reservas } from '@/lib/db/schema';
@@ -68,7 +68,8 @@ export async function POST(request: NextRequest) {
 
       // ── Gestiones (pago puntual) ────────────────────────────────────────────
 
-      case 'checkout.session.completed': {
+      case 'checkout.session.completed':
+      case 'checkout.session.async_payment_succeeded': {
         eventoReserva = true;
         const session = event.data.object as Stripe.Checkout.Session;
         if (session.metadata?.tipo === 'reserva_gestion') {
@@ -77,7 +78,8 @@ export async function POST(request: NextRequest) {
         break;
       }
 
-      case 'checkout.session.expired': {
+      case 'checkout.session.expired':
+      case 'checkout.session.async_payment_failed': {
         eventoReserva = true;
         const session = event.data.object as Stripe.Checkout.Session;
         if (session.metadata?.tipo === 'reserva_gestion') {
@@ -111,14 +113,21 @@ export async function POST(request: NextRequest) {
 // ── Gestiones ─────────────────────────────────────────────────────────────────
 
 /**
- * checkout.session.completed: la gestión pasa a confirmada/pagada.
- * Idempotencia: UPDATE condicional a estadoPago='pendiente_pago'; si 0 filas,
- * el evento ya se procesó (o la reserva se canceló mientras pagaba ⇒ dinero
- * de vuelta automáticamente).
+ * checkout.session.completed / async_payment_succeeded: la gestión pasa a
+ * confirmada/pagada.
+ *
+ *  - Solo con payment_status='paid': con métodos de pago diferidos (SEPA…)
+ *    `completed` llega con 'unpaid' y el cobro real se confirma después con
+ *    `checkout.session.async_payment_succeeded`.
+ *  - Idempotencia: UPDATE condicional a estadoPago='pendiente_pago'.
+ *  - Si 0 filas: o es un REINTENTO del mismo pago (mismo payment intent ya
+ *    guardado ⇒ nada que hacer), o es un pago que no corresponde (reserva
+ *    cancelada mientras pagaba, o segunda sesión pagada) ⇒ se devuelve.
  */
 async function confirmarReservaPagada(session: Stripe.Checkout.Session): Promise<void> {
   const reservaId = session.metadata?.reserva_id;
   if (!reservaId) return;
+  if (session.payment_status !== 'paid') return; // pago diferido aún no cobrado
 
   const pi =
     typeof session.payment_intent === 'string'
@@ -133,19 +142,35 @@ async function confirmarReservaPagada(session: Stripe.Checkout.Session): Promise
       stripePaymentIntentId: pi,
       stripeCheckoutSessionId: session.id,
     })
-    .where(and(eq(reservas.id, reservaId), eq(reservas.estadoPago, 'pendiente_pago')))
+    .where(
+      and(
+        eq(reservas.id, reservaId),
+        eq(reservas.estadoPago, 'pendiente_pago'),
+        // Una reserva cancelada nunca se «resucita» por un pago tardío.
+        inArray(reservas.estado, ['pendiente', 'confirmada'])
+      )
+    )
     .returning({ id: reservas.id });
 
   if (actualizadas.length === 0) {
-    // Ya procesada antes (reintento) ⇒ nada que hacer.
-    // ¿O pagó una reserva que se canceló mientras tanto? ⇒ devolver el dinero.
-    if (session.payment_status === 'paid' && pi) {
-      try {
-        await getStripe().refunds.create({ payment_intent: pi });
-        console.error(`Reserva ${reservaId} se pagó tras cancelarse: reembolsada en automatico (${pi})`);
-      } catch (e) {
-        console.error(`CRÍTICO: reserva ${reservaId} pagada tras cancelarse y reembolso fallido (${pi})`, e);
-      }
+    const [actual] = await db
+      .select({ pi: reservas.stripePaymentIntentId })
+      .from(reservas)
+      .where(eq(reservas.id, reservaId))
+      .limit(1);
+    // Reintento del mismo evento: este pago YA es el de la reserva ⇒ nada.
+    if (!pi || actual?.pi === pi) return;
+    // Pago que no corresponde ⇒ devolverlo. La idempotency key evita un
+    // segundo reembolso si Stripe reenvía el evento.
+    try {
+      await getStripe().refunds.create(
+        { payment_intent: pi },
+        { idempotencyKey: `refund-huerfano-${pi}` }
+      );
+      console.error(`Reserva ${reservaId}: pago no aplicable reembolsado en automático (${pi})`);
+    } catch (e) {
+      console.error(`CRÍTICO: reserva ${reservaId}: pago no aplicable y reembolso fallido (${pi})`, e);
+      throw e; // 500 ⇒ Stripe reintenta
     }
     return;
   }
@@ -198,8 +223,10 @@ async function confirmarReservaPagada(session: Stripe.Checkout.Session): Promise
 }
 
 /**
- * checkout.session.expired: el cliente no pagó a tiempo ⇒ cancelada/no_aplica
- * y la franja queda libre. Idempotente por el mismo mecanismo.
+ * checkout.session.expired / async_payment_failed: el cliente no pagó ⇒
+ * cancelada/no_aplica. SOLO si la sesión es la vigente de la reserva: al
+ * pulsar «Pagar» otra vez, la sesión anterior se expira y su evento no debe
+ * cancelar la reserva que se está pagando con la nueva.
  */
 async function cancelarReservaExpirada(session: Stripe.Checkout.Session): Promise<void> {
   const reservaId = session.metadata?.reserva_id;
@@ -214,7 +241,13 @@ async function cancelarReservaExpirada(session: Stripe.Checkout.Session): Promis
       canceladaMotivo: 'expirada_pago',
       canceladaAt: new Date(),
     })
-    .where(and(eq(reservas.id, reservaId), eq(reservas.estadoPago, 'pendiente_pago')));
+    .where(
+      and(
+        eq(reservas.id, reservaId),
+        eq(reservas.estadoPago, 'pendiente_pago'),
+        eq(reservas.stripeCheckoutSessionId, session.id)
+      )
+    );
 }
 
 /**

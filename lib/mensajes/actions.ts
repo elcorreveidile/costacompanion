@@ -2,15 +2,77 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { and, asc, desc, eq, inArray, or } from "drizzle-orm";
-import { alias } from "drizzle-orm/pg-core";
+import { and, eq, or } from "drizzle-orm";
 import { db } from "@/lib/db";
-import { mensajes, profiles, acompanantes } from "@/lib/db/schema";
+import {
+  mensajes,
+  profiles,
+  acompanantes,
+  reservas,
+  solicitudes,
+} from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
 import { notificarNuevoMensaje } from "@/lib/email";
 import { enviarPushAPerfil } from "@/lib/push/send";
 import { pushStrings } from "@/lib/push/strings";
 import { isLocale } from "@/lib/i18n/config";
+import { permitir } from "@/lib/seguridad/rateLimit";
+
+/** Hay al menos un mensaje entre ambos (en cualquier sentido). */
+async function existeConversacion(a: string, b: string): Promise<boolean> {
+  const [m] = await db
+    .select({ id: mensajes.id })
+    .from(mensajes)
+    .where(
+      or(
+        and(eq(mensajes.emisorId, a), eq(mensajes.receptorId, b)),
+        and(eq(mensajes.emisorId, b), eq(mensajes.receptorId, a))
+      )
+    )
+    .limit(1);
+  return !!m;
+}
+
+/** Profile del acompañante de una reserva/solicitud (o null). */
+async function profileDeAcompanante(acompananteId: string | null): Promise<string | null> {
+  if (!acompananteId) return null;
+  const [a] = await db
+    .select({ profileId: acompanantes.profileId })
+    .from(acompanantes)
+    .where(eq(acompanantes.id, acompananteId))
+    .limit(1);
+  return a?.profileId ?? null;
+}
+
+/** ¿La reserva une a estos dos usuarios (cliente ↔ acompañante asignado)? */
+async function reservaEntre(reservaId: string, a: string, b: string): Promise<boolean> {
+  const [r] = await db
+    .select({ clienteId: reservas.clienteId, acompananteId: reservas.acompananteId })
+    .from(reservas)
+    .where(eq(reservas.id, reservaId))
+    .limit(1);
+  if (!r) return false;
+  const acompProfile = await profileDeAcompanante(r.acompananteId);
+  return (
+    (r.clienteId === a && acompProfile === b) ||
+    (r.clienteId === b && acompProfile === a)
+  );
+}
+
+/** ¿La solicitud une a estos dos usuarios? */
+async function solicitudEntre(solicitudId: string, a: string, b: string): Promise<boolean> {
+  const [r] = await db
+    .select({ clienteId: solicitudes.clienteId, acompananteId: solicitudes.acompananteId })
+    .from(solicitudes)
+    .where(eq(solicitudes.id, solicitudId))
+    .limit(1);
+  if (!r) return false;
+  const acompProfile = await profileDeAcompanante(r.acompananteId);
+  return (
+    (r.clienteId === a && acompProfile === b) ||
+    (r.clienteId === b && acompProfile === a)
+  );
+}
 
 /**
  * Aviso al receptor de un mensaje nuevo: push (en su idioma, al panel según
@@ -52,34 +114,6 @@ async function notificarMensajeNuevo(
   }
 }
 
-export interface MensajeDTO {
-  id: string;
-  emisor_id: string;
-  receptor_id: string;
-  texto: string;
-  leido: boolean;
-  created_at: string;
-  reserva_id: string | null;
-  solicitud_id: string | null;
-}
-
-export interface ConversacionDTO {
-  otherUserId: string;
-  otherUserName: string;
-  acompanante: {
-    id: string;
-    nombre_publico: string;
-    foto_url: string | null;
-    slug: string;
-  } | null;
-  ultimoMensaje: string;
-  ultimoMensajeFecha: string;
-  tieneNoLeidos: boolean;
-  reserva_id: string | null;
-  solicitud_id: string | null;
-  mensajes: MensajeDTO[];
-}
-
 /**
  * Envía un mensaje del chat interno. Puede ir ligado a una reserva, una
  * solicitud, o ser directo.
@@ -101,6 +135,15 @@ export async function enviarMensaje(
     return { error: "El mensaje es demasiado largo (máximo 2000 caracteres)." };
   }
 
+  if (receptorId === user.id) {
+    return { error: "No puedes enviar mensajes a ti mismo." };
+  }
+
+  // Anti-spam: 30 mensajes / 10 min por usuario.
+  if (!(await permitir(`mensaje:user:${user.id}`, 30, 10 * 60))) {
+    return { error: "Has enviado demasiados mensajes. Espera unos minutos." };
+  }
+
   const [receptor] = await db
     .select({
       id: profiles.id,
@@ -114,13 +157,29 @@ export async function enviarMensaje(
     .limit(1);
   if (!receptor) return { error: "Destinatario no encontrado." };
 
+  // Las referencias a reserva/solicitud solo valen si unen a ambos usuarios.
+  const reservaOk = reservaId ? await reservaEntre(reservaId, user.id, receptorId) : false;
+  const solicitudOk = solicitudId
+    ? await solicitudEntre(solicitudId, user.id, receptorId)
+    : false;
+
+  // Destinatarios permitidos: conversación previa, una reserva/solicitud que
+  // los una, o envío desde superadmin. Así nadie escribe (ni dispara emails)
+  // a usuarios arbitrarios por su id.
+  const autorizado =
+    user.rol === "superadmin" ||
+    reservaOk ||
+    solicitudOk ||
+    (await existeConversacion(user.id, receptorId));
+  if (!autorizado) return { error: "Destinatario no válido." };
+
   try {
     await db.insert(mensajes).values({
       emisorId: user.id,
       receptorId,
       texto,
-      reservaId,
-      solicitudId,
+      reservaId: reservaOk ? reservaId : null,
+      solicitudId: solicitudOk ? solicitudId : null,
     });
   } catch (e) {
     console.error("enviarMensaje:", e);
@@ -156,129 +215,6 @@ export async function marcarMensajesLeidos(emisorId: string): Promise<void> {
   revalidatePath("/acompanante/mensajes");
 }
 
-/** Conversaciones del usuario, agrupadas por interlocutor. */
-export async function getConversaciones(
-  usuarioId: string
-): Promise<ConversacionDTO[]> {
-  const emisorP = alias(profiles, "emisor_p");
-  const receptorP = alias(profiles, "receptor_p");
-
-  const rows = await db
-    .select({
-      id: mensajes.id,
-      emisorId: mensajes.emisorId,
-      receptorId: mensajes.receptorId,
-      texto: mensajes.texto,
-      leido: mensajes.leido,
-      createdAt: mensajes.createdAt,
-      reservaId: mensajes.reservaId,
-      solicitudId: mensajes.solicitudId,
-      emisorNombre: emisorP.nombre,
-      receptorNombre: receptorP.nombre,
-    })
-    .from(mensajes)
-    .leftJoin(emisorP, eq(emisorP.id, mensajes.emisorId))
-    .leftJoin(receptorP, eq(receptorP.id, mensajes.receptorId))
-    .where(or(eq(mensajes.emisorId, usuarioId), eq(mensajes.receptorId, usuarioId)))
-    .orderBy(desc(mensajes.createdAt));
-
-  // Fichas de acompañante de los interlocutores (una sola consulta).
-  const otherIds = Array.from(
-    new Set(
-      rows.map((m) => (m.emisorId === usuarioId ? m.receptorId : m.emisorId))
-    )
-  );
-  const fichas =
-    otherIds.length > 0
-      ? await db
-          .select({
-            profileId: acompanantes.profileId,
-            id: acompanantes.id,
-            nombrePublico: acompanantes.nombrePublico,
-            fotoUrl: acompanantes.fotoUrl,
-            slug: acompanantes.slug,
-          })
-          .from(acompanantes)
-          .where(inArray(acompanantes.profileId, otherIds))
-      : [];
-  const fichaPorProfile = new Map(fichas.map((f) => [f.profileId, f]));
-
-  const convs = new Map<string, ConversacionDTO>();
-  for (const m of rows) {
-    const otherUserId = m.emisorId === usuarioId ? m.receptorId : m.emisorId;
-    const otherUserName =
-      m.emisorId === usuarioId ? m.receptorNombre : m.emisorNombre;
-
-    const dto: MensajeDTO = {
-      id: m.id,
-      emisor_id: m.emisorId,
-      receptor_id: m.receptorId,
-      texto: m.texto,
-      leido: m.leido,
-      created_at: m.createdAt.toISOString(),
-      reserva_id: m.reservaId,
-      solicitud_id: m.solicitudId,
-    };
-
-    if (!convs.has(otherUserId)) {
-      const ficha = fichaPorProfile.get(otherUserId);
-      convs.set(otherUserId, {
-        otherUserId,
-        otherUserName: otherUserName || "Usuario",
-        acompanante: ficha
-          ? {
-              id: ficha.id,
-              nombre_publico: ficha.nombrePublico,
-              foto_url: ficha.fotoUrl,
-              slug: ficha.slug,
-            }
-          : null,
-        ultimoMensaje: m.texto,
-        ultimoMensajeFecha: dto.created_at,
-        tieneNoLeidos: m.emisorId !== usuarioId && !m.leido,
-        reserva_id: m.reservaId,
-        solicitud_id: m.solicitudId,
-        mensajes: [],
-      });
-    }
-    convs.get(otherUserId)!.mensajes.push(dto);
-  }
-
-  return Array.from(convs.values()).sort(
-    (a, b) =>
-      new Date(b.ultimoMensajeFecha).getTime() -
-      new Date(a.ultimoMensajeFecha).getTime()
-  );
-}
-
-/** Mensajes de una conversación concreta, en orden cronológico. */
-export async function getMensajesConversacion(
-  usuarioId: string,
-  otherUserId: string
-): Promise<MensajeDTO[]> {
-  const rows = await db
-    .select()
-    .from(mensajes)
-    .where(
-      or(
-        and(eq(mensajes.emisorId, usuarioId), eq(mensajes.receptorId, otherUserId)),
-        and(eq(mensajes.emisorId, otherUserId), eq(mensajes.receptorId, usuarioId))
-      )
-    )
-    .orderBy(asc(mensajes.createdAt));
-
-  return rows.map((m) => ({
-    id: m.id,
-    emisor_id: m.emisorId,
-    receptor_id: m.receptorId,
-    texto: m.texto,
-    leido: m.leido,
-    created_at: m.createdAt.toISOString(),
-    reserva_id: m.reservaId,
-    solicitud_id: m.solicitudId,
-  }));
-}
-
 /** Inicia (o reabre) una conversación con un acompañante desde su ficha. */
 export async function iniciarConversacion(
   formData: FormData
@@ -292,6 +228,12 @@ export async function iniciarConversacion(
     "Hola, me gustaría consultar algo sobre tus servicios.";
 
   if (!slug) return { error: "Acompañante no válido." };
+  if (mensajeInicial.length > 2000) {
+    return { error: "El mensaje es demasiado largo (máximo 2000 caracteres)." };
+  }
+  if (!(await permitir(`conversacion:user:${user.id}`, 10, 60 * 60))) {
+    return { error: "Has iniciado demasiadas conversaciones. Inténtalo más tarde." };
+  }
 
   const [acomp] = await db
     .select({ profileId: acompanantes.profileId })

@@ -8,6 +8,7 @@ import { eq } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { profiles } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
+import { permitir, permitirPorIp } from "@/lib/seguridad/rateLimit";
 
 type IdiomaPreferido = "es" | "en" | "fr" | "de" | "nl" | "ru" | "uk";
 const IDIOMAS_VALIDOS: IdiomaPreferido[] = ["es", "en", "fr", "de", "nl", "ru", "uk"];
@@ -23,6 +24,12 @@ export async function signInWithMagicLink(formData: FormData): Promise<void> {
   if (!email || !email.includes("@")) {
     redirect("/auth/login?error=invalid_email");
   }
+
+  // Aviso amable antes de llegar a Auth.js (que aplica además su propio límite).
+  const permitido =
+    (await permitir(`magic-form:email:${email.toLowerCase()}`, 3, 15 * 60)) &&
+    (await permitirPorIp("magic-form", 10, 15 * 60));
+  if (!permitido) redirect("/auth/login?error=demasiados");
 
   try {
     await signIn("nodemailer", {

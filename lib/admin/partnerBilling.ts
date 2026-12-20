@@ -154,6 +154,7 @@ export async function sincronizarEstadoStripeAnunciante(
   customerId: string,
   status: string
 ): Promise<void> {
+  if (!(await requireSuperadmin())) return;
   await db
     .update(anunciantes)
     .set({ stripeSubscriptionStatus: mapStripeStatus(status) })

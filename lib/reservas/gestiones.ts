@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { and, eq } from "drizzle-orm";
 import { db } from "@/lib/db";
+import { permitir } from "@/lib/seguridad/rateLimit";
 import {
   acompanantes,
   profiles,
@@ -324,6 +325,9 @@ export async function crearReservaGestion(formData: FormData): Promise<void> {
       volver,
     });
   }
+
+  // Anti-abuso: cada petición en cola notifica a todos los acompañantes y admins.
+  if (!(await permitir(`gestion:user:${user.id}`, 10, 60 * 60))) redirect(volver);
 
   const estadoPago = metodoPago === "tarjeta" ? "pendiente_pago" : "pendiente_cobro";
 

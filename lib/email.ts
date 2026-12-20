@@ -10,6 +10,25 @@ function loc(idioma?: string): Locale {
   return isLocale(idioma) ? idioma : 'es';
 }
 
+/** Escapa texto para interpolarlo en HTML (nombres, mensajes… vienen del usuario). */
+export function escapeHtml(v: string): string {
+  return v
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+/** Copia de `opts` con todos los strings escapados, para usar SOLO dentro del HTML. */
+function escHtml<T extends object>(opts: T): T {
+  const out: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(opts)) {
+    out[k] = typeof v === 'string' ? escapeHtml(v) : v;
+  }
+  return out as T;
+}
+
 function html(body: string) {
   return `<div style="font-family:sans-serif;max-width:600px;margin:0 auto;color:#1a2e25">
     <div style="background:#2C4A3B;padding:20px 28px;border-radius:12px 12px 0 0">
@@ -41,6 +60,7 @@ export async function emailMagicLink(opts: {
   url: string;
   idioma?: string;
 }) {
+  const h = escHtml(opts);
   const t = S.magicLink[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -50,9 +70,9 @@ export async function emailMagicLink(opts: {
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
       <p>${t.intro}</p>
       <p style="color:#555;font-size:13px">${t.security}</p>
-      ${btn(t.button, opts.url)}
+      ${btn(t.button, h.url)}
       <p style="color:#888;font-size:12px;word-break:break-all;margin-top:18px">
-        ${t.fallback}<br>${opts.url}
+        ${t.fallback}<br>${h.url}
       </p>
       <p style="color:#999;font-size:12px;margin-top:14px">${t.ignore}</p>
     `),
@@ -69,6 +89,7 @@ export async function emailNuevaReserva(opts: {
   servicioNombre?: string;
   idioma?: string;            // idioma del acompañante
 }) {
+  const h = escHtml(opts);
   const t = S.nuevaReserva[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -76,10 +97,10 @@ export async function emailNuevaReserva(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre })}</p>
       <ul style="padding-left:18px;line-height:1.8">
-        ${opts.servicioNombre ? `<li><strong>${t.labelServicio}</strong> ${opts.servicioNombre}</li>` : ''}
-        <li><strong>${t.labelFecha}</strong> ${opts.fechaStr}</li>
+        ${h.servicioNombre ? `<li><strong>${t.labelServicio}</strong> ${h.servicioNombre}</li>` : ''}
+        <li><strong>${t.labelFecha}</strong> ${h.fechaStr}</li>
       </ul>
       ${btn(t.button, `${SITE}/acompanante/reservas`)}
     `),
@@ -95,6 +116,7 @@ export async function emailReservaConfirmada(opts: {
   importeStr?: string;        // p. ej. «58,50 €» — solo gestiones con tarjeta
   idioma?: string;            // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.reservaConfirmada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -102,10 +124,10 @@ export async function emailReservaConfirmada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre })}</p>
       <ul style="padding-left:18px;line-height:1.8">
-        <li><strong>${t.labelFecha}</strong> ${opts.fechaStr}</li>
-        ${opts.importeStr ? `<li><strong>${t.labelImporte}</strong> ${opts.importeStr}</li>` : ''}
+        <li><strong>${t.labelFecha}</strong> ${h.fechaStr}</li>
+        ${h.importeStr ? `<li><strong>${t.labelImporte}</strong> ${h.importeStr}</li>` : ''}
       </ul>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/cliente/reservas`)}
@@ -121,6 +143,7 @@ export async function emailReservaCancelada(opts: {
   importeReembolsadoStr?: string;  // presente solo si hay reembolso (tarjeta)
   idioma?: string;                 // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.reservaCancelada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -128,10 +151,10 @@ export async function emailReservaCancelada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre, fechaStr: opts.fechaStr })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre, fechaStr: h.fechaStr })}</p>
       <ul style="padding-left:18px;line-height:1.8">
-        <li><strong>${t.labelFecha}</strong> ${opts.fechaStr}</li>
-        ${opts.importeReembolsadoStr ? `<li><strong>${t.labelReembolso}</strong> ${opts.importeReembolsadoStr}</li>` : ''}
+        <li><strong>${t.labelFecha}</strong> ${h.fechaStr}</li>
+        ${h.importeReembolsadoStr ? `<li><strong>${t.labelReembolso}</strong> ${h.importeReembolsadoStr}</li>` : ''}
       </ul>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/directorio`)}
@@ -147,6 +170,7 @@ export async function emailReservaRechazada(opts: {
   fechaStr: string;
   idioma?: string;            // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.reservaRechazada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -154,7 +178,7 @@ export async function emailReservaRechazada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre, fechaStr: opts.fechaStr })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre, fechaStr: h.fechaStr })}</p>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/directorio`)}
     `),
@@ -176,6 +200,7 @@ export async function emailReservaAdmin(opts: {
   acompananteNombre?: string;
   clienteNombre: string;
 }) {
+  const h = escHtml(opts);
   const to = process.env.ADMIN_EMAIL;
   if (!to) return;
   await sendMail({
@@ -185,13 +210,13 @@ export async function emailReservaAdmin(opts: {
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">Nueva reserva de gestión</h2>
       <ul style="padding-left:18px;line-height:1.8">
-        <li><strong>Modo</strong> ${opts.modoGestion}</li>
-        ${opts.tipoGestionKey ? `<li><strong>Tipo</strong> ${opts.tipoGestionKey}</li>` : ''}
-        <li><strong>Fecha</strong> ${opts.fechaStr}</li>
-        ${opts.zona ? `<li><strong>Zona</strong> ${opts.zona}</li>` : ''}
-        <li><strong>Pago</strong> ${opts.metodoPago}</li>
-        <li><strong>Estado</strong> ${opts.enCola ? 'En cola (sin asignar)' : `Asignada a ${opts.acompananteNombre ?? '—'}`}</li>
-        <li><strong>Cliente</strong> ${opts.clienteNombre}</li>
+        <li><strong>Modo</strong> ${h.modoGestion}</li>
+        ${h.tipoGestionKey ? `<li><strong>Tipo</strong> ${h.tipoGestionKey}</li>` : ''}
+        <li><strong>Fecha</strong> ${h.fechaStr}</li>
+        ${h.zona ? `<li><strong>Zona</strong> ${h.zona}</li>` : ''}
+        <li><strong>Pago</strong> ${h.metodoPago}</li>
+        <li><strong>Estado</strong> ${h.enCola ? 'En cola (sin asignar)' : `Asignada a ${h.acompananteNombre ?? '—'}`}</li>
+        <li><strong>Cliente</strong> ${h.clienteNombre}</li>
       </ul>
       ${btn('Ver reservas', `${SITE}/admin/reservas`)}
     `),
@@ -209,6 +234,7 @@ export async function emailRecordatorioReserva(opts: {
   fechaStr: string;
   idioma?: string; // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.recordatorio[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -216,7 +242,7 @@ export async function emailRecordatorioReserva(opts: {
     subject: t.subject,
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre, fechaStr: opts.fechaStr })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre, fechaStr: h.fechaStr })}</p>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/cliente/reservas`)}
     `),
@@ -232,6 +258,7 @@ export async function emailNuevaSolicitud(opts: {
   descripcion: string;
   idioma?: string;            // idioma del acompañante
 }) {
+  const h = escHtml(opts);
   const t = S.nuevaSolicitud[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -239,9 +266,9 @@ export async function emailNuevaSolicitud(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre })}</p>
       <div style="margin:12px 0;padding:14px 16px;background:#fff;border-radius:8px;border-left:4px solid #2C4A3B;font-size:14px;color:#333;line-height:1.6">
-        ${opts.descripcion}
+        ${h.descripcion}
       </div>
       ${btn(t.button, `${SITE}/acompanante/solicitudes`)}
     `),
@@ -256,6 +283,7 @@ export async function emailSolicitudAceptada(opts: {
   precio?: number | null;
   idioma?: string;            // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.solicitudAceptada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -263,8 +291,8 @@ export async function emailSolicitudAceptada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre })}</p>
-      ${opts.precio != null ? `<p style="font-size:18px;font-weight:600;color:#2C4A3B">${t.precio({ precio: opts.precio })}</p>` : ''}
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre })}</p>
+      ${h.precio != null ? `<p style="font-size:18px;font-weight:600;color:#2C4A3B">${t.precio({ precio: h.precio })}</p>` : ''}
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/cliente/solicitudes`)}
     `),
@@ -277,6 +305,7 @@ export async function emailSolicitudRechazada(opts: {
   acompananteNombre: string;
   idioma?: string;            // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.solicitudRechazada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -284,7 +313,7 @@ export async function emailSolicitudRechazada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre })}</p>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/directorio`)}
     `),
@@ -299,6 +328,7 @@ export async function emailPeticionRecibida(opts: {
   clienteNombre: string;
   idioma?: string;           // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.peticionRecibida[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -306,7 +336,7 @@ export async function emailPeticionRecibida(opts: {
     subject: t.subject,
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre })}</p>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/cliente/reservas`)}
     `),
@@ -322,6 +352,7 @@ export async function emailPeticionAsignada(opts: {
   importeStr: string;        // p. ej. «58,50 €»
   idioma?: string;           // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.peticionAsignada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -329,10 +360,10 @@ export async function emailPeticionAsignada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre, fechaStr: opts.fechaStr })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre, fechaStr: h.fechaStr })}</p>
       <ul style="padding-left:18px;line-height:1.8">
-        <li><strong>${t.labelFecha}</strong> ${opts.fechaStr}</li>
-        <li><strong>${t.labelImporte}</strong> ${opts.importeStr}</li>
+        <li><strong>${t.labelFecha}</strong> ${h.fechaStr}</li>
+        <li><strong>${t.labelImporte}</strong> ${h.importeStr}</li>
       </ul>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/cliente/reservas`)}
@@ -348,6 +379,7 @@ export async function emailPeticionLiberada(opts: {
   fechaStr: string;
   idioma?: string;           // idioma del cliente
 }) {
+  const h = escHtml(opts);
   const t = S.peticionLiberada[loc(opts.idioma)];
   await sendMail({
     from: FROM,
@@ -355,7 +387,7 @@ export async function emailPeticionLiberada(opts: {
     subject: t.subject({ acompananteNombre: opts.acompananteNombre }),
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.heading}</h2>
-      <p>${t.intro({ clienteNombre: opts.clienteNombre, acompananteNombre: opts.acompananteNombre, fechaStr: opts.fechaStr })}</p>
+      <p>${t.intro({ clienteNombre: h.clienteNombre, acompananteNombre: h.acompananteNombre, fechaStr: h.fechaStr })}</p>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, `${SITE}/cliente/reservas`)}
     `),
@@ -370,6 +402,7 @@ export async function notificarNuevoMensaje(opts: {
   emisorNombre: string;
   idioma?: string; // es, en, fr, de, nl, ru, uk
 }) {
+  const h = escHtml(opts);
   const t = S.nuevoMensaje[loc(opts.idioma)];
 
   // La URL del chat es siempre la de la plataforma; ambos roles llegan aquí.
@@ -381,7 +414,7 @@ export async function notificarNuevoMensaje(opts: {
     subject: t.subject,
     html: html(`
       <h2 style="margin:0 0 14px;font-size:20px">${t.subject}</h2>
-      <p>${t.intro({ receptorNombre: opts.receptorNombre, emisorNombre: opts.emisorNombre })}</p>
+      <p>${t.intro({ receptorNombre: h.receptorNombre, emisorNombre: h.emisorNombre })}</p>
       <p style="color:#555;font-size:13px">${t.note}</p>
       ${btn(t.button, chatUrl)}
     `),

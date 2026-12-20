@@ -1,5 +1,6 @@
 "use server";
 
+import { randomInt } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { and, eq, ne } from "drizzle-orm";
 import bcrypt from "bcryptjs";
@@ -50,7 +51,7 @@ async function ensureUniqueSlug(baseSlug: string): Promise<string> {
 }
 
 function pin6(): string {
-  return String(Math.floor(100000 + Math.random() * 900000));
+  return String(randomInt(100000, 1000000)); // CSPRNG (node:crypto)
 }
 
 async function numeroUnico(): Promise<string> {

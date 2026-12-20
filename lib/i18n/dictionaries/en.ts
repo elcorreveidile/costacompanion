@@ -133,6 +133,7 @@ const en: Dictionary = {
       generico: "Something went wrong. Please try again.",
       invalid_email: "Please enter a valid email.",
       send_failed: "Couldn’t send the link. Please try again.",
+      demasiados: "Too many attempts. Please wait a few minutes and try again.",
       invalid_token: "The link has expired or is invalid. Request a new one.",
       no_user: "We couldn’t verify your identity. Please try again.",
       no_profile: "Profile not found. Please contact support.",

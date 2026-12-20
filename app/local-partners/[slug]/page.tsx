@@ -234,7 +234,7 @@ export default async function LocalPartnerPage({ params }: PageProps) {
                 {t.verEnMapa}
               </a>
             )}
-            {an.web && (
+            {an.web && /^https?:\/\//i.test(an.web) && (
               <a
                 href={an.web}
                 target="_blank"

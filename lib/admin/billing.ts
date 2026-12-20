@@ -33,6 +33,7 @@ export async function sincronizarEstadoStripe(
   customerId: string,
   status: string
 ): Promise<void> {
+  if (!(await requireSuperadmin())) return;
   await db
     .update(acompanantes)
     .set({ stripeSubscriptionStatus: mapStripeStatus(status) })

@@ -4,7 +4,7 @@ import { issueSignedToken, presignUrl } from "@vercel/blob";
 import { db } from "@/lib/db";
 import { documentos } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
-import { getMiAcompananteId } from "@/lib/db/queries/acompanante";
+import { getMiAcompananteIdActivo } from "@/lib/db/queries/acompanante";
 
 export const dynamic = "force-dynamic";
 
@@ -43,7 +43,7 @@ export async function GET(
 
   let autorizado = doc.clienteId === user.id || user.rol === "superadmin";
   if (!autorizado && user.rol === "acompanante") {
-    const miAcompId = await getMiAcompananteId(user.id);
+    const miAcompId = await getMiAcompananteIdActivo(user.id);
     autorizado = miAcompId !== null && miAcompId === doc.acompananteId;
   }
   if (!autorizado) {

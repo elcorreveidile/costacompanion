@@ -7,6 +7,7 @@ import { db } from "@/lib/db";
 import { solicitudes, acompanantes, profiles } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
 import { getMiAcompananteId } from "@/lib/db/queries/acompanante";
+import { permitir } from "@/lib/seguridad/rateLimit";
 import {
   emailNuevaSolicitud,
   emailSolicitudAceptada,
@@ -38,19 +39,37 @@ export async function crearSolicitud(formData: FormData): Promise<void> {
   const user = await getSessionUser();
   if (!user) redirect("/auth/login");
 
-  const acompananteId = formData.get("acompanante_id") as string;
-  const descripcion = formData.get("descripcion") as string;
-  const detalleServicio = (formData.get("detalle_servicio") as string | null) || null;
+  const acompananteId = ((formData.get("acompanante_id") as string | null) || "").trim();
+  const descripcion = ((formData.get("descripcion") as string | null) || "").trim().slice(0, 2000);
+  const detalleServicio =
+    ((formData.get("detalle_servicio") as string | null) || "").slice(0, 2000) || null;
   const fechaHoraDeseadaRaw = (formData.get("fecha_hora_deseada") as string | null) || null;
-  const modalidad = formData.get("modalidad") as Modalidad;
-  const zona = (formData.get("zona") as string | null) || null;
+  const modalidadRaw = formData.get("modalidad") as string;
+  const zona = ((formData.get("zona") as string | null) || "").slice(0, 200) || null;
+
+  // Validación: acompañante activo, modalidad conocida, fecha válida, límite.
+  const [destino] = acompananteId
+    ? await db
+        .select({ slug: acompanantes.slug })
+        .from(acompanantes)
+        .where(and(eq(acompanantes.id, acompananteId), eq(acompanantes.activo, true)))
+        .limit(1)
+    : [];
+  if (!destino) redirect("/directorio");
+  const volver = `/${destino.slug}/solicitar`;
+  if (!descripcion) redirect(volver);
+  if (!["presencial", "remoto", "ambos"].includes(modalidadRaw)) redirect(volver);
+  const modalidad = modalidadRaw as Modalidad;
+  const fechaDeseada = fechaHoraDeseadaRaw ? new Date(fechaHoraDeseadaRaw) : null;
+  if (fechaDeseada && Number.isNaN(fechaDeseada.getTime())) redirect(volver);
+  if (!(await permitir(`solicitud:user:${user.id}`, 10, 60 * 60))) redirect(volver);
 
   await db.insert(solicitudes).values({
     acompananteId,
     clienteId: user.id,
     descripcion,
     detalleServicio,
-    fechaHoraDeseada: fechaHoraDeseadaRaw ? new Date(fechaHoraDeseadaRaw) : null,
+    fechaHoraDeseada: fechaDeseada,
     modalidad,
     zona,
     estado: "pendiente",

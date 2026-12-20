@@ -49,6 +49,9 @@ function volverConError(): never {
 
 /** Peticiones en cola: gestion, pendiente, sin acompañante. Más antiguas primero. */
 export async function listarColaAsignacion() {
+  // Es una server action (módulo "use server"): exige superadmin aunque hoy
+  // solo la llame un server component (datos personales de clientes).
+  if (!(await esSuperadmin())) return [];
   return db
     .select({
       id: reservas.id,
@@ -81,6 +84,7 @@ export async function listarColaAsignacion() {
 
 /** Candidatos para asignar: activos y que acepten gestiones. */
 export async function listarCandidatos() {
+  if (!(await esSuperadmin())) return [];
   return db
     .select({
       id: acompanantes.id,

@@ -1,4 +1,9 @@
-"use server";
+import "server-only";
+
+// NO es "use server": crea clientes y suscripciones en Stripe para el id que se
+// le pase, así que solo debe llamarse desde código de servidor ya autorizado
+// (confirmarReserva, activarConStripe de admin). Como server action quedaba
+// expuesta a cualquiera que conociera su id.
 
 import { revalidatePath } from "next/cache";
 import { eq } from "drizzle-orm";
