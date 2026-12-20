@@ -134,6 +134,7 @@ const es = {
       generico: "Ha ocurrido un error. Inténtalo de nuevo.",
       invalid_email: "Por favor, introduce un email válido.",
       send_failed: "No se pudo enviar el enlace. Inténtalo de nuevo.",
+      demasiados: "Demasiados intentos. Espera unos minutos y vuelve a probar.",
       invalid_token: "El enlace ha expirado o no es válido. Solicita uno nuevo.",
       no_user: "No se pudo verificar tu identidad. Inténtalo de nuevo.",
       no_profile: "No se encontró tu perfil. Contacta con soporte.",

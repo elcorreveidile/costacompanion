@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { and, count, eq, inArray } from "drizzle-orm";
+import { and, count, eq, inArray, lte } from "drizzle-orm";
 import { db } from "@/lib/db";
 import {
   acompanantes,
@@ -53,14 +53,15 @@ function politicaPorHoras(horas: number, plazos: { gratis: number; mitad: number
 /** Reembolsa un PaymentIntent (total o parcial). Nunca lanza: el fallo se registra y la reserva queda «pagada» para la cola de reembolsos de admin. */
 async function reembolsarStripe(
   paymentIntentId: string | null,
-  cents: number
+  cents: number,
+  idempotencyKey?: string
 ): Promise<{ ok: boolean; refundId: string | null }> {
   if (!paymentIntentId || cents <= 0) return { ok: false, refundId: null };
   try {
-    const refund = await getStripe().refunds.create({
-      payment_intent: paymentIntentId,
-      amount: cents,
-    });
+    const refund = await getStripe().refunds.create(
+      { payment_intent: paymentIntentId, amount: cents },
+      idempotencyKey ? { idempotencyKey } : undefined
+    );
     return { ok: true, refundId: refund.id };
   } catch (e) {
     console.error("reembolsarStripe (importe pendiente):", e);
@@ -106,40 +107,26 @@ export async function cancelarReservaGestion(formData: FormData): Promise<void> 
     await plazosCancelacion()
   );
 
-  let reembolsoCents = 0;
-  let refundId: string | null = null;
-  let estadoPagoFinal: "no_aplica" | "pagada" | "reembolsada" = "no_aplica";
-
-  if (r.estadoPago === "pagada") {
-    const importe =
-      politica === "gratuita"
+  const importe =
+    r.estadoPago !== "pagada"
+      ? 0
+      : politica === "gratuita"
         ? (r.precioTotalCents ?? 0)
         : politica === "mitad"
           ? Math.round((r.precioTotalCents ?? 0) / 2)
           : 0;
-    if (importe > 0) {
-      const res = await reembolsarStripe(r.paymentIntentId, importe);
-      if (res.ok) {
-        reembolsoCents = importe;
-        refundId = res.refundId;
-        estadoPagoFinal = "reembolsada";
-      } else {
-        // Reembolso fallido: queda «pagada» ⇒ cola de /admin/reservas.
-        estadoPagoFinal = "pagada";
-      }
-    } else {
-      estadoPagoFinal = "pagada"; // sin_reembolso (<24 h)
-    }
-  }
 
-  // Transición condicional (idempotencia sin transacciones: solo una llamada gana).
+  // 1) RECLAMAR la cancelación con un UPDATE condicional ANTES de mover dinero:
+  //    solo una request gana; las concurrentes salen sin reembolsar (antes,
+  //    dos cancelaciones simultáneas podían reembolsar dos veces).
+  //    El pago queda «pagada» hasta que el reembolso se confirma.
   const actualizadas = await db
     .update(reservas)
     .set({
       estado: "cancelada",
-      estadoPago: estadoPagoFinal,
-      reembolsoCents,
-      stripeRefundId: refundId,
+      estadoPago: r.estadoPago === "pagada" ? "pagada" : "no_aplica",
+      reembolsoCents: 0,
+      stripeRefundId: null,
       politicaAplicada: politica,
       canceladaPor: "cliente",
       canceladaMotivo: "cancelacion_cliente",
@@ -148,12 +135,31 @@ export async function cancelarReservaGestion(formData: FormData): Promise<void> 
     .where(
       and(
         eq(reservas.id, reservaId),
+        eq(reservas.clienteId, user.id),
         inArray(reservas.estado, ["pendiente", "confirmada"])
       )
     )
     .returning({ id: reservas.id });
 
   if (actualizadas.length === 0) return; // otra request la movió antes
+
+  // 2) Reembolso (idempotency key por reserva: un reintento nunca duplica).
+  //    Si falla, la reserva queda cancelada + «pagada» ⇒ cola de /admin/reservas.
+  let reembolsoCents = 0;
+  if (importe > 0) {
+    const res = await reembolsarStripe(r.paymentIntentId, importe, `cancelacion-${reservaId}`);
+    if (res.ok) {
+      reembolsoCents = importe;
+      await db
+        .update(reservas)
+        .set({
+          estadoPago: "reembolsada",
+          reembolsoCents: importe,
+          stripeRefundId: res.refundId,
+        })
+        .where(and(eq(reservas.id, reservaId), eq(reservas.estadoPago, "pagada")));
+    }
+  }
 
   // Si había una sesión de Checkout viva, fuera (ya no se puede pagar).
   if (r.estadoPago === "pendiente_pago" && r.checkoutSessionId) {
@@ -248,7 +254,13 @@ export async function reembolsarReserva(formData: FormData): Promise<void> {
   const importe = (r.precioTotalCents ?? 0) - (r.reembolsoCents ?? 0);
   if (importe <= 0) return;
 
-  const res = await reembolsarStripe(r.paymentIntentId, importe);
+  // La key incluye lo ya reembolsado: dos clics simultáneos (mismo estado)
+  // generan la misma key y Stripe solo ejecuta uno.
+  const res = await reembolsarStripe(
+    r.paymentIntentId,
+    importe,
+    `admin-reembolso-${reservaId}-${r.reembolsoCents ?? 0}`
+  );
   if (!res.ok) return; // sigue en la cola para reintentar
 
   await db
@@ -281,12 +293,16 @@ export async function marcarNoShow(formData: FormData): Promise<void> {
       clienteId: reservas.clienteId,
       estado: reservas.estado,
       metodoPago: reservas.metodoPago,
+      fechaHora: reservas.fechaHora,
     })
     .from(reservas)
     .where(eq(reservas.id, reservaId))
     .limit(1);
 
   if (!r || r.estado !== "confirmada") return;
+  // Un no-show solo puede marcarse una vez pasada la hora de la cita (antes,
+  // un acompañante podía marcarlo por adelantado y quedarse el pago).
+  if (r.fechaHora.getTime() > Date.now()) return;
 
   if (user.rol !== "superadmin") {
     const miId = await getMiAcompananteId(user.id);
@@ -305,7 +321,13 @@ export async function marcarNoShow(formData: FormData): Promise<void> {
       canceladaMotivo: "no_show",
       canceladaAt: new Date(),
     })
-    .where(and(eq(reservas.id, reservaId), eq(reservas.estado, "confirmada")))
+    .where(
+      and(
+        eq(reservas.id, reservaId),
+        eq(reservas.estado, "confirmada"),
+        lte(reservas.fechaHora, new Date())
+      )
+    )
     .returning({ id: reservas.id });
 
   if (actualizadas.length === 0) return;

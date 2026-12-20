@@ -133,6 +133,7 @@ const de: Dictionary = {
       generico: "Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
       invalid_email: "Bitte geben Sie eine gültige E-Mail ein.",
       send_failed: "Der Link konnte nicht gesendet werden. Bitte erneut versuchen.",
+      demasiados: "Zu viele Versuche. Bitte warte ein paar Minuten und versuche es erneut.",
       invalid_token: "Der Link ist abgelaufen oder ungültig. Fordern Sie einen neuen an.",
       no_user: "Wir konnten Ihre Identität nicht überprüfen. Bitte erneut versuchen.",
       no_profile: "Profil nicht gefunden. Bitte wenden Sie sich an den Support.",

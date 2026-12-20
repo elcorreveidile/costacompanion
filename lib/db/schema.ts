@@ -430,6 +430,8 @@ export const resenas = pgTable(
   },
   (t) => [
     index("resenas_acompanante_aprobada_idx").on(t.acompananteId, t.aprobada),
+    // Una reseña por reserva (evita duplicados por doble envío concurrente).
+    uniqueIndex("resenas_reserva_key").on(t.reservaId),
     check("puntuacion_rango", sql`${t.puntuacion} BETWEEN 1 AND 5`),
   ]
 );
@@ -678,3 +680,15 @@ export const verificationTokens = pgTable(
   },
   (t) => [primaryKey({ columns: [t.identifier, t.token] })]
 );
+
+// ── rate_limits — límite de envíos por clave (IP, email, usuario) ─────────────
+// Ventana fija: un único UPSERT atómico (válido con Neon HTTP, sin transacciones)
+// incrementa el contador o lo reinicia si la ventana caducó.
+
+export const rateLimits = pgTable("rate_limits", {
+  key: text("key").primaryKey(),
+  count: integer("count").notNull().default(0),
+  windowStart: timestamp("window_start", { withTimezone: true })
+    .notNull()
+    .defaultNow(),
+});

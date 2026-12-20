@@ -4,6 +4,10 @@ import { and, eq } from 'drizzle-orm';
 import { sendMail } from '@/lib/mailer';
 import { db } from '@/lib/db';
 import { acompanantes } from '@/lib/db/schema';
+import { escapeHtml } from '@/lib/email';
+import { permitirPorIp } from '@/lib/seguridad/rateLimit';
+
+const EMAIL_RE = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/;
 
 export async function enviarContacto(
   formData: FormData
@@ -16,6 +20,21 @@ export async function enviarContacto(
   if (!slug || !nombre || !email || !mensaje) {
     return { error: 'Todos los campos son obligatorios.' };
   }
+  if (!EMAIL_RE.test(email) || email.length > 200) {
+    return { error: 'El email no es válido.' };
+  }
+  if (nombre.length > 120 || mensaje.length > 5000) {
+    return { error: 'El mensaje es demasiado largo.' };
+  }
+  // Formulario público: límite por IP contra el spam a los acompañantes.
+  if (!(await permitirPorIp('contacto', 5, 60 * 60))) {
+    return { error: 'Has enviado demasiados mensajes. Inténtalo más tarde.' };
+  }
+
+  // Todo lo que escribe el visitante se escapa antes de ir al HTML del correo.
+  const nombreH = escapeHtml(nombre);
+  const emailH = escapeHtml(email);
+  const mensajeH = escapeHtml(mensaje);
 
   const [acomp] = await db
     .select({
@@ -42,13 +61,13 @@ export async function enviarContacto(
         </div>
         <div style="background:#F7F4EF;padding:32px;border-radius:0 0 12px 12px;border:1px solid #e2ddd6;border-top:none">
           <h2 style="margin:0 0 20px;font-size:20px">Nuevo mensaje de contacto</h2>
-          <p style="margin:0 0 8px"><strong>De:</strong> ${nombre}</p>
-          <p style="margin:0 0 8px"><strong>Email:</strong> <a href="mailto:${email}" style="color:#2C4A3B">${email}</a></p>
+          <p style="margin:0 0 8px"><strong>De:</strong> ${nombreH}</p>
+          <p style="margin:0 0 8px"><strong>Email:</strong> <a href="mailto:${emailH}" style="color:#2C4A3B">${emailH}</a></p>
           <div style="margin:20px 0;padding:16px;background:#fff;border-radius:8px;border-left:4px solid #2C4A3B">
-            <p style="margin:0;white-space:pre-wrap">${mensaje}</p>
+            <p style="margin:0;white-space:pre-wrap">${mensajeH}</p>
           </div>
           <p style="color:#888;font-size:12px;margin:24px 0 0">
-            Para responder, usa el botón de respuesta de tu cliente de correo — el email irá directamente a ${email}.
+            Para responder, usa el botón de respuesta de tu cliente de correo — el email irá directamente a ${emailH}.
           </p>
         </div>
       </div>

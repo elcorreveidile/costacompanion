@@ -1,10 +1,33 @@
 "use server";
 
 import { headers } from "next/headers";
-import { eq } from "drizzle-orm";
+import { and, eq } from "drizzle-orm";
 import { db } from "@/lib/db";
 import { pushSubscriptions } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
+
+/**
+ * El servidor hace POST al endpoint de cada suscripción: solo se aceptan
+ * URLs https de los servicios push de los navegadores (evita que se use para
+ * hacer peticiones desde el servidor a direcciones arbitrarias).
+ */
+const PUSH_HOSTS = [
+  /(^|\.)push\.services\.mozilla\.com$/,
+  /^fcm\.googleapis\.com$/,
+  /^android\.googleapis\.com$/,
+  /(^|\.)notify\.windows\.com$/,
+  /(^|\.)push\.apple\.com$/,
+];
+
+function endpointValido(endpoint: string): boolean {
+  if (endpoint.length > 2000) return false;
+  try {
+    const u = new URL(endpoint);
+    return u.protocol === "https:" && PUSH_HOSTS.some((re) => re.test(u.hostname));
+  } catch {
+    return false;
+  }
+}
 
 /**
  * Alta/renovación de una suscripción web push (upsert por endpoint, que es
@@ -22,6 +45,9 @@ export async function suscribirseAPush(subscripcion: {
   const p256dh = subscripcion?.keys?.p256dh;
   const auth = subscripcion?.keys?.auth;
   if (!endpoint || !p256dh || !auth) return { ok: false };
+  if (!endpointValido(endpoint) || p256dh.length > 200 || auth.length > 100) {
+    return { ok: false };
+  }
 
   const h = await headers();
   const userAgent = h.get("user-agent")?.slice(0, 300) ?? null;
@@ -57,7 +83,13 @@ export async function anularSuscripcionPush(endpoint: string): Promise<{ ok: boo
   await db
     .update(pushSubscriptions)
     .set({ revocadaAt: new Date() })
-    .where(eq(pushSubscriptions.endpoint, endpoint));
+    // Solo las suscripciones propias.
+    .where(
+      and(
+        eq(pushSubscriptions.endpoint, endpoint),
+        eq(pushSubscriptions.profileId, user.id)
+      )
+    );
   return { ok: true };
 }
 
@@ -69,7 +101,7 @@ export async function anularSuscripcionPush(endpoint: string): Promise<{ ok: boo
  */
 export async function registrarTokenFcm(token: string): Promise<{ ok: boolean }> {
   const user = await getSessionUser();
-  if (!user || !token) return { ok: false };
+  if (!user || !token || token.length > 4096) return { ok: false };
 
   const h = await headers();
   const endpoint = `fcm:${token}`;

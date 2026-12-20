@@ -133,6 +133,7 @@ const nl: Dictionary = {
       generico: "Er is iets misgegaan. Probeer het opnieuw.",
       invalid_email: "Voer een geldig e-mailadres in.",
       send_failed: "Kon de link niet versturen. Probeer het opnieuw.",
+      demasiados: "Te veel pogingen. Wacht een paar minuten en probeer het opnieuw.",
       invalid_token: "De link is verlopen of ongeldig. Vraag een nieuwe aan.",
       no_user: "We konden uw identiteit niet verifiëren. Probeer het opnieuw.",
       no_profile: "Profiel niet gevonden. Neem contact op met support.",

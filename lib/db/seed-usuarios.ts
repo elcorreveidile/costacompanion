@@ -1,3 +1,4 @@
+import { randomInt } from "node:crypto";
 import bcrypt from "bcryptjs";
 import { eq } from "drizzle-orm";
 import { db } from "./index";
@@ -18,7 +19,7 @@ import { profiles, acompanantes } from "./schema";
 const RESET_PIN = process.env.RESET_PIN === "1";
 
 function pin6(): string {
-  return String(Math.floor(100000 + Math.random() * 900000));
+  return String(randomInt(100000, 1000000)); // CSPRNG (node:crypto)
 }
 
 async function numeroUnico(): Promise<string> {

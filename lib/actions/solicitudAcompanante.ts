@@ -2,6 +2,7 @@
 
 import { db } from "@/lib/db";
 import { solicitudesAcompanante } from "@/lib/db/schema";
+import { permitirPorIp } from "@/lib/seguridad/rateLimit";
 
 export async function enviarSolicitudAcompanante(
   formData: FormData
@@ -15,6 +16,13 @@ export async function enviarSolicitudAcompanante(
 
   if (!nombre) return { error: "El nombre es obligatorio." };
   if (!email || !email.includes("@")) return { error: "El email no es válido." };
+  if (nombre.length > 150 || email.length > 200 || (mensaje?.length ?? 0) > 5000) {
+    return { error: "Algún campo es demasiado largo." };
+  }
+  // Formulario público: límite por IP.
+  if (!(await permitirPorIp("solicitud-acompanante", 5, 60 * 60))) {
+    return { error: "Demasiadas solicitudes. Inténtalo más tarde." };
+  }
 
   try {
     await db
