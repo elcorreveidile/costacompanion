@@ -112,7 +112,7 @@ async function ensureFichaAntonia(email: string) {
 
 async function main() {
   const javier = await upsertUsuario({
-    email: "javier@blablaele.com",
+    email: "informa@blablaele.com",
     nombre: "Javier",
     rol: "superadmin",
   });

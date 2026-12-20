@@ -13,6 +13,7 @@
     "db:seed:users": "tsx lib/db/seed-usuarios.ts",
     "db:seed:tarifas": "tsx lib/db/seed-tarifas.ts",
     "db:studio": "drizzle-kit studio",
+    "admin:cambiar-email": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --import tsx lib/db/cambiar-email.ts",
     "admin:reset-2fa": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --import tsx lib/db/reset-2fa.ts",
     "icons": "node scripts/gen-icons.mjs",
     "cap:sync": "cap sync"
