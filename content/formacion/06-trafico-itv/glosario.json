@@ -1,0 +1,855 @@
+{
+  "unidad": "06",
+  "terminos": [
+    {
+      "id": "dgt",
+      "es": "Dirección General de Tráfico (DGT)",
+      "categoria": "institucion",
+      "definicion": "Organismo del Ministerio del Interior que gestiona permisos de conducir, registro de vehículos y sanciones en carretera. En las leyes aparece como «organismo autónomo Jefatura Central de Tráfico».",
+      "ejemplo": "La DGT le ha enviado la notificación a su Dirección Electrónica Vial.",
+      "traducciones": {
+        "en": "Spanish Directorate-General for Traffic (DGT)",
+        "fr": "Direction générale de la circulation routière espagnole (DGT)",
+        "de": "Spanische Generaldirektion für Verkehr (DGT)",
+        "nl": "Spaanse Directie-Generaal Verkeer (DGT)",
+        "ru": "Главное управление дорожного движения Испании (DGT)",
+        "uk": "Головне управління дорожнього руху Іспанії (DGT)"
+      },
+      "nota": "Se suele dejar la sigla DGT en todos los idiomas.",
+      "revisado": false
+    },
+    {
+      "id": "jefatura_provincial_trafico",
+      "es": "Jefatura Provincial de Tráfico",
+      "categoria": "institucion",
+      "definicion": "Oficina de la DGT en cada provincia donde se hacen en persona los trámites de conductores y vehículos y se tramitan las multas de carretera.",
+      "ejemplo": "Tiene cita en la Jefatura Provincial de Tráfico de Málaga a las 10:30.",
+      "traducciones": {
+        "en": "Provincial Traffic Office (Jefatura Provincial de Tráfico)",
+        "fr": "Bureau provincial de la circulation (Jefatura Provincial de Tráfico)",
+        "de": "Provinzverkehrsbehörde (Jefatura Provincial de Tráfico)",
+        "nl": "Provinciaal verkeersbureau (Jefatura Provincial de Tráfico)",
+        "ru": "Провинциальное управление дорожного движения (Jefatura Provincial de Tráfico)",
+        "uk": "Провінційне управління дорожнього руху (Jefatura Provincial de Tráfico)"
+      },
+      "nota": "Sin equivalente exacto: mantener el nombre español entre paréntesis.",
+      "revisado": false
+    },
+    {
+      "id": "gestoria",
+      "es": "gestoría administrativa",
+      "categoria": "institucion",
+      "definicion": "Despacho privado que hace trámites administrativos por encargo del cliente, por ejemplo transferencias o matriculaciones de vehículos.",
+      "ejemplo": "La transferencia la tramita una gestoría con el mandato que firmó el comprador.",
+      "traducciones": {
+        "en": "administrative agency (gestoría)",
+        "fr": "cabinet de formalités administratives (gestoría)",
+        "de": "Verwaltungsagentur (gestoría)",
+        "nl": "administratiekantoor voor formaliteiten (gestoría)",
+        "ru": "агентство по оформлению документов (gestoría)",
+        "uk": "агентство з оформлення документів (gestoría)"
+      },
+      "nota": "No es un despacho de abogados.",
+      "revisado": false
+    },
+    {
+      "id": "permiso_conduccion",
+      "es": "permiso de conducción",
+      "categoria": "documento",
+      "definicion": "Documento que autoriza a una persona a conducir determinadas clases de vehículos. En la calle se dice «carné de conducir».",
+      "ejemplo": "El permiso de conducción de la clase B tiene una vigencia de diez años.",
+      "traducciones": {
+        "en": "driving licence",
+        "fr": "permis de conduire",
+        "de": "Führerschein",
+        "nl": "rijbewijs",
+        "ru": "водительское удостоверение",
+        "uk": "посвідчення водія"
+      },
+      "nota": "No confundir con el permiso de circulación (del vehículo).",
+      "revisado": false
+    },
+    {
+      "id": "canje",
+      "es": "canje (del permiso de conducción)",
+      "categoria": "tramite",
+      "definicion": "Cambio de un permiso de conducir extranjero por el equivalente español. El original se entrega a Tráfico.",
+      "ejemplo": "Ha solicitado el canje de su permiso ucraniano por uno español.",
+      "traducciones": {
+        "en": "exchange of a foreign driving licence",
+        "fr": "échange du permis de conduire",
+        "de": "Umtausch des Führerscheins",
+        "nl": "omwisseling van het rijbewijs",
+        "ru": "обмен водительского удостоверения",
+        "uk": "обмін посвідчення водія"
+      },
+      "nota": "No es una renovación ni un duplicado.",
+      "revisado": false
+    },
+    {
+      "id": "convenio_canje",
+      "es": "convenio de canje",
+      "categoria": "concepto",
+      "definicion": "Acuerdo entre España y otro país que permite cambiar el permiso de ese país sin hacer el examen completo, en las condiciones que fije el acuerdo.",
+      "ejemplo": "Si no hay convenio de canje, tendrá que sacarse el permiso español.",
+      "traducciones": {
+        "en": "licence exchange agreement",
+        "fr": "accord d'échange de permis",
+        "de": "Abkommen über den Führerscheinumtausch",
+        "nl": "overeenkomst inzake omwisseling van rijbewijzen",
+        "ru": "соглашение об обмене водительских удостоверений",
+        "uk": "угода про обмін посвідчень водія"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "residencia_normal",
+      "es": "residencia normal",
+      "categoria": "concepto",
+      "definicion": "Lugar donde una persona vive habitualmente; en tráfico, determina cuándo un permiso extranjero queda sometido a las normas españolas.",
+      "ejemplo": "Lleva dos años de residencia normal en España, así que debe renovar su permiso sin caducidad.",
+      "traducciones": {
+        "en": "normal residence",
+        "fr": "résidence normale",
+        "de": "ordentlicher Wohnsitz",
+        "nl": "gewone verblijfplaats",
+        "ru": "обычное место жительства",
+        "uk": "звичайне місце проживання"
+      },
+      "nota": "Término de la normativa europea de permisos; no es lo mismo que «residencia legal».",
+      "revisado": false
+    },
+    {
+      "id": "prorroga_vigencia",
+      "es": "prórroga de vigencia",
+      "categoria": "tramite",
+      "definicion": "Renovación del permiso de conducir cuando caduca, tras pasar el reconocimiento médico.",
+      "ejemplo": "La prórroga de vigencia puede solicitarse hasta tres meses antes de la caducidad.",
+      "traducciones": {
+        "en": "renewal of the driving licence",
+        "fr": "renouvellement du permis de conduire",
+        "de": "Verlängerung der Gültigkeit des Führerscheins",
+        "nl": "verlenging van het rijbewijs",
+        "ru": "продление срока действия удостоверения",
+        "uk": "продовження строку дії посвідчення"
+      },
+      "nota": "En el habla corriente se dice «renovar el carné».",
+      "revisado": false
+    },
+    {
+      "id": "crc",
+      "es": "Centro de Reconocimiento de Conductores (CRC)",
+      "categoria": "institucion",
+      "definicion": "Centro privado autorizado donde médicos y psicólogos evalúan si una persona está en condiciones de conducir.",
+      "ejemplo": "Primero tiene que pasar por el Centro de Reconocimiento de Conductores.",
+      "traducciones": {
+        "en": "driver medical assessment centre (CRC)",
+        "fr": "centre d'examen médical des conducteurs (CRC)",
+        "de": "Untersuchungsstelle für Fahrtauglichkeit (CRC)",
+        "nl": "keuringscentrum voor rijgeschiktheid (CRC)",
+        "ru": "центр медицинского освидетельствования водителей (CRC)",
+        "uk": "центр медичного огляду водіїв (CRC)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "informe_aptitud",
+      "es": "informe de aptitud psicofísica",
+      "categoria": "documento",
+      "definicion": "Certificado del CRC que dice si la persona es apta, no apta o apta con restricciones para conducir.",
+      "ejemplo": "El informe de aptitud psicofísica dice «apto con restricciones: uso obligatorio de gafas».",
+      "traducciones": {
+        "en": "medical fitness-to-drive report",
+        "fr": "certificat d'aptitude physique et mentale à la conduite",
+        "de": "ärztliches und psychologisches Gutachten zur Fahreignung",
+        "nl": "verklaring van medische rijgeschiktheid",
+        "ru": "медицинское заключение о годности к управлению ТС",
+        "uk": "медичний висновок про придатність до керування ТЗ"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "permiso_puntos",
+      "es": "permiso por puntos",
+      "categoria": "concepto",
+      "definicion": "Sistema por el que el conductor tiene un saldo de puntos (12 de partida, hasta 15) que pierde con ciertas infracciones firmes; si llega a cero, pierde el permiso.",
+      "ejemplo": "Esta infracción lleva aparejada la pérdida de dos puntos.",
+      "traducciones": {
+        "en": "penalty points system",
+        "fr": "permis à points",
+        "de": "Punktesystem (Führerschein auf Punktebasis)",
+        "nl": "puntenrijbewijs",
+        "ru": "балльная система водительских прав",
+        "uk": "бальна система посвідчення водія"
+      },
+      "nota": "En algunos países se suman puntos negativos; en España se restan del saldo.",
+      "revisado": false
+    },
+    {
+      "id": "detraccion_puntos",
+      "es": "detracción de puntos",
+      "categoria": "formula",
+      "definicion": "Resta de puntos del permiso cuando la sanción es firme.",
+      "ejemplo": "La detracción de puntos se producirá cuando la sanción sea firme.",
+      "traducciones": {
+        "en": "deduction of penalty points",
+        "fr": "retrait de points",
+        "de": "Abzug von Punkten",
+        "nl": "aftrek van punten",
+        "ru": "снятие баллов",
+        "uk": "зняття балів"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "permiso_circulacion",
+      "es": "permiso de circulación",
+      "categoria": "documento",
+      "definicion": "Documento del vehículo que acredita quién es su titular y que puede circular.",
+      "ejemplo": "Al vender el coche hay que entregar el permiso de circulación.",
+      "traducciones": {
+        "en": "vehicle registration certificate",
+        "fr": "certificat d'immatriculation (carte grise)",
+        "de": "Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+        "nl": "kentekenbewijs",
+        "ru": "свидетельство о регистрации ТС",
+        "uk": "свідоцтво про реєстрацію ТЗ"
+      },
+      "nota": "Falso amigo: no es el permiso de conducir.",
+      "revisado": false
+    },
+    {
+      "id": "ficha_tecnica",
+      "es": "tarjeta ITV / ficha técnica",
+      "categoria": "documento",
+      "definicion": "Documento con las características técnicas del vehículo y las anotaciones de las inspecciones.",
+      "ejemplo": "La ficha técnica indica la masa máxima autorizada y el número de plazas.",
+      "traducciones": {
+        "en": "vehicle technical data card (tarjeta ITV)",
+        "fr": "fiche technique du véhicule (tarjeta ITV)",
+        "de": "technisches Datenblatt des Fahrzeugs (tarjeta ITV)",
+        "nl": "technische kaart van het voertuig (tarjeta ITV)",
+        "ru": "технический паспорт ТС (tarjeta ITV)",
+        "uk": "технічний паспорт ТЗ (tarjeta ITV)"
+      },
+      "nota": "No es el informe de la última ITV.",
+      "revisado": false
+    },
+    {
+      "id": "titular",
+      "es": "titular (del vehículo)",
+      "categoria": "persona",
+      "definicion": "Persona a cuyo nombre figura el vehículo en el Registro de Vehículos; recibe las notificaciones.",
+      "ejemplo": "Como titular del vehículo, se le requiere para que identifique al conductor.",
+      "traducciones": {
+        "en": "registered keeper",
+        "fr": "titulaire du certificat d'immatriculation",
+        "de": "Halter",
+        "nl": "kentekenhouder",
+        "ru": "владелец ТС (зарегистрированный)",
+        "uk": "власник ТЗ (зареєстрований)"
+      },
+      "nota": "No siempre es quien conducía.",
+      "revisado": false
+    },
+    {
+      "id": "conductor_habitual",
+      "es": "conductor habitual",
+      "categoria": "persona",
+      "definicion": "Persona que el titular comunica a Tráfico como quien conduce normalmente el vehículo; asume la obligación de identificar.",
+      "ejemplo": "Si comunica un conductor habitual, el titular queda exonerado de identificar.",
+      "traducciones": {
+        "en": "regular (main) driver",
+        "fr": "conducteur habituel",
+        "de": "ständiger Fahrer",
+        "nl": "vaste bestuurder",
+        "ru": "постоянный водитель",
+        "uk": "постійний водій"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "identificacion_conductor",
+      "es": "identificación del conductor",
+      "categoria": "tramite",
+      "definicion": "Obligación del titular de decir a Tráfico, con datos veraces, quién conducía cuando se cometió la infracción.",
+      "ejemplo": "Tiene veinte días naturales para la identificación del conductor.",
+      "traducciones": {
+        "en": "identification of the driver",
+        "fr": "désignation du conducteur",
+        "de": "Benennung des Fahrers",
+        "nl": "bestuurdersaanwijzing",
+        "ru": "указание водителя",
+        "uk": "зазначення водія"
+      },
+      "nota": "No identificar o identificar falsamente es infracción muy grave.",
+      "revisado": false
+    },
+    {
+      "id": "boletin_denuncia",
+      "es": "boletín de denuncia",
+      "categoria": "documento",
+      "definicion": "Impreso que entrega el agente en el momento de la infracción y que inicia el procedimiento sancionador.",
+      "ejemplo": "El guardia civil le entregó el boletín de denuncia en el arcén.",
+      "traducciones": {
+        "en": "traffic ticket (on-the-spot notice)",
+        "fr": "avis de contravention",
+        "de": "Anzeige (Verwarnungs-/Bußgeldbeleg)",
+        "nl": "bekeuring (proces-verbaal ter plaatse)",
+        "ru": "протокол о нарушении ПДД",
+        "uk": "протокол про порушення ПДР"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "denuncia_trafico",
+      "es": "denuncia (de tráfico)",
+      "categoria": "concepto",
+      "definicion": "Acto por el que un agente comunica una presunta infracción y se abre el expediente de multa. No es una denuncia penal.",
+      "ejemplo": "La denuncia no se notificó en el acto porque se captó por radar.",
+      "traducciones": {
+        "en": "traffic offence report",
+        "fr": "procès-verbal d'infraction",
+        "de": "Verkehrsanzeige",
+        "nl": "proces-verbaal van een verkeersovertreding",
+        "ru": "протокол о нарушении (в сфере ДД)",
+        "uk": "протокол про порушення (у сфері ДР)"
+      },
+      "nota": "Puede asustar al cliente: no implica delito.",
+      "revisado": false
+    },
+    {
+      "id": "notificacion_sancion",
+      "es": "notificación de denuncia / de sanción",
+      "categoria": "documento",
+      "definicion": "Escrito oficial que informa de la multa, su importe, los puntos y las opciones y plazos del interesado.",
+      "ejemplo": "Le ha llegado una notificación de denuncia por exceso de velocidad.",
+      "traducciones": {
+        "en": "notice of traffic offence / penalty notice",
+        "fr": "avis de contravention / notification de sanction",
+        "de": "Anhörungsbogen / Bußgeldbescheid",
+        "nl": "kennisgeving van een overtreding / boetebeschikking",
+        "ru": "уведомление о нарушении / о штрафе",
+        "uk": "повідомлення про порушення / про штраф"
+      },
+      "nota": "En alemán distinguir el aviso inicial (Anhörungsbogen) de la resolución (Bußgeldbescheid).",
+      "revisado": false
+    },
+    {
+      "id": "presunta_infraccion",
+      "es": "presunta infracción",
+      "categoria": "formula",
+      "definicion": "Infracción que se atribuye a alguien pero que todavía no está confirmada por una sanción firme.",
+      "ejemplo": "Se le notifica la presunta infracción del artículo 76.a).",
+      "traducciones": {
+        "en": "alleged offence",
+        "fr": "infraction présumée",
+        "de": "mutmaßlicher Verstoß",
+        "nl": "vermeende overtreding",
+        "ru": "предполагаемое нарушение",
+        "uk": "імовірне порушення"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "dias_naturales",
+      "es": "días naturales",
+      "categoria": "concepto",
+      "definicion": "Todos los días del calendario, incluidos sábados, domingos y festivos.",
+      "ejemplo": "Dispone de veinte días naturales contados desde el día siguiente al de la notificación.",
+      "traducciones": {
+        "en": "calendar days",
+        "fr": "jours calendaires",
+        "de": "Kalendertage",
+        "nl": "kalenderdagen",
+        "ru": "календарные дни",
+        "uk": "календарні дні"
+      },
+      "nota": "Distinto de «días hábiles» (sin sábados, domingos ni festivos).",
+      "revisado": false
+    },
+    {
+      "id": "pago_reduccion",
+      "es": "pago con reducción del 50 %",
+      "categoria": "formula",
+      "definicion": "Pagar la multa en los 20 días naturales siguientes a la notificación y pagar solo la mitad, renunciando a alegar.",
+      "ejemplo": "Si opta por el pago con reducción del 50 %, abonará 150 euros.",
+      "traducciones": {
+        "en": "50% reduced early payment",
+        "fr": "paiement minoré de 50 %",
+        "de": "Zahlung mit 50 % Ermäßigung",
+        "nl": "betaling met 50 % korting",
+        "ru": "оплата со скидкой 50 %",
+        "uk": "оплата зі знижкою 50 %"
+      },
+      "nota": "No equivale a «sin consecuencias»: la sanción es firme y se restan los puntos.",
+      "revisado": false
+    },
+    {
+      "id": "procedimiento_abreviado",
+      "es": "procedimiento sancionador abreviado",
+      "categoria": "concepto",
+      "definicion": "Forma de terminar la multa pagando con reducción: se cierra el expediente sin resolución expresa.",
+      "ejemplo": "El pago voluntario conlleva la aplicación del procedimiento sancionador abreviado.",
+      "traducciones": {
+        "en": "fast-track penalty procedure (reduced payment)",
+        "fr": "procédure de sanction simplifiée",
+        "de": "verkürztes Bußgeldverfahren",
+        "nl": "verkorte boeteprocedure",
+        "ru": "упрощённая процедура наложения штрафа",
+        "uk": "спрощена процедура накладення штрафу"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "alegaciones",
+      "es": "alegaciones",
+      "categoria": "tramite",
+      "definicion": "Escrito en el que el interesado explica su versión y aporta pruebas antes de que se resuelva.",
+      "ejemplo": "Puede formular alegaciones y aportar las pruebas que estime oportunas.",
+      "traducciones": {
+        "en": "representations / written submissions",
+        "fr": "observations / moyens de défense",
+        "de": "Einwendungen / Stellungnahme",
+        "nl": "bezwaren / zienswijze",
+        "ru": "возражения (письменные объяснения)",
+        "uk": "заперечення (письмові пояснення)"
+      },
+      "nota": "Falso amigo con el inglés «allegations» (acusaciones).",
+      "revisado": false
+    },
+    {
+      "id": "recurso_reposicion",
+      "es": "recurso de reposición",
+      "categoria": "tramite",
+      "definicion": "Recurso que se presenta ante el mismo órgano que dictó la resolución; en tráfico es potestativo y hay un mes para presentarlo.",
+      "ejemplo": "Contra esta resolución puede interponer recurso de reposición en el plazo de un mes.",
+      "traducciones": {
+        "en": "application for reconsideration (recurso de reposición)",
+        "fr": "recours gracieux (recurso de reposición)",
+        "de": "Widerspruch bei der erlassenden Behörde (recurso de reposición)",
+        "nl": "bezwaarschrift bij hetzelfde orgaan (recurso de reposición)",
+        "ru": "жалоба в орган, вынесший решение (recurso de reposición)",
+        "uk": "скарга до органу, що ухвалив рішення (recurso de reposición)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "firmeza",
+      "es": "firme en vía administrativa",
+      "categoria": "formula",
+      "definicion": "Situación en la que la sanción ya no se puede recurrir ante la Administración; desde ahí produce efectos (puntos, cobro).",
+      "ejemplo": "La sanción será firme en vía administrativa desde el momento del pago.",
+      "traducciones": {
+        "en": "final at administrative level",
+        "fr": "définitive au stade administratif",
+        "de": "verwaltungsrechtlich bestandskräftig",
+        "nl": "administratief onherroepelijk",
+        "ru": "окончательное в административном порядке",
+        "uk": "остаточне в адміністративному порядку"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "dev",
+      "es": "Dirección Electrónica Vial (DEV)",
+      "categoria": "sigla",
+      "definicion": "Buzón electrónico de la DGT donde se reciben las notificaciones de tráfico; si no se abre en 10 días naturales, se entienden rechazadas.",
+      "ejemplo": "Como tiene DEV, la multa no le llegará por correo postal.",
+      "traducciones": {
+        "en": "electronic road-traffic mailbox (DEV)",
+        "fr": "boîte électronique de notification routière (DEV)",
+        "de": "elektronisches Verkehrspostfach (DEV)",
+        "nl": "elektronische verkeersbrievenbus (DEV)",
+        "ru": "электронный почтовый ящик DGT (DEV)",
+        "uk": "електронна поштова скринька DGT (DEV)"
+      },
+      "nota": "Sin equivalente: explicar qué es y mantener la sigla.",
+      "revisado": false
+    },
+    {
+      "id": "teu",
+      "es": "Tablón Edictal Único (TEU)",
+      "categoria": "sigla",
+      "definicion": "Sección del BOE donde se publican las notificaciones que no se han podido entregar; a los 20 días naturales se dan por notificadas.",
+      "ejemplo": "Su multa se publicó en el Tablón Edictal Único porque el cartero no le encontró.",
+      "traducciones": {
+        "en": "Official Gazette single notice board (TEU)",
+        "fr": "tableau unique des avis officiels du BOE (TEU)",
+        "de": "einheitliche Bekanntmachungstafel im Staatsanzeiger (TEU)",
+        "nl": "centraal elektronisch mededelingenbord in het Staatsblad (TEU)",
+        "ru": "единая доска официальных извещений BOE (TEU)",
+        "uk": "єдина дошка офіційних оголошень BOE (TEU)"
+      },
+      "nota": "La ley de tráfico menciona además el TESTRA (art. 92).",
+      "revisado": false
+    },
+    {
+      "id": "inmovilizacion",
+      "es": "inmovilización del vehículo",
+      "categoria": "formula",
+      "definicion": "Orden de que el vehículo no se mueva hasta que se resuelva la causa (falta de seguro, ITV, impago de la multa por no residentes…).",
+      "ejemplo": "El agente ordenó la inmovilización del vehículo por no tener seguro.",
+      "traducciones": {
+        "en": "immobilisation of the vehicle",
+        "fr": "immobilisation du véhicule",
+        "de": "Stilllegung / Festhalten des Fahrzeugs",
+        "nl": "immobilisatie van het voertuig",
+        "ru": "задержание (обездвиживание) ТС",
+        "uk": "затримання (знерухомлення) ТЗ"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "itv",
+      "es": "Inspección Técnica de Vehículos (ITV)",
+      "categoria": "sigla",
+      "definicion": "Revisión técnica obligatoria y periódica del vehículo en una estación autorizada.",
+      "ejemplo": "Su coche tiene más de diez años: la ITV es anual.",
+      "traducciones": {
+        "en": "roadworthiness test (ITV, cf. MOT)",
+        "fr": "contrôle technique (ITV)",
+        "de": "Hauptuntersuchung (ITV, vgl. TÜV)",
+        "nl": "APK-keuring (ITV)",
+        "ru": "технический осмотр (ITV)",
+        "uk": "технічний огляд (ITV)"
+      },
+      "nota": "La referencia a MOT/TÜV es orientativa para el cliente.",
+      "revisado": false
+    },
+    {
+      "id": "resultado_desfavorable",
+      "es": "resultado desfavorable",
+      "categoria": "concepto",
+      "definicion": "Resultado de la ITV con algún defecto grave: el coche solo puede ir al taller y volver a la ITV en dos meses.",
+      "ejemplo": "Resultado de la inspección: desfavorable.",
+      "traducciones": {
+        "en": "failed (major defects) — vehicle may only go to the garage",
+        "fr": "défavorable (défaillances majeures)",
+        "de": "nicht bestanden (erhebliche Mängel)",
+        "nl": "afgekeurd (ernstige gebreken)",
+        "ru": "неудовлетворительный (серьёзные дефекты)",
+        "uk": "незадовільний (серйозні дефекти)"
+      },
+      "nota": "No es lo mismo que «negativa».",
+      "revisado": false
+    },
+    {
+      "id": "resultado_negativo",
+      "es": "resultado negativo",
+      "categoria": "concepto",
+      "definicion": "Resultado de la ITV con algún defecto muy grave: el coche no puede circular y debe salir en grúa.",
+      "ejemplo": "Con resultado negativo, el vehículo debe trasladarse por medios ajenos.",
+      "traducciones": {
+        "en": "failed (dangerous defects) — vehicle must not be driven",
+        "fr": "défavorable avec défaillances critiques (interdiction de circuler)",
+        "de": "nicht bestanden (gefährliche Mängel, verkehrsunsicher)",
+        "nl": "afgekeurd (gevaarlijke gebreken, rijverbod)",
+        "ru": "отрицательный (опасные дефекты, движение запрещено)",
+        "uk": "негативний (небезпечні дефекти, рух заборонено)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "defectos_itv",
+      "es": "defecto leve / grave / muy grave (DL / DG / DMG)",
+      "categoria": "sigla",
+      "definicion": "Calificación de los fallos encontrados en la ITV según su efecto en la seguridad y el medio ambiente.",
+      "ejemplo": "Desgaste de pastillas: DG.",
+      "traducciones": {
+        "en": "minor / major / dangerous defect",
+        "fr": "défaillance mineure / majeure / critique",
+        "de": "geringer / erheblicher / gefährlicher Mangel",
+        "nl": "licht / ernstig / gevaarlijk gebrek",
+        "ru": "незначительный / серьёзный / опасный дефект",
+        "uk": "незначний / серйозний / небезпечний дефект"
+      },
+      "nota": "Equivalencias según la Directiva 2014/45/UE en cada idioma oficial [revisar].",
+      "revisado": false
+    },
+    {
+      "id": "v19",
+      "es": "distintivo V-19",
+      "categoria": "documento",
+      "definicion": "Pegatina que se coloca en el parabrisas y acredita que el vehículo ha pasado la ITV.",
+      "ejemplo": "Con resultado favorable le dan el distintivo V-19.",
+      "traducciones": {
+        "en": "ITV pass sticker (V-19)",
+        "fr": "vignette de contrôle technique (V-19)",
+        "de": "Prüfplakette (V-19)",
+        "nl": "keuringssticker (V-19)",
+        "ru": "наклейка о прохождении техосмотра (V-19)",
+        "uk": "наліпка про проходження техогляду (V-19)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "distintivo_ambiental",
+      "es": "distintivo ambiental",
+      "categoria": "documento",
+      "definicion": "Etiqueta de la DGT (0, ECO, C, B) que clasifica el vehículo según sus emisiones; condiciona el acceso a zonas de bajas emisiones.",
+      "ejemplo": "Su coche diésel de 2016 tiene distintivo ambiental C.",
+      "traducciones": {
+        "en": "environmental (emissions) label",
+        "fr": "vignette environnementale (DGT)",
+        "de": "Umweltplakette (DGT)",
+        "nl": "milieusticker (DGT)",
+        "ru": "экологическая наклейка (DGT)",
+        "uk": "екологічна наліпка (DGT)"
+      },
+      "nota": "No es lo mismo que el V-19.",
+      "revisado": false
+    },
+    {
+      "id": "matriculacion",
+      "es": "matriculación",
+      "categoria": "tramite",
+      "definicion": "Inscripción de un vehículo en el Registro de Vehículos con asignación de matrícula española.",
+      "ejemplo": "Para la matriculación de su coche británico necesita la ITV de importación.",
+      "traducciones": {
+        "en": "vehicle registration",
+        "fr": "immatriculation",
+        "de": "Zulassung",
+        "nl": "inschrijving (registratie) van het voertuig",
+        "ru": "регистрация ТС (постановка на учёт)",
+        "uk": "реєстрація ТЗ"
+      },
+      "nota": "«Matrícula» es también la placa.",
+      "revisado": false
+    },
+    {
+      "id": "impuesto_matriculacion",
+      "es": "Impuesto Especial sobre Determinados Medios de Transporte (impuesto de matriculación)",
+      "categoria": "concepto",
+      "definicion": "Impuesto estatal que se paga al matricular por primera vez un vehículo en España, según sus emisiones.",
+      "ejemplo": "La gestoría le ha presentado el modelo del impuesto de matriculación.",
+      "traducciones": {
+        "en": "registration tax (special tax on certain means of transport)",
+        "fr": "taxe d'immatriculation",
+        "de": "Zulassungssteuer",
+        "nl": "registratiebelasting",
+        "ru": "налог на регистрацию ТС",
+        "uk": "податок на реєстрацію ТЗ"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ivtm",
+      "es": "Impuesto sobre Vehículos de Tracción Mecánica (IVTM)",
+      "categoria": "sigla",
+      "definicion": "Impuesto municipal anual que paga el titular del vehículo; se conoce como «impuesto de circulación» o «sello».",
+      "ejemplo": "El IVTM de este año lo ha pagado el vendedor.",
+      "traducciones": {
+        "en": "municipal vehicle tax (IVTM)",
+        "fr": "taxe municipale sur les véhicules (IVTM)",
+        "de": "kommunale Kfz-Steuer (IVTM)",
+        "nl": "gemeentelijke motorrijtuigenbelasting (IVTM)",
+        "ru": "муниципальный налог на транспортные средства (IVTM)",
+        "uk": "муніципальний податок на транспортні засоби (IVTM)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "transferencia",
+      "es": "transferencia (cambio de titularidad)",
+      "categoria": "tramite",
+      "definicion": "Trámite en Tráfico para que el vehículo pase a nombre del comprador y se expida un nuevo permiso de circulación.",
+      "ejemplo": "El comprador tiene treinta días para hacer la transferencia.",
+      "traducciones": {
+        "en": "change of registered keeper (transfer of ownership)",
+        "fr": "changement de titulaire (mutation)",
+        "de": "Halterwechsel (Umschreibung)",
+        "nl": "overschrijving van het kenteken",
+        "ru": "переоформление ТС на нового владельца",
+        "uk": "переоформлення ТЗ на нового власника"
+      },
+      "nota": "Falso amigo: no es una transferencia bancaria.",
+      "revisado": false
+    },
+    {
+      "id": "notificacion_venta",
+      "es": "notificación de venta",
+      "categoria": "tramite",
+      "definicion": "Comunicación del vendedor a Tráfico de que ha vendido el vehículo; plazo de diez días.",
+      "ejemplo": "Si no hace la notificación de venta, seguirá siendo titular a efectos de tráfico.",
+      "traducciones": {
+        "en": "notification of sale to the traffic authority",
+        "fr": "déclaration de cession",
+        "de": "Veräußerungsanzeige",
+        "nl": "melding van verkoop",
+        "ru": "уведомление о продаже ТС",
+        "uk": "повідомлення про продаж ТЗ"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "transmitente_adquirente",
+      "es": "transmitente / adquirente",
+      "categoria": "persona",
+      "definicion": "Quien transmite (vende, dona) y quien adquiere (compra, recibe) el vehículo.",
+      "ejemplo": "Constará la identificación del transmitente y del adquirente.",
+      "traducciones": {
+        "en": "transferor / transferee",
+        "fr": "cédant / acquéreur",
+        "de": "Veräußerer / Erwerber",
+        "nl": "vervreemder / verkrijger",
+        "ru": "отчуждатель / приобретатель",
+        "uk": "відчужувач / набувач"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "contrato_compraventa",
+      "es": "contrato de compraventa",
+      "categoria": "documento",
+      "definicion": "Documento por el que el vendedor transmite el vehículo y el comprador paga el precio; es el título para la transferencia.",
+      "ejemplo": "Lleve el contrato de compraventa firmado por las dos partes.",
+      "traducciones": {
+        "en": "sale and purchase agreement",
+        "fr": "contrat de vente",
+        "de": "Kaufvertrag",
+        "nl": "koopovereenkomst",
+        "ru": "договор купли-продажи",
+        "uk": "договір купівлі-продажу"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "itp",
+      "es": "Impuesto sobre Transmisiones Patrimoniales (ITP)",
+      "categoria": "sigla",
+      "definicion": "Impuesto autonómico que paga el comprador de un vehículo usado a un particular.",
+      "ejemplo": "El ITP se liquida en la Agencia Tributaria de Andalucía.",
+      "traducciones": {
+        "en": "transfer tax (ITP)",
+        "fr": "droits de mutation (ITP)",
+        "de": "Steuer auf Vermögensübertragungen (ITP)",
+        "nl": "overdrachtsbelasting (ITP)",
+        "ru": "налог на передачу имущества (ITP)",
+        "uk": "податок на передачу майна (ITP)"
+      },
+      "nota": "Equivalentes aproximados: explicar siempre qué grava.",
+      "revisado": false
+    },
+    {
+      "id": "libre_cargas",
+      "es": "libre de cargas",
+      "categoria": "formula",
+      "definicion": "El vehículo no tiene embargos, reservas de dominio, hipotecas ni otras limitaciones inscritas.",
+      "ejemplo": "Se vende libre de cargas y gravámenes.",
+      "traducciones": {
+        "en": "free of encumbrances",
+        "fr": "libre de toute charge",
+        "de": "lastenfrei",
+        "nl": "vrij van lasten",
+        "ru": "свободный от обременений",
+        "uk": "вільний від обтяжень"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "baja_vehiculo",
+      "es": "baja (definitiva / temporal) del vehículo",
+      "categoria": "tramite",
+      "definicion": "Retirada del vehículo del Registro: definitiva (desguace, exportación) o temporal (máximo un año, o por robo).",
+      "ejemplo": "Ha pedido la baja definitiva por traslado del vehículo a otro país.",
+      "traducciones": {
+        "en": "deregistration (permanent / temporary)",
+        "fr": "retrait de la circulation (définitif / temporaire)",
+        "de": "Abmeldung / Außerbetriebsetzung (endgültig / vorübergehend)",
+        "nl": "schorsing / uitschrijving van het voertuig",
+        "ru": "снятие ТС с учёта (окончательное / временное)",
+        "uk": "зняття ТЗ з обліку (остаточне / тимчасове)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "seguro_obligatorio",
+      "es": "seguro obligatorio (de responsabilidad civil)",
+      "categoria": "concepto",
+      "definicion": "Seguro mínimo exigido para circular; cubre los daños causados a terceros.",
+      "ejemplo": "En la ITV comprueban que tiene el seguro obligatorio en vigor.",
+      "traducciones": {
+        "en": "compulsory motor (third-party liability) insurance",
+        "fr": "assurance responsabilité civile obligatoire",
+        "de": "Kfz-Haftpflichtversicherung (Pflichtversicherung)",
+        "nl": "verplichte WA-verzekering",
+        "ru": "обязательное страхование автогражданской ответственности",
+        "uk": "обов'язкове страхування цивільної відповідальності (ОСЦПВ)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "carta_verde",
+      "es": "Carta Verde",
+      "categoria": "documento",
+      "definicion": "Certificado internacional que acredita que el vehículo tiene seguro en los países del sistema de Carta Verde.",
+      "ejemplo": "Para ir a Marruecos con el coche le pedirán la Carta Verde.",
+      "traducciones": {
+        "en": "Green Card (international motor insurance certificate)",
+        "fr": "carte verte",
+        "de": "Grüne Karte (Internationale Versicherungskarte)",
+        "nl": "groene kaart (verzekeringsbewijs)",
+        "ru": "«Зелёная карта»",
+        "uk": "«Зелена картка»"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "daa",
+      "es": "Declaración Amistosa de Accidente (DAA) / parte amistoso",
+      "categoria": "documento",
+      "definicion": "Formulario común que firman los conductores implicados en un accidente leve para comunicarlo a sus aseguradoras.",
+      "ejemplo": "Rellenen el parte amistoso y compruebe el croquis antes de firmar.",
+      "traducciones": {
+        "en": "European Accident Statement",
+        "fr": "constat amiable",
+        "de": "Europäischer Unfallbericht",
+        "nl": "Europees aanrijdingsformulier",
+        "ru": "европротокол (извещение о ДТП)",
+        "uk": "європротокол (повідомлення про ДТП)"
+      },
+      "nota": "Firmarlo no es reconocer culpa automáticamente, pero lo marcado cuenta: leer antes de firmar.",
+      "revisado": false
+    },
+    {
+      "id": "siniestro",
+      "es": "siniestro",
+      "categoria": "concepto",
+      "definicion": "En seguros, el hecho que causa el daño (accidente, robo…) y que se comunica a la aseguradora.",
+      "ejemplo": "Debe comunicar el siniestro en un plazo máximo de siete días.",
+      "traducciones": {
+        "en": "insured event / claim",
+        "fr": "sinistre",
+        "de": "Schadensfall",
+        "nl": "schadegeval",
+        "ru": "страховой случай",
+        "uk": "страховий випадок"
+      },
+      "nota": "Suena dramático en español; en seguros es neutro.",
+      "revisado": false
+    }
+  ]
+}

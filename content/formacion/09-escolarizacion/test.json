@@ -1,0 +1,125 @@
+{
+  "unidad": "09",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Una familia rusa te pregunta si su hijo de 10 años, recién llegado, puede ir al colegio aunque los padres aún no tengan permiso de residencia. ¿Qué es correcto?",
+      "opciones": [
+        "No, hasta que tengan la TIE.",
+        "Sí: los menores extranjeros tienen derecho y deber de educación básica, con independencia de la situación de los padres.",
+        "Solo en un colegio privado.",
+        "Solo si están empadronados desde hace un año."
+      ],
+      "correcta": 1,
+      "explicacion": "La Ley Orgánica 4/2000 (art. 9) reconoce a los menores extranjeros el derecho y el deber a la educación básica, gratuita y obligatoria."
+    },
+    {
+      "id": "p2",
+      "enunciado": "La resolución dice: «En el caso de no formalizar la matrícula en el plazo establecido, se entenderá que renuncia a la plaza adjudicada». ¿Cómo se lo explicas al cliente?",
+      "opciones": [
+        "Que puede matricular cuando quiera durante el curso.",
+        "Que la plaza es provisional hasta septiembre.",
+        "Que tiene plaza, pero si no va a matricularlo en esas fechas, la pierde.",
+        "Que ha renunciado a la plaza."
+      ],
+      "correcta": 2,
+      "explicacion": "Admisión no es matrícula: hay que formalizarla en plazo o se pierde la plaza."
+    },
+    {
+      "id": "p3",
+      "enunciado": "Una familia británica quiere que su hija, que estudió en Inglaterra, entre en 2.º de ESO en un instituto público. ¿Necesita convalidar sus estudios en el Ministerio?",
+      "opciones": [
+        "No: para incorporarse a Primaria o ESO no hace falta convalidación; el centro decide el curso.",
+        "Sí, siempre, antes de pedir plaza.",
+        "Sí, pero puede usar el volante condicional.",
+        "Solo si viene de fuera de la UE."
+      ],
+      "correcta": 0,
+      "explicacion": "La Orden de 14 de marzo de 1988 (modificada en 1996) establece que no se hace trámite de convalidación para incorporarse a cualquier curso de Primaria o ESO."
+    },
+    {
+      "id": "p4",
+      "enunciado": "Ha salido la relación provisional y el hijo del cliente no aparece admitido en el primer centro. El cliente cree que no le han contado los puntos de hermano. ¿Qué puede hacer en ese momento?",
+      "opciones": [
+        "Presentar una denuncia en la Policía.",
+        "Esperar a septiembre y pedir cambio.",
+        "Nada: la relación provisional es firme.",
+        "Presentar alegaciones en el trámite de audiencia, dentro del plazo indicado."
+      ],
+      "correcta": 3,
+      "explicacion": "Las listas provisionales abren un trámite de audiencia para alegar errores antes de la resolución definitiva."
+    },
+    {
+      "id": "p5",
+      "enunciado": "El boletín indica en Lengua: «SU». La madre, ucraniana, entiende que su hijo va muy bien. ¿Qué le aclaras?",
+      "opciones": [
+        "Que SU significa sobresaliente.",
+        "Que SU es un aprobado justo, el equivalente a un 5.",
+        "Que SU significa suspenso.",
+        "Que SU significa que la materia no se ha evaluado."
+      ],
+      "correcta": 1,
+      "explicacion": "Escala de RD 157/2022 y RD 217/2022: Insuficiente (IN), Suficiente (SU), Bien (BI), Notable (NT), Sobresaliente (SB). SU es el aprobado mínimo."
+    },
+    {
+      "id": "p6",
+      "enunciado": "En una tutoría, el tutor habla de «iniciar el protocolo de absentismo». La madre pregunta, asustada, si van a expulsar a su hijo. ¿Qué haces?",
+      "opciones": [
+        "Le dices que no se preocupe, que es un trámite sin importancia.",
+        "Le dices que sí, que es el paso previo a la expulsión.",
+        "Trasladas la pregunta al tutor y traduces fielmente su respuesta.",
+        "Le aconsejas cambiar de instituto."
+      ],
+      "correcta": 2,
+      "explicacion": "El acompañante no responde por el profesional ni suaviza o dramatiza: traslada la pregunta y traduce la respuesta."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Un cliente neerlandés te pide: «Tú conoces la zona, ¿qué colegio es mejor, el concertado o el público?». ¿Qué respuesta se ajusta a tu papel?",
+      "opciones": [
+        "Explicas qué es cada tipo de centro y dónde informarse (web, jornadas de puertas abiertas, secretaría); la elección es suya.",
+        "Le recomiendas el concertado porque tiene más horas de inglés.",
+        "Le recomiendas el que tenga mejores notas en la prueba de acceso.",
+        "Le dices que el público, porque es gratis y el concertado no."
+      ],
+      "correcta": 0,
+      "explicacion": "No se aconseja qué colegio elegir. Además, las enseñanzas concertadas también son gratuitas."
+    },
+    {
+      "id": "p8",
+      "enunciado": "La resolución de adjudicación dice: «Contra la presente resolución, que no pone fin a la vía administrativa, podrá interponerse recurso de alzada… en el plazo de un mes». El cliente quiere recurrir y no matricular hasta que le contesten. ¿Qué le explicas?",
+      "opciones": [
+        "Que recurrir paraliza automáticamente el plazo de matrícula.",
+        "Que el recurso de alzada solo se puede presentar ante un juez.",
+        "Que el plazo para recurrir es de diez días.",
+        "Que, en general, recurrir no suspende el plazo de matrícula, y que lo consulte con un abogado si piensa recurrir."
+      ],
+      "correcta": 3,
+      "explicacion": "Ley 39/2015, art. 117: la interposición de un recurso, en general, no suspende la ejecución del acto. Art. 122: alzada, un mes. La valoración jurídica corresponde a un abogado."
+    },
+    {
+      "id": "p9",
+      "enunciado": "En la solicitud de admisión aparece: «☐ Autorizo a la Consejería a consultar los datos de empadronamiento y de renta». ¿Qué significa marcarla?",
+      "opciones": [
+        "Que el cliente renuncia a los puntos de renta.",
+        "Que la Administración comprobará esos datos directamente y el cliente no tendrá que aportar esos certificados.",
+        "Que el cliente acepta que el centro publique sus ingresos.",
+        "Que el cliente autoriza a la Policía a revisar su domicilio."
+      ],
+      "correcta": 1,
+      "explicacion": "Si autoriza la consulta, la Administración la hace de oficio; si se opone, debe aportar él la documentación."
+    },
+    {
+      "id": "p10",
+      "enunciado": "La orientadora pide el consentimiento de los padres para una evaluación psicopedagógica. El padre está de viaje y la madre te pide que firmes tú «como testigo» en su lugar. ¿Qué haces?",
+      "opciones": [
+        "Firmas como testigo, ya que la madre está de acuerdo.",
+        "Firmas con tu nombre y pones «por ausencia».",
+        "No firmas: explicas que solo firman los representantes legales y que la madre pregunte a la orientadora cómo proceder con la firma del padre.",
+        "Le aconsejas que no firme nadie hasta que vuelva."
+      ],
+      "correcta": 2,
+      "explicacion": "El acompañante nunca firma por el cliente; las dudas de procedimiento se trasladan al centro, sin aconsejar."
+    }
+  ]
+}

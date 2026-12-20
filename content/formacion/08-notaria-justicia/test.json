@@ -1,0 +1,125 @@
+{
+  "unidad": "08",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Tu clienta necesita presentar su escritura de compraventa en el banco. Tiene una copia sin firmas que pone 'copia simple'. ¿Qué le dices?",
+      "opciones": [
+        "Que sirve igual, porque la ha hecho el notario.",
+        "Que la copia simple es solo informativa; el banco suele pedir copia autorizada, que se solicita al notario que tiene el protocolo.",
+        "Que debe pedirla al Registro de la Propiedad.",
+        "Que tiene que volver a firmar la escritura."
+      ],
+      "correcta": 1,
+      "explicacion": "La copia autorizada es la que tiene valor de escritura pública; la simple es informativa (RN arts. 221 y 224). Las copias las expide el notario que custodia el protocolo."
+    },
+    {
+      "id": "p2",
+      "enunciado": "En una nota simple aparece: 'Anotación preventiva de embargo letra A sobre la mitad indivisa de D. Arne Hansen'. ¿Qué significa?",
+      "opciones": [
+        "Que el piso entero está embargado por Hacienda.",
+        "Que la finca tiene una servidumbre de paso.",
+        "Que hay un embargo anotado en el Registro que afecta a la mitad del piso que pertenece a ese titular.",
+        "Que la nota simple ha caducado."
+      ],
+      "correcta": 2,
+      "explicacion": "La anotación de embargo recae sobre la cuota del deudor (su mitad indivisa) y conviene que el cliente lo consulte con notario o abogado antes de comprar."
+    },
+    {
+      "id": "p3",
+      "enunciado": "Un cliente británico recibe una cédula de requerimiento en un proceso monitorio. Está de viaje y la recogió el conserje. ¿Qué es correcto?",
+      "opciones": [
+        "El plazo no empieza hasta que él la lea personalmente.",
+        "Como es extranjero, el juzgado debe enviársela traducida antes de que corra el plazo.",
+        "Tiene dos meses para responder.",
+        "La entrega al conserje produce efectos; el plazo de 20 días hábiles corre desde el día siguiente a la entrega."
+      ],
+      "correcta": 3,
+      "explicacion": "La LEC (art. 161.3) permite la entrega en sobre cerrado al conserje o a persona mayor de 14 años en el domicilio, con plenos efectos. Los plazos corren desde el día siguiente (art. 133)."
+    },
+    {
+      "id": "p4",
+      "enunciado": "En el monitorio, ¿qué pasa si el deudor no paga ni se opone en el plazo?",
+      "opciones": [
+        "Se termina el monitorio, el acreedor puede pedir la ejecución (embargo) y el deudor no podrá discutir después la deuda en un juicio ordinario.",
+        "No pasa nada hasta que haya un juicio con vista.",
+        "Se archiva automáticamente la reclamación.",
+        "Se le impone una multa administrativa."
+      ],
+      "correcta": 0,
+      "explicacion": "LEC art. 816: decreto que termina el monitorio, despacho de ejecución y prohibición de reclamar después en proceso ordinario."
+    },
+    {
+      "id": "p5",
+      "enunciado": "En la notaría, la otorgante extranjera no entiende bien el español y la notaria no habla su idioma. Según el Reglamento Notarial (art. 150), ¿qué ocurre?",
+      "opciones": [
+        "Se firma igualmente porque el acompañante está presente.",
+        "La escritura no puede otorgarse nunca.",
+        "Interviene un intérprete designado por la otorgante, que traduce, declara la conformidad de la traducción y firma la escritura; la notaria debe quedar convencida de que la otorgante entiende.",
+        "El notario nombra siempre un traductor jurado del Ministerio."
+      ],
+      "correcta": 2,
+      "explicacion": "El RN art. 150 prevé el intérprete designado por el otorgante, que consta y firma. El notario decide si la comprensión está garantizada (art. 193)."
+    },
+    {
+      "id": "p6",
+      "enunciado": "En una vista de juicio verbal, el letrado de la Administración de Justicia te propone que hagas tú de intérprete de tu cliente 'para no suspender'. ¿Qué haces?",
+      "opciones": [
+        "Aceptas, porque la ley permite habilitar a cualquier persona que conozca la lengua.",
+        "Aceptas, pero solo para las preguntas fáciles.",
+        "Te vas de la sala.",
+        "Declinas con respeto: explicas que estás como acompañante del cliente y pides que se designe un intérprete del juzgado."
+      ],
+      "correcta": 3,
+      "explicacion": "Aunque la LEC (art. 143) permite habilitar intérpretes, el acompañante no debe asumir ese papel en juicio: no es imparcial respecto a su cliente y la unidad lo excluye expresamente."
+    },
+    {
+      "id": "p7",
+      "enunciado": "¿Qué información da el certificado de últimas voluntades?",
+      "opciones": [
+        "El contenido del testamento y los herederos.",
+        "Si consta testamento en España, ante qué notario, lugar y fecha, sin revelar el contenido.",
+        "Los seguros de vida y sus beneficiarios.",
+        "Las deudas del fallecido."
+      ],
+      "correcta": 1,
+      "explicacion": "Da notario, lugar y fecha; el contenido se obtiene pidiendo copia al notario. Los seguros se piden en otro certificado y no indican el beneficiario."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Un cliente quiere pedir el certificado de últimas voluntades de su padre, fallecido hace 6 días. ¿Qué le explicas?",
+      "opciones": [
+        "Que debe esperar a que pasen quince días desde la defunción y aportar el certificado de defunción.",
+        "Que puede pedirlo ya sin ningún documento.",
+        "Que solo puede pedirlo un abogado.",
+        "Que hay que esperar seis meses."
+      ],
+      "correcta": 0,
+      "explicacion": "Reglamento Notarial, anexo II, art. 5: cualquier persona, acreditada la defunción, una vez transcurridos quince días."
+    },
+    {
+      "id": "p9",
+      "enunciado": "Una clienta ucraniana necesita usar en Marbella su partida de nacimiento ucraniana. ¿Cuál es el orden correcto?",
+      "opciones": [
+        "Traducción jurada en España y después apostilla en España.",
+        "Apostilla en Ucrania sobre el original y después traducción jurada al español (incluyendo la apostilla).",
+        "Legalización en el Ayuntamiento de Marbella.",
+        "No necesita nada si la clienta habla español."
+      ],
+      "correcta": 1,
+      "explicacion": "La apostilla la pone la autoridad del país que emitió el documento y la traducción debe hacerse después para incluirla. [Comprobar que Ucrania sigue siendo parte del Convenio de La Haya.]"
+    },
+    {
+      "id": "p10",
+      "enunciado": "El poder que firmó tu clienta dice: 'El apoderado no podrá sustituir este poder'. Su hijo te pregunta si puede pasárselo a su abogado para que firme. ¿Qué le respondes?",
+      "opciones": [
+        "Que sí, porque es su hijo.",
+        "Que sí, si lo autoriza el abogado.",
+        "Que el poder lo prohíbe expresamente; si su madre quiere cambiarlo, tendría que otorgar un nuevo poder ante notario.",
+        "Que basta con que lo comunique al Registro."
+      ],
+      "correcta": 2,
+      "explicacion": "Sin facultad de sustitución el apoderado no puede transferir el poder. Cambiarlo es decisión de la poderdante ante notario; tú solo explicas lo que dice el documento."
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "unidad": "00",
+  "terminos": [
+    {
+      "id": "acompanante_linguistico",
+      "es": "acompañante lingüístico / acompañante lingüística",
+      "categoria": "persona",
+      "definicion": "Persona que acompaña al cliente en una gestión, interpreta la conversación y le explica el lenguaje, sin valor oficial ni asesoramiento.",
+      "ejemplo": "Soy la acompañante lingüística de la señora; voy a interpretarlo todo.",
+      "traducciones": {
+        "en": "language companion",
+        "fr": "accompagnateur linguistique / accompagnatrice linguistique",
+        "de": "Sprachbegleiter / Sprachbegleiterin",
+        "nl": "taalbegeleider",
+        "ru": "языковой сопровождающий / языковая сопровождающая",
+        "uk": "мовний супровідник / мовна супровідниця"
+      },
+      "nota": "Denominación propia de Costa Companion; no es una profesión regulada. No traducir como «sworn interpreter».",
+      "revisado": false
+    },
+    {
+      "id": "interprete",
+      "es": "intérprete",
+      "categoria": "persona",
+      "definicion": "Persona que traslada oralmente un mensaje de un idioma a otro.",
+      "ejemplo": "El médico pidió que el intérprete se sentara junto a la paciente.",
+      "traducciones": {
+        "en": "interpreter",
+        "fr": "interprète",
+        "de": "Dolmetscher / Dolmetscherin",
+        "nl": "tolk",
+        "ru": "устный переводчик",
+        "uk": "усний перекладач"
+      },
+      "nota": "En ruso y ucraniano «переводчик/перекладач» sin más puede ser oral o escrito; precisar «устный/усний».",
+      "revisado": false
+    },
+    {
+      "id": "traductor",
+      "es": "traductor / traductora",
+      "categoria": "persona",
+      "definicion": "Persona que traslada por escrito un texto de un idioma a otro.",
+      "ejemplo": "Para el certificado de nacimiento necesitas un traductor, no un intérprete.",
+      "traducciones": {
+        "en": "translator",
+        "fr": "traducteur / traductrice",
+        "de": "Übersetzer / Übersetzerin",
+        "nl": "vertaler",
+        "ru": "письменный переводчик",
+        "uk": "письмовий перекладач"
+      },
+      "nota": "Falso amigo frecuente: en muchos idiomas se usa «traductor» para lo oral. En el curso: intérprete = oral; traductor = escrito.",
+      "revisado": false
+    },
+    {
+      "id": "interprete_jurado",
+      "es": "Intérprete Jurado",
+      "categoria": "persona",
+      "definicion": "Profesional al que el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación ha otorgado ese título; sus interpretaciones tienen carácter oficial ante las Administraciones españolas.",
+      "ejemplo": "Para esta actuación puede exigirse un intérprete jurado.",
+      "traducciones": {
+        "en": "sworn interpreter (Intérprete Jurado, Spain)",
+        "fr": "interprète assermenté (Intérprete Jurado)",
+        "de": "vereidigter Dolmetscher (Intérprete Jurado)",
+        "nl": "beëdigd tolk (Intérprete Jurado)",
+        "ru": "присяжный устный переводчик (Intérprete Jurado)",
+        "uk": "присяжний усний перекладач (Intérprete Jurado)"
+      },
+      "nota": "Título regulado (Real Decreto 724/2020). Nunca digas que lo eres si no lo tienes. Los sistemas de otros países son distintos.",
+      "revisado": false
+    },
+    {
+      "id": "traductor_jurado",
+      "es": "Traductor Jurado",
+      "categoria": "persona",
+      "definicion": "Profesional con título del Ministerio de Asuntos Exteriores que firma y sella traducciones con efecto oficial ante las Administraciones españolas.",
+      "ejemplo": "La Delegación del Gobierno exige que el certificado venga con traducción de traductor jurado.",
+      "traducciones": {
+        "en": "sworn translator (Traductor Jurado, Spain)",
+        "fr": "traducteur assermenté (Traductor Jurado)",
+        "de": "vereidigter Übersetzer / ermächtigter Übersetzer (Traductor Jurado)",
+        "nl": "beëdigd vertaler (Traductor Jurado)",
+        "ru": "присяжный переводчик (Traductor Jurado)",
+        "uk": "присяжний перекладач (Traductor Jurado)"
+      },
+      "nota": "Desde el Real Decreto 724/2020 los títulos de Traductor Jurado e Intérprete Jurado son distintos; antes existía el título conjunto de «Traductor-Intérprete Jurado».",
+      "revisado": false
+    },
+    {
+      "id": "traduccion_jurada",
+      "es": "traducción jurada",
+      "categoria": "documento",
+      "definicion": "Traducción escrita firmada y sellada por un Traductor Jurado, con carácter oficial ante las Administraciones españolas sin necesidad de legalización.",
+      "ejemplo": "Presente la traducción jurada junto con el original apostillado.",
+      "traducciones": {
+        "en": "sworn translation",
+        "fr": "traduction assermentée",
+        "de": "beglaubigte Übersetzung",
+        "nl": "beëdigde vertaling",
+        "ru": "присяжный перевод",
+        "uk": "присяжний переклад"
+      },
+      "nota": "No confundir con traducción «certificada» o «notarial» de otros países: cada Administración indica qué admite. Apostilla y legalización son trámites distintos.",
+      "revisado": false
+    },
+    {
+      "id": "interprete_judicial",
+      "es": "intérprete judicial",
+      "categoria": "persona",
+      "definicion": "Intérprete designado por el juzgado, la fiscalía o la policía para una actuación en un procedimiento, normalmente de listas elaboradas por la Administración.",
+      "ejemplo": "El juzgado de guardia ha designado un intérprete judicial de ruso.",
+      "traducciones": {
+        "en": "court interpreter",
+        "fr": "interprète judiciaire",
+        "de": "Gerichtsdolmetscher",
+        "nl": "gerechtstolk",
+        "ru": "судебный переводчик",
+        "uk": "судовий перекладач"
+      },
+      "nota": "No es lo mismo que intérprete jurado, aunque una persona puede ser ambas cosas.",
+      "revisado": false
+    },
+    {
+      "id": "mediador_intercultural",
+      "es": "mediador intercultural / mediadora intercultural",
+      "categoria": "persona",
+      "definicion": "Profesional que interviene en malentendidos o conflictos culturales entre personas e instituciones y puede proponer soluciones.",
+      "ejemplo": "El centro de salud cuenta con una mediadora intercultural los martes.",
+      "traducciones": {
+        "en": "intercultural mediator",
+        "fr": "médiateur interculturel",
+        "de": "interkultureller Mediator / Kulturmittler",
+        "nl": "intercultureel bemiddelaar",
+        "ru": "межкультурный медиатор",
+        "uk": "міжкультурний медіатор"
+      },
+      "nota": "El acompañante no media en el conflicto ni propone acuerdos.",
+      "revisado": false
+    },
+    {
+      "id": "gestor_administrativo",
+      "es": "gestor administrativo / gestora administrativa",
+      "categoria": "persona",
+      "definicion": "Profesional colegiado que tramita expedientes ante la Administración en nombre y representación del cliente.",
+      "ejemplo": "Si quieres que alguien presente el recurso por ti, eso lo hace un gestor administrativo o un abogado.",
+      "traducciones": {
+        "en": "licensed administrative agent (gestor administrativo)",
+        "fr": "agent administratif agréé (gestor administrativo)",
+        "de": "Verwaltungsagent / zugelassener Verwaltungsdienstleister (gestor administrativo)",
+        "nl": "administratief zaakwaarnemer (gestor administrativo)",
+        "ru": "лицензированный административный агент (gestor administrativo)",
+        "uk": "ліцензований адміністративний агент (gestor administrativo)"
+      },
+      "nota": "Figura muy española, sin equivalente exacto: dar descripción y nombre en español. No es lo mismo que «gestoría» como negocio de servicios, aunque se usa coloquialmente así.",
+      "revisado": false
+    },
+    {
+      "id": "interpretacion_enlace",
+      "es": "interpretación de enlace / interpretación bilateral",
+      "categoria": "concepto",
+      "definicion": "Modalidad en la que se interpreta en los dos sentidos, por turnos cortos, entre dos partes que conversan.",
+      "ejemplo": "En la consulta trabajarás siempre en interpretación de enlace.",
+      "traducciones": {
+        "en": "liaison interpreting / bilateral interpreting",
+        "fr": "interprétation de liaison",
+        "de": "Gesprächsdolmetschen / Verhandlungsdolmetschen",
+        "nl": "verbindingstolken / gesprekstolken",
+        "ru": "двусторонний перевод",
+        "uk": "двосторонній переклад"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "interpretacion_consecutiva",
+      "es": "interpretación consecutiva",
+      "categoria": "concepto",
+      "definicion": "La persona habla un fragmento largo, el intérprete toma notas y lo reproduce después.",
+      "ejemplo": "Para la explicación larga del cirujano usé la consecutiva con notas.",
+      "traducciones": {
+        "en": "consecutive interpreting",
+        "fr": "interprétation consécutive",
+        "de": "Konsekutivdolmetschen",
+        "nl": "consecutief tolken",
+        "ru": "последовательный перевод",
+        "uk": "послідовний переклад"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "interpretacion_susurrada",
+      "es": "interpretación susurrada (chuchotage)",
+      "categoria": "concepto",
+      "definicion": "Interpretación simultánea en voz baja al oído de una o dos personas.",
+      "ejemplo": "En la junta de propietarios le hice interpretación susurrada.",
+      "traducciones": {
+        "en": "whispered interpreting (chuchotage)",
+        "fr": "chuchotage / interprétation chuchotée",
+        "de": "Flüsterdolmetschen",
+        "nl": "fluistertolken",
+        "ru": "шёпотный перевод (шушотаж)",
+        "uk": "перекладання пошепки (шушотаж)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "traduccion_a_la_vista",
+      "es": "traducción a la vista",
+      "categoria": "concepto",
+      "definicion": "Lectura en voz alta, en otro idioma, de un texto escrito. Es una explicación oral, no una traducción oficial.",
+      "ejemplo": "Te hago una traducción a la vista de la hoja de preparación de la prueba.",
+      "traducciones": {
+        "en": "sight translation",
+        "fr": "traduction à vue",
+        "de": "Vom-Blatt-Übersetzen / Stegreifübersetzung",
+        "nl": "vertalen a vue / à-vue-vertaling",
+        "ru": "перевод с листа",
+        "uk": "переклад з аркуша"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "interpretacion_remota",
+      "es": "interpretación remota",
+      "categoria": "concepto",
+      "definicion": "Interpretación por teléfono o videollamada, sin estar en el mismo lugar.",
+      "ejemplo": "La modalidad remota se cobra por sesión.",
+      "traducciones": {
+        "en": "remote interpreting",
+        "fr": "interprétation à distance",
+        "de": "Ferndolmetschen",
+        "nl": "tolken op afstand",
+        "ru": "дистанционный перевод",
+        "uk": "дистанційний переклад"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "primera_persona",
+      "es": "interpretar en primera persona",
+      "categoria": "concepto",
+      "definicion": "Decir lo que dice cada parte como si fueras esa persona («me duele»), no «dice que le duele».",
+      "ejemplo": "Interpreta en primera persona: «¿Le duele al respirar?», no «pregunta si le duele».",
+      "traducciones": {
+        "en": "to interpret in the first person",
+        "fr": "interpréter à la première personne",
+        "de": "in der ersten Person dolmetschen",
+        "nl": "in de eerste persoon tolken",
+        "ru": "переводить от первого лица",
+        "uk": "перекладати від першої особи"
+      },
+      "nota": "Para tus propias intervenciones, tercera persona anunciada: «La acompañante pide una aclaración».",
+      "revisado": false
+    },
+    {
+      "id": "turno_de_palabra",
+      "es": "turno de palabra",
+      "categoria": "concepto",
+      "definicion": "Momento en que habla una de las partes; el acompañante lo gestiona para que no hablen a la vez.",
+      "ejemplo": "Perdonen, hablan a la vez: ¿empieza usted?",
+      "traducciones": {
+        "en": "turn (in a conversation) / turn-taking",
+        "fr": "tour de parole",
+        "de": "Redebeitrag / Sprecherwechsel",
+        "nl": "spreekbeurt",
+        "ru": "очерёдность реплик",
+        "uk": "черговість реплік"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "toma_de_notas",
+      "es": "toma de notas",
+      "categoria": "concepto",
+      "definicion": "Técnica de apuntar cifras, fechas, nombres y próximos pasos para no perderlos al interpretar.",
+      "ejemplo": "Mi toma de notas se limita a cifras, plazos y nombres.",
+      "traducciones": {
+        "en": "note-taking",
+        "fr": "prise de notes",
+        "de": "Notizentechnik",
+        "nl": "notitietechniek",
+        "ru": "переводческая скоропись / запись",
+        "uk": "перекладацький запис"
+      },
+      "nota": "Las notas contienen datos personales: se destruyen tras el servicio.",
+      "revisado": false
+    },
+    {
+      "id": "aclaracion",
+      "es": "pedir una aclaración",
+      "categoria": "formula",
+      "definicion": "Interrumpir con cortesía para que la otra parte repita o precise algo que no está claro.",
+      "ejemplo": "La acompañante pide una aclaración: ¿los días son hábiles o naturales?",
+      "traducciones": {
+        "en": "to ask for clarification",
+        "fr": "demander une précision",
+        "de": "um Klärung bitten",
+        "nl": "om verduidelijking vragen",
+        "ru": "попросить уточнить",
+        "uk": "попросити уточнити"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "lenguaje_llano",
+      "es": "lenguaje llano / lenguaje claro",
+      "categoria": "concepto",
+      "definicion": "Forma de explicar con frases cortas, verbos activos y palabras comunes, sin perder datos, plazos ni consecuencias.",
+      "ejemplo": "Explícaselo en lenguaje llano, pero sin quitar el plazo.",
+      "traducciones": {
+        "en": "plain language",
+        "fr": "langage clair",
+        "de": "einfache Sprache / klare Sprache",
+        "nl": "eenvoudige taal / heldere taal",
+        "ru": "простой язык",
+        "uk": "проста мова"
+      },
+      "nota": "Lenguaje llano no es simplificar el contenido.",
+      "revisado": false
+    },
+    {
+      "id": "comprobar_comprension",
+      "es": "comprobar la comprensión",
+      "categoria": "formula",
+      "definicion": "Pedir al cliente que explique con sus palabras lo que tiene que hacer, en lugar de preguntar «¿lo has entendido?».",
+      "ejemplo": "Explícame con tus palabras qué tienes que hacer mañana.",
+      "traducciones": {
+        "en": "to check understanding",
+        "fr": "vérifier la compréhension",
+        "de": "das Verständnis überprüfen",
+        "nl": "nagaan of iets begrepen is",
+        "ru": "проверить понимание",
+        "uk": "перевірити розуміння"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "imparcialidad",
+      "es": "imparcialidad",
+      "categoria": "concepto",
+      "definicion": "No tomar partido ni opinar sobre lo que dicen las partes; interpretar de forma neutra.",
+      "ejemplo": "Por imparcialidad no comento con el funcionario lo que pienso del cliente.",
+      "traducciones": {
+        "en": "impartiality",
+        "fr": "impartialité",
+        "de": "Unparteilichkeit",
+        "nl": "onpartijdigheid",
+        "ru": "беспристрастность",
+        "uk": "неупередженість"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "fidelidad",
+      "es": "fidelidad (en la interpretación)",
+      "categoria": "concepto",
+      "definicion": "Trasladar todo el mensaje con su sentido y su tono, sin añadir, omitir ni suavizar.",
+      "ejemplo": "La fidelidad obliga a interpretar también la advertencia.",
+      "traducciones": {
+        "en": "accuracy / fidelity",
+        "fr": "fidélité",
+        "de": "Genauigkeit / Treue",
+        "nl": "nauwkeurigheid / getrouwheid",
+        "ru": "точность / верность",
+        "uk": "точність / вірність"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "confidencialidad",
+      "es": "confidencialidad",
+      "categoria": "concepto",
+      "definicion": "Deber de no contar a terceros lo que se ve y oye en el servicio, también cuando ha terminado.",
+      "ejemplo": "Todo lo que oiga aquí es confidencial.",
+      "traducciones": {
+        "en": "confidentiality",
+        "fr": "confidentialité",
+        "de": "Vertraulichkeit / Verschwiegenheit",
+        "nl": "vertrouwelijkheid / geheimhouding",
+        "ru": "конфиденциальность",
+        "uk": "конфіденційність"
+      },
+      "nota": "No es secreto frente al propio cliente: él tiene derecho a saber todo lo que se dijo.",
+      "revisado": false
+    },
+    {
+      "id": "secreto_profesional",
+      "es": "secreto profesional",
+      "categoria": "concepto",
+      "definicion": "Obligación de ciertos profesionales (médicos, abogados) de no revelar lo que conocen por su trabajo.",
+      "ejemplo": "El médico está obligado por el secreto profesional.",
+      "traducciones": {
+        "en": "professional secrecy / duty of confidentiality",
+        "fr": "secret professionnel",
+        "de": "Berufsgeheimnis / Schweigepflicht",
+        "nl": "beroepsgeheim",
+        "ru": "профессиональная тайна",
+        "uk": "професійна таємниця"
+      },
+      "nota": "El acompañante tiene un deber de confidencialidad; el secreto profesional en sentido estricto se aplica a profesiones reguladas. [No verificado si alcanza al acompañante.]",
+      "revisado": false
+    },
+    {
+      "id": "conflicto_de_intereses",
+      "es": "conflicto de intereses",
+      "categoria": "concepto",
+      "definicion": "Relación o interés propio que puede afectar, o parecer que afecta, a tu neutralidad.",
+      "ejemplo": "Conozco al vendedor: tengo que declarar el conflicto de intereses.",
+      "traducciones": {
+        "en": "conflict of interest",
+        "fr": "conflit d'intérêts",
+        "de": "Interessenkonflikt",
+        "nl": "belangenconflict / belangenverstrengeling",
+        "ru": "конфликт интересов",
+        "uk": "конфлікт інтересів"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "derivar",
+      "es": "derivar (a otro profesional)",
+      "categoria": "verbo",
+      "definicion": "Indicar al cliente que su necesidad corresponde a otro profesional o servicio, y a cuál.",
+      "ejemplo": "Esto no te lo puedo decir yo; te derivo a un abogado.",
+      "traducciones": {
+        "en": "to refer (someone to)",
+        "fr": "orienter vers",
+        "de": "an jemanden verweisen / weiterverweisen",
+        "nl": "doorverwijzen",
+        "ru": "направить (к специалисту)",
+        "uk": "скерувати (до фахівця)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "asesoramiento",
+      "es": "asesoramiento / asesorar",
+      "categoria": "concepto",
+      "definicion": "Dar una opinión profesional sobre lo que conviene hacer. El acompañante no asesora.",
+      "ejemplo": "Este resumen no es asesoramiento jurídico.",
+      "traducciones": {
+        "en": "advice / to advise",
+        "fr": "conseil / conseiller",
+        "de": "Beratung / beraten",
+        "nl": "advies / adviseren",
+        "ru": "консультирование / консультировать",
+        "uk": "консультування / консультувати"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "cliente_vulnerable",
+      "es": "persona en situación de vulnerabilidad",
+      "categoria": "persona",
+      "definicion": "Cliente que, por edad, enfermedad, miedo, discapacidad o por ser víctima, necesita más cuidado y puede depender más del acompañante.",
+      "ejemplo": "Con un cliente vulnerable, más tiempo y límites claros.",
+      "traducciones": {
+        "en": "vulnerable person",
+        "fr": "personne vulnérable",
+        "de": "schutzbedürftige Person / vulnerable Person",
+        "nl": "kwetsbare persoon",
+        "ru": "лицо в уязвимом положении",
+        "uk": "особа у вразливому становищі"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "dato_personal",
+      "es": "dato personal",
+      "categoria": "concepto",
+      "definicion": "Información sobre una persona identificada o identificable: nombre, NIE, dirección, foto, número de expediente…",
+      "ejemplo": "El número de expediente también es un dato personal.",
+      "traducciones": {
+        "en": "personal data",
+        "fr": "donnée à caractère personnel",
+        "de": "personenbezogene Daten",
+        "nl": "persoonsgegevens",
+        "ru": "персональные данные",
+        "uk": "персональні дані"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "categoria_especial_datos",
+      "es": "categorías especiales de datos (datos sensibles)",
+      "categoria": "concepto",
+      "definicion": "Datos especialmente protegidos por el art. 9 del RGPD: salud, origen étnico o racial, opiniones políticas, religión, afiliación sindical, datos genéticos, biométricos, vida u orientación sexual.",
+      "ejemplo": "Un informe médico contiene categorías especiales de datos.",
+      "traducciones": {
+        "en": "special categories of personal data (sensitive data)",
+        "fr": "catégories particulières de données (données sensibles)",
+        "de": "besondere Kategorien personenbezogener Daten (sensible Daten)",
+        "nl": "bijzondere categorieën persoonsgegevens",
+        "ru": "специальные категории персональных данных",
+        "uk": "спеціальні категорії персональних даних"
+      },
+      "nota": "Los datos de extranjería no son por sí mismos categoría especial, pero deben tratarse con el mismo cuidado.",
+      "revisado": false
+    },
+    {
+      "id": "datos_de_salud",
+      "es": "datos relativos a la salud",
+      "categoria": "concepto",
+      "definicion": "Datos sobre la salud física o mental de una persona, incluida la atención sanitaria recibida.",
+      "ejemplo": "La hoja de preparación de la prueba contiene datos de salud.",
+      "traducciones": {
+        "en": "data concerning health",
+        "fr": "données concernant la santé",
+        "de": "Gesundheitsdaten",
+        "nl": "gezondheidsgegevens",
+        "ru": "данные о здоровье",
+        "uk": "дані про здоров'я"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "consentimiento_explicito",
+      "es": "consentimiento explícito",
+      "categoria": "concepto",
+      "definicion": "Autorización clara y activa del interesado (casilla que marca él, firma), necesaria por ejemplo para tratar datos de salud.",
+      "ejemplo": "La casilla de datos de salud requiere consentimiento explícito.",
+      "traducciones": {
+        "en": "explicit consent",
+        "fr": "consentement explicite",
+        "de": "ausdrückliche Einwilligung",
+        "nl": "uitdrukkelijke toestemming",
+        "ru": "явно выраженное согласие",
+        "uk": "явна згода"
+      },
+      "nota": "Una casilla premarcada no es consentimiento válido.",
+      "revisado": false
+    },
+    {
+      "id": "consentimiento_informado",
+      "es": "consentimiento informado",
+      "categoria": "documento",
+      "definicion": "En sanidad, autorización del paciente a una intervención tras recibir la información necesaria; también se usa en protección de datos.",
+      "ejemplo": "Antes de la operación le darán el consentimiento informado para firmar.",
+      "traducciones": {
+        "en": "informed consent",
+        "fr": "consentement éclairé",
+        "de": "Einwilligung nach Aufklärung / informierte Einwilligung",
+        "nl": "geïnformeerde toestemming",
+        "ru": "информированное согласие",
+        "uk": "інформована згода"
+      },
+      "nota": "Lo firma el paciente, nunca el acompañante. Se ve a fondo en la unidad 04.",
+      "revisado": false
+    },
+    {
+      "id": "tratamiento_datos",
+      "es": "tratamiento de datos",
+      "categoria": "concepto",
+      "definicion": "Cualquier operación con datos personales: recoger, ver, guardar, enviar, borrar.",
+      "ejemplo": "Mirar el documento en la app ya es un tratamiento de datos.",
+      "traducciones": {
+        "en": "processing of personal data",
+        "fr": "traitement de données",
+        "de": "Verarbeitung personenbezogener Daten",
+        "nl": "verwerking van persoonsgegevens",
+        "ru": "обработка персональных данных",
+        "uk": "обробка персональних даних"
+      },
+      "nota": "Falso amigo: no tiene nada que ver con un tratamiento médico.",
+      "revisado": false
+    },
+    {
+      "id": "responsable_tratamiento",
+      "es": "responsable del tratamiento",
+      "categoria": "persona",
+      "definicion": "Quien decide para qué y cómo se tratan los datos personales.",
+      "ejemplo": "Los derechos se ejercen ante el responsable del tratamiento.",
+      "traducciones": {
+        "en": "controller (data controller)",
+        "fr": "responsable du traitement",
+        "de": "Verantwortlicher",
+        "nl": "verwerkingsverantwoordelijke",
+        "ru": "оператор (контролёр) персональных данных",
+        "uk": "контролер персональних даних"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "encargado_tratamiento",
+      "es": "encargado del tratamiento",
+      "categoria": "persona",
+      "definicion": "Quien trata datos personales por cuenta del responsable.",
+      "ejemplo": "La plataforma actúa como encargada del tratamiento de los documentos de citación.",
+      "traducciones": {
+        "en": "processor (data processor)",
+        "fr": "sous-traitant",
+        "de": "Auftragsverarbeiter",
+        "nl": "verwerker",
+        "ru": "обработчик персональных данных",
+        "uk": "розпорядник персональних даних"
+      },
+      "nota": "Falso amigo del francés: «sous-traitant» es aquí el término legal, no «subcontratista» en sentido general.",
+      "revisado": false
+    },
+    {
+      "id": "rgpd",
+      "es": "RGPD (Reglamento General de Protección de Datos)",
+      "categoria": "sigla",
+      "definicion": "Reglamento (UE) 2016/679, norma europea sobre protección de datos personales.",
+      "ejemplo": "Por el RGPD no puedo guardar tus papeles en mi móvil.",
+      "traducciones": {
+        "en": "GDPR (General Data Protection Regulation)",
+        "fr": "RGPD (règlement général sur la protection des données)",
+        "de": "DSGVO (Datenschutz-Grundverordnung)",
+        "nl": "AVG (Algemene verordening gegevensbescherming)",
+        "ru": "GDPR (Общий регламент ЕС по защите данных)",
+        "uk": "GDPR (Загальний регламент ЄС про захист даних)"
+      },
+      "nota": "Cada idioma tiene su sigla: usar la del idioma del cliente.",
+      "revisado": false
+    },
+    {
+      "id": "lopdgdd",
+      "es": "LOPDGDD",
+      "categoria": "sigla",
+      "definicion": "Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales; completa el RGPD en España.",
+      "ejemplo": "El deber de confidencialidad está en el artículo 5 de la LOPDGDD.",
+      "traducciones": {
+        "en": "Spanish Data Protection Act (LOPDGDD, Organic Law 3/2018)",
+        "fr": "loi espagnole sur la protection des données (LOPDGDD)",
+        "de": "spanisches Datenschutzgesetz (LOPDGDD)",
+        "nl": "Spaanse wet bescherming persoonsgegevens (LOPDGDD)",
+        "ru": "испанский закон о защите персональных данных (LOPDGDD)",
+        "uk": "іспанський закон про захист персональних даних (LOPDGDD)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "aepd",
+      "es": "AEPD (Agencia Española de Protección de Datos)",
+      "categoria": "institucion",
+      "definicion": "Autoridad española de control en protección de datos; ante ella se puede reclamar.",
+      "ejemplo": "Puedes reclamar ante la AEPD.",
+      "traducciones": {
+        "en": "Spanish Data Protection Agency (AEPD)",
+        "fr": "Agence espagnole de protection des données (AEPD)",
+        "de": "spanische Datenschutzbehörde (AEPD)",
+        "nl": "Spaanse toezichthouder gegevensbescherming (AEPD)",
+        "ru": "Испанское агентство по защите данных (AEPD)",
+        "uk": "Іспанське агентство із захисту даних (AEPD)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "brecha_seguridad",
+      "es": "brecha de seguridad (de datos personales)",
+      "categoria": "concepto",
+      "definicion": "Incidente que provoca la pérdida, el acceso indebido o el envío por error de datos personales.",
+      "ejemplo": "Perder la libreta con datos de clientes es una brecha de seguridad: avisa enseguida.",
+      "traducciones": {
+        "en": "personal data breach",
+        "fr": "violation de données à caractère personnel",
+        "de": "Verletzung des Schutzes personenbezogener Daten / Datenpanne",
+        "nl": "datalek",
+        "ru": "утечка (нарушение безопасности) персональных данных",
+        "uk": "витік (порушення безпеки) персональних даних"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "enlace_temporal",
+      "es": "enlace temporal (firmado)",
+      "categoria": "concepto",
+      "definicion": "Enlace de la app para abrir un documento que caduca a los pocos minutos (5 en Costa Companion).",
+      "ejemplo": "El enlace temporal del informe caduca a los cinco minutos.",
+      "traducciones": {
+        "en": "temporary (signed) link",
+        "fr": "lien temporaire (signé)",
+        "de": "temporärer (signierter) Link",
+        "nl": "tijdelijke (ondertekende) link",
+        "ru": "временная (подписанная) ссылка",
+        "uk": "тимчасове (підписане) посилання"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "dias_habiles",
+      "es": "días hábiles",
+      "categoria": "concepto",
+      "definicion": "En los procedimientos administrativos, días que cuentan para un plazo: se excluyen sábados, domingos y festivos.",
+      "ejemplo": "Tiene diez días hábiles para aportar la documentación.",
+      "traducciones": {
+        "en": "working days (business days)",
+        "fr": "jours ouvrables (jours ouvrés)",
+        "de": "Werktage / Arbeitstage",
+        "nl": "werkdagen",
+        "ru": "рабочие дни",
+        "uk": "робочі дні"
+      },
+      "nota": "Se ve a fondo en la unidad 01. Distinguir siempre de días naturales.",
+      "revisado": false
+    },
+    {
+      "id": "dias_naturales",
+      "es": "días naturales",
+      "categoria": "concepto",
+      "definicion": "Todos los días del calendario, incluidos sábados, domingos y festivos.",
+      "ejemplo": "Dispone de quince días naturales para pagar con descuento.",
+      "traducciones": {
+        "en": "calendar days",
+        "fr": "jours calendaires",
+        "de": "Kalendertage",
+        "nl": "kalenderdagen",
+        "ru": "календарные дни",
+        "uk": "календарні дні"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "resumen_gestion",
+      "es": "resumen de la gestión",
+      "categoria": "documento",
+      "definicion": "Escrito que el acompañante envía al cliente tras el servicio con lo que se hizo, lo que se dijo, plazos y próximos pasos, sin consejo.",
+      "ejemplo": "Te mando el resumen de la gestión por la app.",
+      "traducciones": {
+        "en": "summary of the appointment",
+        "fr": "compte rendu du rendez-vous",
+        "de": "Zusammenfassung des Termins",
+        "nl": "samenvatting van de afspraak",
+        "ru": "краткий отчёт о визите",
+        "uk": "короткий звіт про візит"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ficha_preparacion",
+      "es": "ficha de preparación",
+      "categoria": "documento",
+      "definicion": "Lista de comprobación que rellena el acompañante antes del servicio (cita, documentos, vocabulario, conflictos).",
+      "ejemplo": "Antes de cada cita relleno la ficha de preparación.",
+      "traducciones": {
+        "en": "preparation checklist / briefing sheet",
+        "fr": "fiche de préparation",
+        "de": "Vorbereitungsbogen / Checkliste",
+        "nl": "voorbereidingsformulier / checklist",
+        "ru": "лист подготовки (чек-лист)",
+        "uk": "аркуш підготовки (чек-лист)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "016",
+      "es": "016",
+      "categoria": "sigla",
+      "definicion": "Teléfono gratuito de información y asesoramiento sobre violencia contra las mujeres. En peligro inmediato, el 112.",
+      "ejemplo": "Si te sientes en peligro, llama al 112; para información y apoyo, al 016.",
+      "traducciones": {
+        "en": "016 (Spanish helpline for violence against women)",
+        "fr": "016 (ligne d'écoute espagnole pour les violences faites aux femmes)",
+        "de": "016 (spanisches Hilfetelefon bei Gewalt gegen Frauen)",
+        "nl": "016 (Spaanse hulplijn bij geweld tegen vrouwen)",
+        "ru": "016 (испанская горячая линия помощи при насилии в отношении женщин)",
+        "uk": "016 (іспанська гаряча лінія допомоги при насильстві щодо жінок)"
+      },
+      "nota": "[No verificado: idiomas en que atiende y alcance exacto del servicio; se verifica en la unidad 03.]",
+      "revisado": false
+    }
+  ]
+}

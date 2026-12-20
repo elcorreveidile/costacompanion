@@ -137,6 +137,8 @@ export const profiles = pgTable(
     totpUltimoPaso: bigint("totp_ultimo_paso", { mode: "number" }),
     totpRecuperacion: text("totp_recuperacion").array(),
     totpPendiente: text("totp_pendiente"),
+    // Puede formar a otros acompañantes (curso de formación).
+    esFormador: boolean("es_formador").notNull().default(false),
     // Antecedente de no-shows con pago en efectivo (≥2) ⇒ prepago obligatorio.
     efectivoBloqueado: boolean("efectivo_bloqueado").notNull().default(false),
     createdAt: timestamp("created_at", { withTimezone: true })
@@ -699,3 +701,66 @@ export const rateLimits = pgTable("rate_limits", {
     .notNull()
     .defaultNow(),
 });
+
+// ── Curso de formación de acompañantes ────────────────────────────────────────
+// El contenido vive en content/formacion/ (Markdown + JSON); aquí solo el
+// progreso de cada alumno, su glosario personal y la evaluación.
+
+export const formacionInscripciones = pgTable("formacion_inscripciones", {
+  profileId: uuid("profile_id")
+    .primaryKey()
+    .references(() => profiles.id, { onDelete: "cascade" }),
+  formadorId: uuid("formador_id").references(() => profiles.id, {
+    onDelete: "set null",
+  }),
+  // Sesión en vivo: puntuaciones 0–3 por criterio de la rúbrica.
+  sesionPuntuaciones: jsonb("sesion_puntuaciones"),
+  sesionNotas: text("sesion_notas"),
+  sesionApta: boolean("sesion_apta"),
+  sesionEvaluadaAt: timestamp("sesion_evaluada_at", { withTimezone: true }),
+  // Evaluación final: respuestas del alumno y calificación de la formadora.
+  evaluacionRespuestas: jsonb("evaluacion_respuestas"),
+  evaluacionEnviadaAt: timestamp("evaluacion_enviada_at", { withTimezone: true }),
+  evaluacionApta: boolean("evaluacion_apta"),
+  evaluacionComentario: text("evaluacion_comentario"),
+  evaluacionCalificadaAt: timestamp("evaluacion_calificada_at", { withTimezone: true }),
+  certificadoAt: timestamp("certificado_at", { withTimezone: true }),
+  createdAt: timestamp("created_at", { withTimezone: true })
+    .notNull()
+    .defaultNow(),
+});
+
+export const formacionProgreso = pgTable(
+  "formacion_progreso",
+  {
+    profileId: uuid("profile_id")
+      .notNull()
+      .references(() => profiles.id, { onDelete: "cascade" }),
+    unidad: text("unidad").notNull(), // "00".."10"
+    leidaAt: timestamp("leida_at", { withTimezone: true }),
+    testMejorNota: integer("test_mejor_nota"),
+    testIntentos: integer("test_intentos").notNull().default(0),
+    testAprobadoAt: timestamp("test_aprobado_at", { withTimezone: true }),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.profileId, t.unidad] })]
+);
+
+export const formacionGlosarioPersonal = pgTable(
+  "formacion_glosario_personal",
+  {
+    profileId: uuid("profile_id")
+      .notNull()
+      .references(() => profiles.id, { onDelete: "cascade" }),
+    unidad: text("unidad").notNull(),
+    terminoId: text("termino_id").notNull(),
+    idioma: text("idioma").notNull(),
+    texto: text("texto").notNull(),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.profileId, t.unidad, t.terminoId, t.idioma] })]
+);

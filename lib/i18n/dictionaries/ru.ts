@@ -803,6 +803,8 @@ const ru: Dictionary = {
       cardPeticionesDesc: "Неназначенные запросы клиентов: просматривайте и принимайте те, которые хотите выполнить.",
       cardMensajesTitulo: "Мои сообщения",
       cardMensajesDesc: "Прямой чат с клиентами для согласования деталей.",
+      cardFormacionTitulo: "Обучение",
+      cardFormacionDesc: "Курс сопровождающего: модули, глоссарий на ваших языках, живое занятие и сертификат.",
       badgeMensajes: "Непрочитанные сообщения",
       badgePeticiones: "Неназначенные запросы",
       suscripcionTitulo: "Ваша подписка",

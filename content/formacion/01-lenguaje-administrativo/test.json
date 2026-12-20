@@ -1,0 +1,125 @@
+{
+  "unidad": "01",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Una clienta recibe un escrito: \"Se le requiere para que, en el plazo de diez días, aporte el certificado de empadronamiento, con indicación de que, si así no lo hiciera, se le tendrá por desistida de su petición\". ¿Qué le explicas?",
+      "opciones": [
+        "Que le han denegado la solicitud y puede recurrir en diez días.",
+        "Que le falta un documento; si no lo entrega en diez días hábiles, archivarán su solicitud sin estudiarla.",
+        "Que debe presentarse en la oficina en diez días naturales con el certificado.",
+        "Que la solicitud está aprobada a falta de un trámite sin consecuencias."
+      ],
+      "correcta": 1,
+      "explicacion": "Es un requerimiento de subsanación (art. 68.1 Ley 39/2015): no es una denegación, y la consecuencia de no aportar es el desistimiento (archivo sin estudiar el fondo). Si no se dice otra cosa, los días son hábiles."
+    },
+    {
+      "id": "p2",
+      "enunciado": "Un cliente recibió el lunes en papel una notificación con un plazo de 10 días hábiles. ¿Desde cuándo empieza a contar?",
+      "opciones": [
+        "Desde la fecha que figura en el escrito.",
+        "Desde el mismo lunes en que lo recibió.",
+        "Desde el día siguiente a la recepción, es decir, el martes.",
+        "Desde el primer lunes siguiente."
+      ],
+      "correcta": 2,
+      "explicacion": "Los plazos en días se cuentan a partir del día siguiente a la notificación (art. 30.3 Ley 39/2015). La fecha del escrito no es la de notificación."
+    },
+    {
+      "id": "p3",
+      "enunciado": "En un plazo administrativo de \"10 días\" sin más precisión, ¿qué días NO se cuentan?",
+      "opciones": [
+        "Sábados, domingos y festivos.",
+        "Solo los domingos y festivos.",
+        "Ninguno: se cuentan todos los días.",
+        "Solo los festivos nacionales."
+      ],
+      "correcta": 0,
+      "explicacion": "Si no se dice otra cosa, los días son hábiles y se excluyen sábados, domingos y festivos (art. 30.2 Ley 39/2015)."
+    },
+    {
+      "id": "p4",
+      "enunciado": "Un cliente tiene una notificación electrónica en la DEHú y no quiere abrirla \"para que no empiece el plazo\". ¿Qué le explicas?",
+      "opciones": [
+        "Que tiene razón: mientras no la abra, el procedimiento queda paralizado.",
+        "Que la Administración le enviará la carta en papel si no la abre.",
+        "Que, si no la abre en 10 días naturales, se entiende rechazada, el trámite se da por efectuado y el procedimiento sigue.",
+        "Que tiene un mes para abrirla."
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 43.2 Ley 39/2015: pasados diez días naturales desde la puesta a disposición sin acceder, se entiende rechazada; y art. 41.5: se da por efectuado el trámite y sigue el procedimiento."
+    },
+    {
+      "id": "p5",
+      "enunciado": "Una resolución termina así: \"Contra la presente resolución, que pone fin a la vía administrativa, podrá interponer con carácter potestativo recurso de reposición en el plazo de un mes…\". La clienta pregunta si está obligada a presentar ese recurso antes de ir al juzgado. ¿Qué dice el texto?",
+      "opciones": [
+        "Sí, la reposición es obligatoria antes del juzgado.",
+        "No, \"potestativo\" significa que puede elegir: reposición ante el mismo órgano o ir directamente al juzgado.",
+        "No, porque ya no se puede hacer nada al poner fin a la vía administrativa.",
+        "Sí, y además debe presentar después un recurso de alzada."
+      ],
+      "correcta": 1,
+      "explicacion": "La reposición es potestativa (art. 123.1 Ley 39/2015): se puede interponer o acudir directamente a la jurisdicción contencioso-administrativa. No cabe alzada contra actos que ponen fin a la vía administrativa."
+    },
+    {
+      "id": "p6",
+      "enunciado": "Una resolución expresa que no pone fin a la vía administrativa se notificó el 15 de marzo. Según el pie de recursos, cabe recurso de alzada. ¿Cuál es el plazo?",
+      "opciones": [
+        "10 días hábiles.",
+        "2 meses.",
+        "3 meses.",
+        "1 mes: vence el 15 de abril (o el siguiente hábil si ese día es inhábil)."
+      ],
+      "correcta": 3,
+      "explicacion": "El recurso de alzada contra actos expresos tiene un plazo de un mes (art. 122.1 Ley 39/2015), que termina el mismo día del mes siguiente (art. 30.4), prorrogado al primer hábil si es inhábil (art. 30.5)."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Un escrito dice: \"deberá acreditar dicho extremo\". ¿Qué significa?",
+      "opciones": [
+        "Que debe demostrar ese dato o punto concreto con un documento.",
+        "Que se trata de un caso extremo o urgente.",
+        "Que debe presentarse en persona.",
+        "Que el dato es falso."
+      ],
+      "correcta": 0,
+      "explicacion": "\"Acreditar\" es demostrar documentalmente y \"extremo\" significa aquí punto o cuestión. Es un falso amigo frecuente."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Un cliente te pide que firmes por él la solicitud genérica \"porque la has escrito tú\". ¿Qué haces?",
+      "opciones": [
+        "La firmas tú, indicando \"por el interesado\".",
+        "La firmas tú y pones tus datos en el apartado del representante.",
+        "Le explicas que la firma debe ser suya; tú le has ayudado con la redacción, pero el escrito es suyo.",
+        "La presentas sin firma, porque la oficina la acepta igualmente."
+      ],
+      "correcta": 2,
+      "explicacion": "El acompañante no firma por el cliente. Para actuar en nombre de otro hay que acreditar la representación (art. 5.3 Ley 39/2015), y el acompañante no es representante del cliente salvo poder formal."
+    },
+    {
+      "id": "p9",
+      "enunciado": "Una clienta presentó por el registro electrónico, el sábado a las 23:00, un escrito cuyo plazo en días hábiles vencía el viernes anterior. ¿Está en plazo?",
+      "opciones": [
+        "Sí, porque el registro electrónico admite escritos las 24 horas.",
+        "No: en plazos de días hábiles, lo presentado en día inhábil se entiende presentado a primera hora del primer día hábil siguiente, que es posterior al vencimiento.",
+        "Sí, porque el sábado es hábil a efectos del registro electrónico.",
+        "Depende de la hora de su ordenador."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 31.2.b Ley 39/2015: la presentación en día inhábil se entiende hecha en la primera hora del primer día hábil siguiente. La hora que cuenta es la oficial de la sede (art. 31.2)."
+    },
+    {
+      "id": "p10",
+      "enunciado": "Un cliente con una resolución desestimatoria te pregunta: \"¿Usted recurriría?\". ¿Cuál es la respuesta adecuada?",
+      "opciones": [
+        "\"Sí, porque tiene usted razón.\"",
+        "\"No merece la pena, perderá el dinero.\"",
+        "\"Le redacto yo el recurso, que es sencillo.\"",
+        "\"No puedo aconsejarle. Le explico lo que dice la resolución, qué recursos indica y el plazo; si quiere recurrir, le ayudo a contactar con un abogado o un gestor.\""
+      ],
+      "correcta": 3,
+      "explicacion": "El acompañante explica el lenguaje y el contenido del documento, pero no asesora ni redacta recursos. Su papel es señalar plazos y derivar al profesional."
+    }
+  ]
+}

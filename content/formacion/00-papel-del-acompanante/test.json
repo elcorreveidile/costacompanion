@@ -1,0 +1,125 @@
+{
+  "unidad": "00",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "La Delegación del Gobierno pide a tu cliente que presente su certificado de antecedentes penales de Ucrania traducido al español. ¿Qué haces?",
+      "opciones": [
+        "Lo traduces tú por escrito y lo firmas como acompañante.",
+        "Le explicas de palabra qué dice el certificado y le indicas que la traducción debe hacerla un traductor jurado.",
+        "Le dices que no hace falta traducirlo porque el funcionario entiende ucraniano.",
+        "Lo traduces con un traductor automático y se lo das impreso."
+      ],
+      "correcta": 1,
+      "explicacion": "Una traducción con efecto oficial ante la Administración la hace un Traductor Jurado. El acompañante puede explicar el contenido oralmente, pero su traducción no tiene validez."
+    },
+    {
+      "id": "p2",
+      "enunciado": "El médico pregunta: «¿Desde cuándo tiene fiebre?». ¿Cómo lo interpretas al paciente?",
+      "opciones": [
+        "«El médico pregunta desde cuándo tienes fiebre.»",
+        "«Dice que le digas desde cuándo tienes fiebre.»",
+        "«Quiere saber si tienes fiebre, creo que es por la infección.»",
+        "«¿Desde cuándo tienes fiebre?»"
+      ],
+      "correcta": 3,
+      "explicacion": "En interpretación de enlace se interpreta en primera persona, sin añadir comentarios propios."
+    },
+    {
+      "id": "p3",
+      "enunciado": "La funcionaria dice: «Puede presentar alegaciones en el plazo de diez días hábiles». ¿Cuál es la interpretación fiel?",
+      "opciones": [
+        "«Puedes presentar alegaciones en diez días hábiles.»",
+        "«Tienes que presentar alegaciones en diez días.»",
+        "«Tienes unas dos semanas para quejarte.»",
+        "«Puedes quejarte cuando quieras.»"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay que conservar «puede» (posibilidad, no obligación), la cifra exacta y el tipo de días (hábiles)."
+    },
+    {
+      "id": "p4",
+      "enunciado": "La hija de tu cliente te escribe por WhatsApp con fotos del pasaporte y del informe médico de su padre «para que los tengas». ¿Qué haces?",
+      "opciones": [
+        "Los guardas en una carpeta del móvil para la cita.",
+        "Los reenvías a la plataforma por correo electrónico.",
+        "Los borras y pides que el cliente los suba a la app de la reserva.",
+        "Los imprimes y destruyes las fotos después de la cita."
+      ],
+      "correcta": 2,
+      "explicacion": "Los documentos se suben a la app y se ven con enlace temporal. No se guardan en el móvil personal ni circulan por WhatsApp; además, el informe contiene datos de salud (art. 9 RGPD)."
+    },
+    {
+      "id": "p5",
+      "enunciado": "Tras la consulta, la paciente te pregunta: «¿Tú crees que me tengo que operar?». ¿Qué respondes?",
+      "opciones": [
+        "«Yo en tu lugar me operaría, el médico parece bueno.»",
+        "«Eso lo decides tú. Si quieres, se lo preguntamos al médico: qué pasa si te operas y si no.»",
+        "«No te preocupes, eso no es nada.»",
+        "«Pide una segunda opinión; conozco una clínica privada.»"
+      ],
+      "correcta": 1,
+      "explicacion": "El acompañante no aconseja ni recomienda profesionales; devuelve la pregunta a la fuente y respeta la decisión del cliente."
+    },
+    {
+      "id": "p6",
+      "enunciado": "Una cliente ha sufrido un robo y va a declarar formalmente como víctima en comisaría. No habla español. ¿Qué es lo correcto?",
+      "opciones": [
+        "Tiene derecho a ser asistida gratuitamente por un intérprete; tú puedes acompañarla, pero no sustituyes a ese intérprete.",
+        "Interpretas tú la declaración porque ella te ha contratado.",
+        "Cuentas tú lo que pasó, porque lo explicas mejor.",
+        "Le dices que no declare hasta que aprenda español."
+      ],
+      "correcta": 0,
+      "explicacion": "El Estatuto de la víctima (Ley 4/2015, art. 9) reconoce el derecho a intérprete gratuito cuando se le recibe declaración. El acompañante no sustituye al intérprete designado ni habla por la víctima."
+    },
+    {
+      "id": "p7",
+      "enunciado": "En la notaría descubres que el vendedor del piso que compra tu cliente es un amigo tuyo. ¿Qué haces?",
+      "opciones": [
+        "Nada, mientras interpretes bien no importa.",
+        "Hablas con tu amigo para facilitar el acuerdo.",
+        "Le cuentas a tu amigo cuánto está dispuesto a pagar tu cliente.",
+        "Lo declaras al cliente y a Costa Companion y, si es necesario, renuncias al servicio."
+      ],
+      "correcta": 3,
+      "explicacion": "Es un conflicto de intereses: se declara con transparencia y se decide si se continúa. Nunca se revela información del cliente a la otra parte."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Al final de la cita, ¿cuál es la mejor forma de comprobar que el cliente ha entendido lo que tiene que hacer?",
+      "opciones": [
+        "Preguntarle: «¿Lo has entendido?»",
+        "Repetirle tú un resumen y no preguntar nada.",
+        "Pedirle: «Explícame con tus palabras qué tienes que hacer y cuándo.»",
+        "Dárselo por escrito y no comentarlo."
+      ],
+      "correcta": 2,
+      "explicacion": "Una pregunta abierta revela si hay malentendidos; casi todo el mundo responde «sí» a «¿lo has entendido?»."
+    },
+    {
+      "id": "p9",
+      "enunciado": "Has interpretado «el día 15» y te das cuenta de que el funcionario dijo «el día 16». ¿Qué haces?",
+      "opciones": [
+        "Lo corriges en el resumen escrito, sin decir nada ahora.",
+        "Lo corriges enseguida y en voz alta: «La acompañante se corrige: es el día 16».",
+        "Lo dejas, porque un día de diferencia no importa.",
+        "Esperas a ver si el cliente se da cuenta."
+      ],
+      "correcta": 1,
+      "explicacion": "La fidelidad exige corregir los propios errores en el momento, anunciándolo en tercera persona para que ambas partes lo sepan."
+    },
+    {
+      "id": "p10",
+      "enunciado": "Un cliente cancela una reserva 30 horas antes de la cita. Según la política de Costa Companion, ¿qué reembolso recibe?",
+      "opciones": [
+        "El 50 %.",
+        "El 100 %.",
+        "Nada.",
+        "El 75 %."
+      ],
+      "correcta": 0,
+      "explicacion": "Cancelación gratuita (reembolso completo) hasta 48 h antes; entre 48 y 24 h, 50 %; con menos de 24 h, sin reembolso."
+    }
+  ]
+}

@@ -803,6 +803,8 @@ const nl: Dictionary = {
       cardPeticionesDesc: "Niet-toegewezen aanvragen van klanten: bekijk ze en accepteer degenen die je wilt uitvoeren.",
       cardMensajesTitulo: "Mijn berichten",
       cardMensajesDesc: "Rechtstreekse chat met je klanten om details af te stemmen.",
+      cardFormacionTitulo: "Opleiding",
+      cardFormacionDesc: "Cursus voor begeleiders: eenheden, woordenlijst in je talen, live sessie en certificaat.",
       badgeMensajes: "Ongelezen berichten",
       badgePeticiones: "Niet-toegewezen aanvragen",
       suscripcionTitulo: "Jouw abonnement",

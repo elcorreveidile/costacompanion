@@ -1,0 +1,125 @@
+{
+  "unidad": "10",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "En la apertura de cuenta, la empleada dice: «Conforme a la normativa de prevención del blanqueo, necesito saber el origen de los fondos». El cliente se ofende. ¿Qué haces?",
+      "opciones": [
+        "Le dices al cliente que no conteste, que no es obligatorio.",
+        "Le explicas que la ley obliga al banco a preguntarlo a todos los clientes, que no es una sospecha personal y que responda él lo que sea cierto.",
+        "Respondes tú «ahorros» para no alargar la cita.",
+        "Le dices a la empleada que el cliente es de confianza y que no hace falta."
+      ],
+      "correcta": 1,
+      "explicacion": "El banco está obligado (Ley 10/2010) a conocer la actividad del cliente y el origen de los fondos. El acompañante explica el motivo y deja que el cliente responda."
+    },
+    {
+      "id": "p2",
+      "enunciado": "Un recibo domiciliado y autorizado se cobró el 3 de marzo. ¿Hasta cuándo puede pedir el cliente su devolución al banco?",
+      "opciones": [
+        "Durante 8 semanas desde la fecha del cargo.",
+        "Solo durante 14 días naturales.",
+        "Durante 13 meses en todo caso.",
+        "No se puede devolver si estaba autorizado."
+      ],
+      "correcta": 0,
+      "explicacion": "RDL 19/2018, art. 49: 8 semanas para adeudos autorizados. Los 13 meses son para operaciones no autorizadas o mal ejecutadas."
+    },
+    {
+      "id": "p3",
+      "enunciado": "La póliza dice: «Franquicia: 300 € por siniestro». Hay un daño de 1.000 €. ¿Qué significa?",
+      "opciones": [
+        "La aseguradora paga 1.300 €.",
+        "El asegurado paga 300 € y la aseguradora, 700 €.",
+        "La aseguradora solo cubre hasta 300 €.",
+        "El asegurado paga 300 € al año de prima."
+      ],
+      "correcta": 1,
+      "explicacion": "La franquicia es la parte del daño a cargo del asegurado en cada siniestro."
+    },
+    {
+      "id": "p4",
+      "enunciado": "«Periodo de carencia de 6 meses para intervenciones quirúrgicas». La póliza empezó el 1 de enero. El 20 de febrero la asegurada necesita una operación por una enfermedad (no por accidente). ¿Qué le explicas?",
+      "opciones": [
+        "Que está cubierta porque no tiene copago.",
+        "Que la cubrirán si la operación es en un hospital del cuadro médico.",
+        "Que la carencia es una franquicia y pagará una parte.",
+        "Que en los seis primeros meses esa operación no está cubierta por la póliza."
+      ],
+      "correcta": 3,
+      "explicacion": "La carencia es el tiempo desde el alta en que una cobertura aún no funciona. No tiene que ver con el copago ni con la franquicia."
+    },
+    {
+      "id": "p5",
+      "enunciado": "Un seguro de hogar vence el 30 de junio y el cliente no quiere renovarlo. ¿Qué debe hacer?",
+      "opciones": [
+        "Dejar de pagar el recibo: así se cancela solo.",
+        "Avisar por escrito a la aseguradora al menos un mes antes del 30 de junio.",
+        "Llamar por teléfono el mismo 30 de junio.",
+        "Nada: los seguros no se renuevan si no se firma de nuevo."
+      ],
+      "correcta": 1,
+      "explicacion": "Ley 50/1980, art. 22: renovación tácita; el tomador puede oponerse por escrito con al menos un mes de antelación al vencimiento."
+    },
+    {
+      "id": "p6",
+      "enunciado": "En la FEIN, el cliente ve «TIN 2,90 %» y «TAE 3,40 %». Te pregunta cuál usar para comparar con la oferta de otro banco.",
+      "opciones": [
+        "El TIN, porque es el interés real.",
+        "Ninguno: hay que fijarse solo en la cuota.",
+        "La TAE, porque incluye intereses y otros gastos y sirve para comparar ofertas.",
+        "Le dices cuál de las dos ofertas es mejor."
+      ],
+      "correcta": 2,
+      "explicacion": "La FEIN lo dice expresamente: la TAE sirve para comparar. El acompañante explica, no valora qué oferta es mejor."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Una tienda de Marbella dice a la clienta que no tiene hojas de reclamaciones y que la garantía de su lavadora, comprada hace 14 meses, «es de un año y la lleva el fabricante». ¿Qué información general puedes darle?",
+      "opciones": [
+        "Que la garantía legal de un bien nuevo es de 3 años frente al vendedor, que puede pedir la hoja de quejas y reclamaciones y que la empresa debe tenerla.",
+        "Que tiene razón la tienda y debe llamar al fabricante.",
+        "Que debe denunciar a la tienda en la Policía.",
+        "Que le vas a redactar tú la reclamación con argumentos jurídicos."
+      ],
+      "correcta": 0,
+      "explicacion": "TRLGDCU, art. 120 (desde 2022): 3 años en bienes. En Andalucía los comercios deben tener las hojas de quejas y reclamaciones. El acompañante informa del derecho general y la clienta redacta."
+    },
+    {
+      "id": "p8",
+      "enunciado": "El cliente compró unos auriculares en una web española; los recibió el día 10 y quiere devolverlos sin dar motivos. ¿Qué plazo tiene en general?",
+      "opciones": [
+        "Ninguno: solo se devuelven si están defectuosos.",
+        "3 años.",
+        "8 semanas.",
+        "14 días naturales desde que los recibió."
+      ],
+      "correcta": 3,
+      "explicacion": "Derecho de desistimiento en compras a distancia: 14 días naturales desde la entrega (TRLGDCU, arts. 102 y 104)."
+    },
+    {
+      "id": "p9",
+      "enunciado": "La clienta reclamó al banco una comisión hace dos semanas y no le han contestado. Quiere ir ya al Banco de España. ¿Qué le explicas?",
+      "opciones": [
+        "Que puede reclamar al Banco de España sin haber reclamado antes al banco.",
+        "Que el Banco de España obligará al banco a devolver la comisión.",
+        "Que primero tiene que pasar el plazo de respuesta del banco (un mes en general) o recibir un rechazo, y que debe guardar la prueba de su reclamación.",
+        "Que ya no puede reclamar."
+      ],
+      "correcta": 2,
+      "explicacion": "Ley 44/2002, art. 30 (redacción de la Ley 10/2025): hay que acreditar la reclamación previa y que ha pasado el plazo o se ha rechazado. El informe del Banco de España no obliga al banco."
+    },
+    {
+      "id": "p10",
+      "enunciado": "La clienta no sabe usar la app para devolver un recibo y te da el móvil: «Hazlo tú, la clave es 1234». ¿Qué haces?",
+      "opciones": [
+        "Lo haces rápido y luego olvidas la clave.",
+        "Le devuelves el móvil y le guías paso a paso; cuando tenga que teclear la clave o el código SMS, lo hace ella sin que tú lo veas.",
+        "Le pides al empleado que lo haga con la clave de la clienta.",
+        "Le recomiendas cambiar de banco porque la app es difícil."
+      ],
+      "correcta": 1,
+      "explicacion": "El acompañante no conoce ni teclea claves ni códigos del cliente, ni maneja su dinero."
+    }
+  ]
+}

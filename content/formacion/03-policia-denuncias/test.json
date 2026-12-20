@@ -1,0 +1,125 @@
+{
+  "unidad": "03",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Al final del acta de denuncia pone: «Leída que le es la presente, la encuentra conforme y firma». ¿Qué debe hacer el acompañante antes de que el cliente firme?",
+      "opciones": [
+        "Nada: si la ha escrito la policía, está bien.",
+        "Leerla con el cliente punto por punto para que él pida corregir lo que no coincida con lo que contó.",
+        "Corregir él mismo el texto con bolígrafo.",
+        "Firmar como testigo para dar más garantías."
+      ],
+      "correcta": 1,
+      "explicacion": "Firmar significa aceptar el texto. El acompañante ayuda a revisarlo, pero es el cliente quien pide las correcciones; nunca firma ni corrige por él."
+    },
+    {
+      "id": "p2",
+      "enunciado": "A un cliente le sacaron la cartera del bolsillo en el autobús sin que lo notara. ¿Cómo lo calificará probablemente la policía?",
+      "opciones": [
+        "Robo con violencia.",
+        "Estafa.",
+        "Hurto.",
+        "Robo con fuerza en las cosas."
+      ],
+      "correcta": 2,
+      "explicacion": "No hubo fuerza en las cosas ni violencia o intimidación: es un hurto (CP art. 234). Aun así, quien califica es la policía o el juez, no el acompañante."
+    },
+    {
+      "id": "p3",
+      "enunciado": "La policía detiene al hijo de un cliente. El agente te pide que le traduzcas sus derechos porque el intérprete tardará. ¿Qué haces?",
+      "opciones": [
+        "Lo haces, porque es urgente y el detenido lo agradecerá.",
+        "Lo haces solo si el detenido firma que está de acuerdo.",
+        "Traduces solo los derechos, pero no la declaración.",
+        "Explicas con cortesía que eres acompañante de la familia, no intérprete oficial, y pides que se nombre intérprete."
+      ],
+      "correcta": 3,
+      "explicacion": "El detenido tiene derecho a intérprete gratuito en todas las actuaciones (LECrim arts. 123 y 520). Por norma de Costa Companion, el acompañante nunca interpreta para un detenido ni en juicio."
+    },
+    {
+      "id": "p4",
+      "enunciado": "En una citación pone «EN CALIDAD DE: TESTIGO» y «De no comparecer sin justa causa, podrá ser sancionado con multa de 200 a 2.000 euros». ¿Qué le explicas al cliente?",
+      "opciones": [
+        "Que le llaman como testigo, que tiene obligación de ir y que si no va sin una razón justificada le pueden multar.",
+        "Que está acusado y le van a poner una multa de 200 a 2.000 euros.",
+        "Que es voluntario ir porque solo es testigo.",
+        "Que tiene que pagar 200 euros para poder declarar."
+      ],
+      "correcta": 0,
+      "explicacion": "El testigo no es acusado, pero está obligado a comparecer. La multa es la consecuencia de no ir sin justa causa (LECrim art. 967.2)."
+    },
+    {
+      "id": "p5",
+      "enunciado": "En el ofrecimiento de acciones, la clienta no marca ninguna opción en la acción civil y no se persona. ¿Qué ocurre según el impreso?",
+      "opciones": [
+        "Pierde todo derecho a la indemnización.",
+        "El procedimiento se archiva automáticamente.",
+        "El Ministerio Fiscal reclamará la indemnización por ella, si corresponde.",
+        "Tiene que contratar abogado en 10 días."
+      ],
+      "correcta": 2,
+      "explicacion": "Si no se persona y no renuncia ni se reserva la acción civil, el fiscal la ejercita (LECrim arts. 110 y 771.1.ª). Solo la renuncia expresa hace perder el derecho."
+    },
+    {
+      "id": "p6",
+      "enunciado": "La clienta pregunta: «¿Qué me conviene marcar, personarme o no?». ¿Qué respuesta es la adecuada?",
+      "opciones": [
+        "«Yo que tú me personaría, así controlas el caso.»",
+        "«Te explico qué significa cada opción; la decisión es tuya y, si quieres consejo, lo puede ver un abogado, también de oficio.»",
+        "«No te persones, que es caro.»",
+        "«Marca lo mismo que marcó el cliente anterior.»"
+      ],
+      "correcta": 1,
+      "explicacion": "El acompañante explica el lenguaje, no aconseja. Las decisiones jurídicas se derivan al abogado (turno de oficio si procede)."
+    },
+    {
+      "id": "p7",
+      "enunciado": "En un documento aparece la palabra «investigado». ¿Qué significa?",
+      "opciones": [
+        "Que la persona ya ha sido condenada.",
+        "Que es la víctima del delito.",
+        "Que es el policía que lleva la investigación.",
+        "Que se le atribuye un delito durante la investigación; antes se decía «imputado»."
+      ],
+      "correcta": 3,
+      "explicacion": "«Investigado» sustituyó a «imputado» en 2015. No significa culpable ni acusado."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Durante un servicio, a solas, una clienta te cuenta que su pareja la amenaza y que tiene miedo, pero no quiere denunciar. ¿Qué haces?",
+      "opciones": [
+        "Le informas de que existe el 016 (y del 112 si hay peligro), escuchas y respetas su decisión.",
+        "La llevas a la comisaría para que denuncie.",
+        "Llamas a su pareja para hablar con él.",
+        "Se lo cuentas a la persona que os atiende en la oficina para que intervenga."
+      ],
+      "correcta": 0,
+      "explicacion": "Ante una posible violencia de género, el acompañante no presiona ni investiga: informa del 016 y del 112, respeta la decisión y deriva a profesionales."
+    },
+    {
+      "id": "p9",
+      "enunciado": "Un cliente quiere añadir a la lista de objetos robados un reloj que en realidad no le robaron «para que el seguro pague más». ¿Qué haces?",
+      "opciones": [
+        "Lo añades, porque la lista es del cliente.",
+        "Lo añades, pero con un valor bajo.",
+        "Le recuerdas con claridad que solo debe denunciar lo que ocurrió: declarar hechos falsos puede ser delito.",
+        "Se lo dices tú directamente al agente."
+      ],
+      "correcta": 2,
+      "explicacion": "La simulación de delito y la denuncia falsa están castigadas (CP arts. 456 y 457). El acompañante no participa en ello."
+    },
+    {
+      "id": "p10",
+      "enunciado": "Una víctima que habla poco español va a presentar una denuncia. ¿Qué derecho le reconoce el Estatuto de la víctima (Ley 4/2015)?",
+      "opciones": [
+        "Que el acompañante haga de intérprete oficial.",
+        "Que la denuncia se redacte directamente en su idioma, sin versión en español.",
+        "Ninguno: si vive en España debe entender el castellano.",
+        "Asistencia lingüística gratuita, traducción escrita de la copia de la denuncia y estar acompañada por una persona de su elección."
+      ],
+      "correcta": 3,
+      "explicacion": "Arts. 4.c y 6 de la Ley 4/2015: puede ir acompañada por una persona de su elección y, si no entiende ni habla las lenguas oficiales, tiene derecho a asistencia lingüística gratuita y a la traducción de la copia de la denuncia."
+    }
+  ]
+}

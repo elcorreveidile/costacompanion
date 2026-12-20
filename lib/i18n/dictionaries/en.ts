@@ -803,6 +803,8 @@ const en: Dictionary = {
       cardPeticionesDesc: "Unassigned client requests: review and accept the ones you want to handle.",
       cardMensajesTitulo: "My messages",
       cardMensajesDesc: "Direct chat with your clients to coordinate details.",
+      cardFormacionTitulo: "Training",
+      cardFormacionDesc: "Companion course: units, glossary in your languages, live session and certificate.",
       badgeMensajes: "Unread messages",
       badgePeticiones: "Unassigned requests",
       suscripcionTitulo: "Your subscription",

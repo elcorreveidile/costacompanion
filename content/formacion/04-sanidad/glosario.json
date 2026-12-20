@@ -1,0 +1,855 @@
+{
+  "unidad": "04",
+  "terminos": [
+    {
+      "id": "sas",
+      "es": "Servicio Andaluz de Salud (SAS)",
+      "categoria": "institucion",
+      "definicion": "Organismo de la Junta de Andalucía que gestiona la sanidad pública en Andalucía: centros de salud, hospitales y urgencias públicas.",
+      "ejemplo": "La cita del especialista se la dará el SAS por SMS.",
+      "traducciones": {
+        "en": "Andalusian public health service (Servicio Andaluz de Salud, SAS)",
+        "fr": "service public de santé d'Andalousie (Servicio Andaluz de Salud, SAS)",
+        "de": "andalusischer öffentlicher Gesundheitsdienst (Servicio Andaluz de Salud, SAS)",
+        "nl": "Andalusische openbare gezondheidsdienst (Servicio Andaluz de Salud, SAS)",
+        "ru": "Андалусская государственная служба здравоохранения (Servicio Andaluz de Salud, SAS)",
+        "uk": "Андалуська державна служба охорони здоров'я (Servicio Andaluz de Salud, SAS)"
+      },
+      "nota": "No equivale a una aseguradora: es el proveedor público. No traducir como 'NHS' sin más; se puede comparar, pero no es el mismo sistema.",
+      "revisado": false
+    },
+    {
+      "id": "centro_salud",
+      "es": "centro de salud",
+      "categoria": "institucion",
+      "definicion": "Centro público de atención primaria asignado según el domicilio, donde están el médico de familia, la enfermera y, a menudo, el pediatra.",
+      "ejemplo": "Tiene que pedir cita en su centro de salud para que le deriven al cardiólogo.",
+      "traducciones": {
+        "en": "health centre (primary care centre)",
+        "fr": "centre de santé (soins primaires)",
+        "de": "Gesundheitszentrum (Einrichtung der hausärztlichen Primärversorgung)",
+        "nl": "gezondheidscentrum (eerstelijnszorg)",
+        "ru": "центр первичной медицинской помощи (поликлиника по месту жительства)",
+        "uk": "центр первинної медичної допомоги (поліклініка за місцем проживання)"
+      },
+      "nota": "En municipios pequeños puede ser un 'consultorio'. 'Ambulatorio' es un nombre antiguo y popular.",
+      "revisado": false
+    },
+    {
+      "id": "medico_familia",
+      "es": "médico de familia (médico de atención primaria, MAP)",
+      "categoria": "persona",
+      "definicion": "Médico asignado en el centro de salud que atiende la mayoría de los problemas y deriva al especialista cuando hace falta.",
+      "ejemplo": "Control por su médico de atención primaria en 7 días.",
+      "traducciones": {
+        "en": "GP (general practitioner), family doctor",
+        "fr": "médecin généraliste, médecin traitant",
+        "de": "Hausarzt / Hausärztin (Allgemeinmedizin)",
+        "nl": "huisarts",
+        "ru": "семейный врач (врач первичного звена, терапевт)",
+        "uk": "сімейний лікар (лікар первинної ланки)"
+      },
+      "nota": "En la pública casi nunca se va al especialista sin pasar antes por el médico de familia.",
+      "revisado": false
+    },
+    {
+      "id": "enfermeria",
+      "es": "enfermera / enfermero (enfermería)",
+      "categoria": "persona",
+      "definicion": "Profesional sanitario titulado que hace curas, vacunas, extracciones, controles de crónicos y educación sanitaria, con consulta propia en el centro de salud.",
+      "ejemplo": "Cita de revisión con enfermería para control de tensión.",
+      "traducciones": {
+        "en": "nurse (practice nurse)",
+        "fr": "infirmier / infirmière",
+        "de": "Pflegefachkraft (Krankenpfleger / Krankenschwester)",
+        "nl": "verpleegkundige",
+        "ru": "медсестра / медбрат",
+        "uk": "медсестра / медбрат"
+      },
+      "nota": "En España la enfermería tiene más autonomía que en algunos países: ser atendido por la enfermera no es una atención de segunda.",
+      "revisado": false
+    },
+    {
+      "id": "especialista",
+      "es": "médico especialista",
+      "categoria": "persona",
+      "definicion": "Médico de una especialidad concreta (cardiología, digestivo…) que atiende en el hospital o en el centro de especialidades, normalmente por derivación.",
+      "ejemplo": "Le han derivado al especialista de Digestivo.",
+      "traducciones": {
+        "en": "specialist (consultant)",
+        "fr": "médecin spécialiste",
+        "de": "Facharzt / Fachärztin",
+        "nl": "medisch specialist",
+        "ru": "врач-специалист (узкий специалист)",
+        "uk": "лікар-спеціаліст (вузький спеціаліст)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "urgencias",
+      "es": "urgencias (servicio de urgencias)",
+      "categoria": "institucion",
+      "definicion": "Servicio que atiende problemas que no pueden esperar. Hay urgencias de atención primaria (casos leves o moderados) y urgencias hospitalarias (casos graves).",
+      "ejemplo": "Acudir a urgencias si empeoramiento o aparición de signos de alarma.",
+      "traducciones": {
+        "en": "A&E (accident and emergency), emergency department",
+        "fr": "urgences (service des urgences)",
+        "de": "Notaufnahme (Notfallambulanz)",
+        "nl": "spoedeisende hulp (SEH)",
+        "ru": "отделение неотложной помощи (приёмное отделение)",
+        "uk": "відділення невідкладної допомоги (приймальне відділення)"
+      },
+      "nota": "Para emergencias con riesgo vital: 112 o 061 (emergencias sanitarias en Andalucía).",
+      "revisado": false
+    },
+    {
+      "id": "triaje",
+      "es": "triaje",
+      "categoria": "concepto",
+      "definicion": "Valoración rápida al llegar a urgencias para decidir la prioridad de atención según la gravedad, no según el orden de llegada.",
+      "ejemplo": "Pase primero por triaje y después espere a que le llamen.",
+      "traducciones": {
+        "en": "triage",
+        "fr": "triage (tri des patients)",
+        "de": "Triage (Ersteinschätzung)",
+        "nl": "triage",
+        "ru": "сортировка пациентов (триаж)",
+        "uk": "сортування пацієнтів (тріаж)"
+      },
+      "nota": "Explica al cliente que alguien que llega después puede pasar antes si es más grave.",
+      "revisado": false
+    },
+    {
+      "id": "tarjeta_sanitaria",
+      "es": "tarjeta sanitaria individual (TSI)",
+      "categoria": "documento",
+      "definicion": "Tarjeta del SAS que identifica al paciente en la sanidad pública andaluza; sirve para citas, consultas y recoger la receta electrónica en la farmacia.",
+      "ejemplo": "Con su tarjeta sanitaria puede recoger los medicamentos en cualquier farmacia de Andalucía.",
+      "traducciones": {
+        "en": "Andalusian public health card (tarjeta sanitaria)",
+        "fr": "carte de santé du service public andalou (tarjeta sanitaria)",
+        "de": "Gesundheitskarte des andalusischen Gesundheitsdienstes (tarjeta sanitaria)",
+        "nl": "zorgpas van de Andalusische gezondheidsdienst (tarjeta sanitaria)",
+        "ru": "карта пациента государственной системы здравоохранения Андалусии (tarjeta sanitaria)",
+        "uk": "картка пацієнта державної системи охорони здоров'я Андалусії (tarjeta sanitaria)"
+      },
+      "nota": "No es lo mismo que la Tarjeta Sanitaria Europea ni que la tarjeta de un seguro privado.",
+      "revisado": false
+    },
+    {
+      "id": "nuhsa",
+      "es": "NUHSA (Número Único de Historia de Salud de Andalucía)",
+      "categoria": "sigla",
+      "definicion": "Número que identifica a cada paciente en todo el sistema sanitario público andaluz; aparece en la tarjeta, informes y recetas.",
+      "ejemplo": "Dígame su NUHSA, que lo tiene en la tarjeta sanitaria.",
+      "traducciones": {
+        "en": "Andalusian unique health record number (NUHSA)",
+        "fr": "numéro unique de dossier médical en Andalousie (NUHSA)",
+        "de": "einheitliche Patientennummer in Andalusien (NUHSA)",
+        "nl": "uniek patiëntnummer in Andalusië (NUHSA)",
+        "ru": "единый номер медицинской истории в Андалусии (NUHSA)",
+        "uk": "єдиний номер медичної історії в Андалусії (NUHSA)"
+      },
+      "nota": "Dato confidencial: no lo compartas fuera del servicio.",
+      "revisado": false
+    },
+    {
+      "id": "tse",
+      "es": "Tarjeta Sanitaria Europea (TSE)",
+      "categoria": "documento",
+      "definicion": "Tarjeta que da derecho a la asistencia sanitaria pública necesaria durante una estancia temporal en otro país de la UE/EEE/Suiza.",
+      "ejemplo": "Con la TSE le atenderán en urgencias, pero no sirve para darse de alta como residente.",
+      "traducciones": {
+        "en": "European Health Insurance Card (EHIC)",
+        "fr": "carte européenne d'assurance maladie (CEAM)",
+        "de": "Europäische Krankenversicherungskarte (EKVK)",
+        "nl": "Europese ziekteverzekeringskaart (EHIC)",
+        "ru": "Европейская карта медицинского страхования (EHIC)",
+        "uk": "Європейська картка медичного страхування (EHIC)"
+      },
+      "nota": "No cubre la sanidad privada ni a residentes. Británicos: GHIC o EHIC según su caso [No verificado].",
+      "revisado": false
+    },
+    {
+      "id": "formulario_s1",
+      "es": "formulario S1",
+      "categoria": "documento",
+      "definicion": "Certificado europeo que permite a un pensionista (u otros casos) de un país de la UE residir en otro y recibir allí asistencia sanitaria a cargo de su país.",
+      "ejemplo": "Primero registre el S1 en el INSS y luego vamos al centro de salud.",
+      "traducciones": {
+        "en": "S1 form (certificate of entitlement to healthcare)",
+        "fr": "formulaire S1 (attestation de droits aux soins de santé)",
+        "de": "Formular S1 (Anspruchsbescheinigung für Krankenversicherungsschutz)",
+        "nl": "S1-formulier (verklaring van recht op zorg)",
+        "ru": "форма S1 (свидетельство о праве на медицинское обслуживание)",
+        "uk": "форма S1 (свідоцтво про право на медичне обслуговування)"
+      },
+      "nota": "Se pide en el país que paga la pensión; en España se registra en el INSS.",
+      "revisado": false
+    },
+    {
+      "id": "convenio_especial",
+      "es": "convenio especial de prestación de asistencia sanitaria",
+      "categoria": "tramite",
+      "definicion": "Acuerdo de pago mensual con la administración para acceder a la sanidad pública cuando no se tiene la condición de asegurado ni beneficiario (RD 576/2013).",
+      "ejemplo": "Para el convenio especial le pedirán un año de residencia y estar empadronado.",
+      "traducciones": {
+        "en": "special healthcare agreement (pay-in scheme for the public health system)",
+        "fr": "convention spéciale d'assistance sanitaire (adhésion payante au système public)",
+        "de": "Sondervereinbarung zur Gesundheitsversorgung (kostenpflichtiger Zugang zum öffentlichen System)",
+        "nl": "bijzondere overeenkomst voor gezondheidszorg (betaalde toegang tot de publieke zorg)",
+        "ru": "специальное соглашение о медицинском обслуживании (платное подключение к государственной системе)",
+        "uk": "спеціальна угода про медичне обслуговування (платне приєднання до державної системи)"
+      },
+      "nota": "No es un seguro privado. Cuota vigente en Andalucía: [No verificado].",
+      "revisado": false
+    },
+    {
+      "id": "derivacion",
+      "es": "derivación (volante, hoja de interconsulta)",
+      "categoria": "documento",
+      "definicion": "Petición del médico para que otro profesional o servicio (especialista, prueba) atienda al paciente.",
+      "ejemplo": "Se deriva a consultas externas de Cardiología.",
+      "traducciones": {
+        "en": "referral (referral letter)",
+        "fr": "orientation vers un spécialiste (lettre d'adressage)",
+        "de": "Überweisung (Überweisungsschein)",
+        "nl": "verwijzing (verwijsbrief)",
+        "ru": "направление (к специалисту, на обследование)",
+        "uk": "направлення (до спеціаліста, на обстеження)"
+      },
+      "nota": "'Volante' es también el nombre popular del certificado de padrón: el contexto decide.",
+      "revisado": false
+    },
+    {
+      "id": "consultas_externas",
+      "es": "consultas externas (CCEE)",
+      "categoria": "institucion",
+      "definicion": "Consultas de los especialistas del hospital para pacientes que no están ingresados.",
+      "ejemplo": "Revisión en consultas externas de Medicina Interna; se le comunicará la cita.",
+      "traducciones": {
+        "en": "outpatient clinic (hospital outpatients)",
+        "fr": "consultations externes",
+        "de": "Ambulanz (Krankenhausambulanz, Sprechstunde)",
+        "nl": "polikliniek",
+        "ru": "амбулаторный приём специалистов в больнице (консультативное отделение)",
+        "uk": "амбулаторний прийом спеціалістів у лікарні (консультативне відділення)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ingreso",
+      "es": "ingreso hospitalario",
+      "categoria": "concepto",
+      "definicion": "Estancia del paciente en el hospital, en una cama de planta o UCI, durante uno o más días.",
+      "ejemplo": "Se decide ingreso en planta de Medicina Interna.",
+      "traducciones": {
+        "en": "hospital admission",
+        "fr": "hospitalisation (admission)",
+        "de": "stationäre Aufnahme",
+        "nl": "ziekenhuisopname",
+        "ru": "госпитализация",
+        "uk": "госпіталізація"
+      },
+      "nota": "'Ingreso' en un banco es otra cosa (depósito de dinero).",
+      "revisado": false
+    },
+    {
+      "id": "informe_alta",
+      "es": "informe de alta hospitalaria",
+      "categoria": "documento",
+      "definicion": "Documento que entrega el hospital al salir el paciente: motivo de ingreso, pruebas, evolución, diagnóstico, tratamiento y recomendaciones.",
+      "ejemplo": "Lleve el informe de alta a su médico de familia.",
+      "traducciones": {
+        "en": "discharge summary (discharge report)",
+        "fr": "compte rendu d'hospitalisation (lettre de sortie)",
+        "de": "Entlassungsbrief (Entlassungsbericht)",
+        "nl": "ontslagbrief",
+        "ru": "выписной эпикриз (выписка из истории болезни)",
+        "uk": "виписний епікриз (виписка з історії хвороби)"
+      },
+      "nota": "Hay tres 'altas': salir del hospital, el alta laboral y darse de alta en el centro de salud.",
+      "revisado": false
+    },
+    {
+      "id": "juicio_clinico",
+      "es": "juicio clínico (diagnóstico)",
+      "categoria": "concepto",
+      "definicion": "Conclusión del médico sobre qué tiene el paciente, con los datos disponibles.",
+      "ejemplo": "Juicio clínico: neumonía adquirida en la comunidad.",
+      "traducciones": {
+        "en": "clinical impression (diagnosis)",
+        "fr": "conclusion diagnostique (diagnostic retenu)",
+        "de": "Diagnose (klinische Beurteilung)",
+        "nl": "klinische conclusie (diagnose)",
+        "ru": "клинический диагноз (заключение)",
+        "uk": "клінічний діагноз (висновок)"
+      },
+      "nota": "Nada que ver con un juicio en un tribunal.",
+      "revisado": false
+    },
+    {
+      "id": "anamnesis",
+      "es": "anamnesis",
+      "categoria": "concepto",
+      "definicion": "Entrevista del médico al paciente para conocer sus síntomas, antecedentes, alergias y medicación.",
+      "ejemplo": "En la anamnesis refiere dolor de tres días de evolución.",
+      "traducciones": {
+        "en": "medical history taking",
+        "fr": "anamnèse (interrogatoire)",
+        "de": "Anamnese",
+        "nl": "anamnese",
+        "ru": "сбор анамнеза",
+        "uk": "збір анамнезу"
+      },
+      "nota": "'Refiere' = el paciente dice; 'se objetiva' = el médico lo comprueba.",
+      "revisado": false
+    },
+    {
+      "id": "antecedentes",
+      "es": "antecedentes personales / familiares (AP / AF)",
+      "categoria": "concepto",
+      "definicion": "Enfermedades, operaciones e ingresos previos del paciente (personales) o de su familia directa (familiares).",
+      "ejemplo": "AP: HTA, DM tipo 2. AF: padre con cardiopatía isquémica.",
+      "traducciones": {
+        "en": "past medical history / family history",
+        "fr": "antécédents personnels / familiaux",
+        "de": "Eigenanamnese (Vorerkrankungen) / Familienanamnese",
+        "nl": "medische voorgeschiedenis / familieanamnese",
+        "ru": "анамнез жизни (перенесённые заболевания) / семейный анамнез",
+        "uk": "анамнез життя (перенесені захворювання) / сімейний анамнез"
+      },
+      "nota": "'AP' también significa 'atención primaria'. Mira el contexto.",
+      "revisado": false
+    },
+    {
+      "id": "alergia_medicamentosa",
+      "es": "alergia medicamentosa (NAMC: no alergias medicamentosas conocidas)",
+      "categoria": "concepto",
+      "definicion": "Reacción alérgica a un medicamento. NAMC significa que el paciente no tiene alergias conocidas a medicamentos.",
+      "ejemplo": "Alergias registradas: penicilinas (urticaria).",
+      "traducciones": {
+        "en": "drug allergy (NKDA: no known drug allergies)",
+        "fr": "allergie médicamenteuse (pas d'allergie médicamenteuse connue)",
+        "de": "Arzneimittelallergie (keine bekannten Arzneimittelallergien)",
+        "nl": "geneesmiddelenallergie (geen bekende geneesmiddelenallergieën)",
+        "ru": "лекарственная аллергия (аллергия на лекарства не выявлена)",
+        "uk": "алергія на ліки (алергія на ліки не виявлена)"
+      },
+      "nota": "Si el cliente tiene una alergia y te das cuenta de que le recetan algo relacionado, díselo al médico; no decidas tú.",
+      "revisado": false
+    },
+    {
+      "id": "escala_dolor",
+      "es": "escala de dolor (EVA, 0–10)",
+      "categoria": "concepto",
+      "definicion": "Forma de medir el dolor pidiendo al paciente un número del 0 (nada) al 10 (el peor imaginable).",
+      "ejemplo": "Del 0 al 10, ¿cuánto le duele ahora?",
+      "traducciones": {
+        "en": "pain scale (0 to 10)",
+        "fr": "échelle de la douleur (EVA, de 0 à 10)",
+        "de": "Schmerzskala (0 bis 10)",
+        "nl": "pijnschaal (0 tot 10)",
+        "ru": "шкала боли (от 0 до 10)",
+        "uk": "шкала болю (від 0 до 10)"
+      },
+      "nota": "Traslada el número que da el cliente; no conviertas 'mucho' en una cifra.",
+      "revisado": false
+    },
+    {
+      "id": "consentimiento_informado",
+      "es": "consentimiento informado",
+      "categoria": "documento",
+      "definicion": "Conformidad libre y voluntaria del paciente, tras recibir información adecuada, para una actuación sobre su salud; por escrito en cirugías y pruebas invasivas (Ley 41/2002).",
+      "ejemplo": "Lea atentamente el consentimiento informado y pregunte sus dudas antes de firmarlo.",
+      "traducciones": {
+        "en": "informed consent (consent form)",
+        "fr": "consentement éclairé (formulaire de consentement)",
+        "de": "Einwilligung nach Aufklärung (Einwilligungserklärung)",
+        "nl": "geïnformeerde toestemming (toestemmingsformulier)",
+        "ru": "информированное добровольное согласие",
+        "uk": "інформована добровільна згода"
+      },
+      "nota": "Firma el paciente o su representante, nunca el acompañante.",
+      "revisado": false
+    },
+    {
+      "id": "revocar_consentimiento",
+      "es": "revocar el consentimiento",
+      "categoria": "verbo",
+      "definicion": "Retirar, por escrito y en cualquier momento, el consentimiento que se había dado.",
+      "ejemplo": "Puede revocar el consentimiento en cualquier momento sin dar explicaciones.",
+      "traducciones": {
+        "en": "to withdraw consent",
+        "fr": "retirer (révoquer) son consentement",
+        "de": "die Einwilligung widerrufen",
+        "nl": "toestemming intrekken",
+        "ru": "отозвать согласие",
+        "uk": "відкликати згоду"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "colonoscopia",
+      "es": "colonoscopia",
+      "categoria": "tramite",
+      "definicion": "Prueba que examina el interior del intestino grueso con un tubo flexible con cámara introducido por el ano.",
+      "ejemplo": "Para la colonoscopia debe seguir una dieta sin fibra tres días antes.",
+      "traducciones": {
+        "en": "colonoscopy",
+        "fr": "coloscopie",
+        "de": "Darmspiegelung (Koloskopie)",
+        "nl": "coloscopie (darmonderzoek)",
+        "ru": "колоноскопия",
+        "uk": "колоноскопія"
+      },
+      "nota": "Gastroscopia = esófago y estómago (por la boca).",
+      "revisado": false
+    },
+    {
+      "id": "receta_electronica",
+      "es": "receta electrónica",
+      "categoria": "documento",
+      "definicion": "Prescripción que el médico registra en el sistema y que el paciente recoge en cualquier farmacia de Andalucía con su tarjeta sanitaria.",
+      "ejemplo": "Tiene la receta electrónica cargada hasta enero.",
+      "traducciones": {
+        "en": "electronic prescription (e-prescription)",
+        "fr": "ordonnance électronique",
+        "de": "elektronisches Rezept (E-Rezept)",
+        "nl": "elektronisch recept",
+        "ru": "электронный рецепт",
+        "uk": "електронний рецепт"
+      },
+      "nota": "'Receta' no es 'receipt' (recibo).",
+      "revisado": false
+    },
+    {
+      "id": "posologia",
+      "es": "posología (pauta)",
+      "categoria": "concepto",
+      "definicion": "Cuánto medicamento se toma en cada toma, con qué frecuencia y durante cuánto tiempo.",
+      "ejemplo": "Posología: 1 comprimido cada 8 horas durante 7 días.",
+      "traducciones": {
+        "en": "dosage instructions (dose and frequency)",
+        "fr": "posologie",
+        "de": "Dosierung (Einnahmeschema)",
+        "nl": "dosering (doseerschema)",
+        "ru": "дозировка и режим приёма",
+        "uk": "дозування та режим прийому"
+      },
+      "nota": "Repite siempre la pauta completa al profesional antes de trasladarla.",
+      "revisado": false
+    },
+    {
+      "id": "cada_8_horas",
+      "es": "cada 8 horas (c/8 h)",
+      "categoria": "formula",
+      "definicion": "Tres tomas al día repartidas con ocho horas de separación entre sí.",
+      "ejemplo": "1 comp. c/8 h v.o.",
+      "traducciones": {
+        "en": "every 8 hours",
+        "fr": "toutes les 8 heures",
+        "de": "alle 8 Stunden",
+        "nl": "elke 8 uur",
+        "ru": "каждые 8 часов",
+        "uk": "кожні 8 годин"
+      },
+      "nota": "No es lo mismo que '3 veces al día con las comidas', aunque se parezca: pregunta si importa la hora exacta.",
+      "revisado": false
+    },
+    {
+      "id": "pauta_1_0_1",
+      "es": "pauta 1-0-1 (desayuno-comida-cena)",
+      "categoria": "formula",
+      "definicion": "Número de unidades que se toman en el desayuno, la comida y la cena; 1-0-1 es una en el desayuno y otra en la cena.",
+      "ejemplo": "Metformina 850 mg: 1-0-1.",
+      "traducciones": {
+        "en": "1-0-1 (one at breakfast, none at lunch, one at dinner)",
+        "fr": "1-0-1 (un au petit-déjeuner, aucun au déjeuner, un au dîner)",
+        "de": "1-0-1 (morgens eine, mittags keine, abends eine)",
+        "nl": "1-0-1 (één bij het ontbijt, geen bij de lunch, één bij het avondeten)",
+        "ru": "1-0-1 (одна утром, днём ничего, одна вечером)",
+        "uk": "1-0-1 (одна вранці, вдень нічого, одна ввечері)"
+      },
+      "nota": "En España 'la comida' es el almuerzo del mediodía. Algunas pautas tienen cuatro posiciones (con la de antes de dormir).",
+      "revisado": false
+    },
+    {
+      "id": "en_ayunas",
+      "es": "en ayunas",
+      "categoria": "formula",
+      "definicion": "Con el estómago vacío; para medicamentos, normalmente antes del desayuno. Para pruebas, sin comer (y a veces sin beber) el tiempo que se indique.",
+      "ejemplo": "Acudir en ayunas de 8 horas para la analítica.",
+      "traducciones": {
+        "en": "on an empty stomach (fasting)",
+        "fr": "à jeun",
+        "de": "nüchtern",
+        "nl": "nuchter (op een lege maag)",
+        "ru": "натощак",
+        "uk": "натщесерце"
+      },
+      "nota": "Pregunta siempre cuántas horas y si se puede beber agua.",
+      "revisado": false
+    },
+    {
+      "id": "via_oral",
+      "es": "vía oral (v.o.)",
+      "categoria": "formula",
+      "definicion": "El medicamento se toma por la boca y se traga.",
+      "ejemplo": "Paracetamol 1 g v.o. cada 8 horas si dolor.",
+      "traducciones": {
+        "en": "orally (by mouth)",
+        "fr": "par voie orale",
+        "de": "oral (zum Einnehmen)",
+        "nl": "oraal (via de mond)",
+        "ru": "перорально (внутрь)",
+        "uk": "перорально (всередину)"
+      },
+      "nota": "Otras vías: sublingual (s.l.), subcutánea (s.c.), intramuscular (i.m.), intravenosa (i.v.), tópica.",
+      "revisado": false
+    },
+    {
+      "id": "si_precisa",
+      "es": "si precisa (s/p, a demanda)",
+      "categoria": "formula",
+      "definicion": "Solo cuando el paciente lo necesite, respetando el máximo diario indicado.",
+      "ejemplo": "Salbutamol 2 inhalaciones s/p, máximo 8 al día.",
+      "traducciones": {
+        "en": "as needed (PRN)",
+        "fr": "si besoin",
+        "de": "bei Bedarf",
+        "nl": "zo nodig",
+        "ru": "при необходимости",
+        "uk": "за потреби"
+      },
+      "nota": "Asegúrate de trasladar también el máximo diario.",
+      "revisado": false
+    },
+    {
+      "id": "principio_activo",
+      "es": "principio activo",
+      "categoria": "concepto",
+      "definicion": "La sustancia que hace efecto en un medicamento, independientemente de la marca comercial.",
+      "ejemplo": "Se receta por principio activo: omeprazol 20 mg.",
+      "traducciones": {
+        "en": "active ingredient (generic name)",
+        "fr": "principe actif (DCI)",
+        "de": "Wirkstoff",
+        "nl": "werkzame stof",
+        "ru": "действующее вещество",
+        "uk": "діюча речовина"
+      },
+      "nota": "El mismo principio activo puede tener nombres comerciales distintos en cada país: compara por principio activo y dosis, nunca por la marca.",
+      "revisado": false
+    },
+    {
+      "id": "generico",
+      "es": "medicamento genérico (EFG)",
+      "categoria": "concepto",
+      "definicion": "Medicamento con el mismo principio activo, dosis y forma que el de marca, y equivalente a él.",
+      "ejemplo": "En la farmacia le pueden dar un genérico; es equivalente.",
+      "traducciones": {
+        "en": "generic medicine",
+        "fr": "médicament générique",
+        "de": "Generikum",
+        "nl": "generiek geneesmiddel (merkloos)",
+        "ru": "дженерик (воспроизведённый препарат)",
+        "uk": "генерик (генеричний препарат)"
+      },
+      "nota": "Riesgo: tomar la marca y el genérico a la vez creyendo que son distintos.",
+      "revisado": false
+    },
+    {
+      "id": "receta_obligatoria",
+      "es": "medicamento sujeto a prescripción médica (con receta)",
+      "categoria": "concepto",
+      "definicion": "Medicamento que la farmacia solo puede dispensar si hay receta, como antibióticos o la mayoría de tratamientos crónicos.",
+      "ejemplo": "Este antibiótico necesita receta; sin ella no se lo pueden dar.",
+      "traducciones": {
+        "en": "prescription-only medicine",
+        "fr": "médicament soumis à prescription médicale",
+        "de": "verschreibungspflichtiges Arzneimittel",
+        "nl": "receptplichtig geneesmiddel",
+        "ru": "рецептурный препарат (отпускается по рецепту)",
+        "uk": "рецептурний препарат (відпускається за рецептом)"
+      },
+      "nota": "Lo que en otro país se vende libremente puede necesitar receta en España, y al revés.",
+      "revisado": false
+    },
+    {
+      "id": "analitica",
+      "es": "analítica (análisis de sangre / de orina)",
+      "categoria": "tramite",
+      "definicion": "Prueba de laboratorio con una muestra de sangre u orina.",
+      "ejemplo": "Analítica de control con función renal e iones en una semana.",
+      "traducciones": {
+        "en": "blood test / urine test",
+        "fr": "analyse de sang / d'urine (bilan sanguin)",
+        "de": "Blutuntersuchung / Urinuntersuchung (Laborwerte)",
+        "nl": "bloedonderzoek / urineonderzoek",
+        "ru": "анализ крови / мочи",
+        "uk": "аналіз крові / сечі"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "valores_referencia",
+      "es": "valores de referencia",
+      "categoria": "concepto",
+      "definicion": "Intervalo de resultados que tiene la mayoría de las personas sanas en ese laboratorio; sirve para comparar.",
+      "ejemplo": "La creatinina está por encima de los valores de referencia.",
+      "traducciones": {
+        "en": "reference range (normal range)",
+        "fr": "valeurs de référence (normes)",
+        "de": "Referenzbereich (Normalwerte)",
+        "nl": "referentiewaarden",
+        "ru": "референсные значения (норма)",
+        "uk": "референтні значення (норма)"
+      },
+      "nota": "Un valor fuera de rango no es un diagnóstico. H = alto, L = bajo.",
+      "revisado": false
+    },
+    {
+      "id": "pcr_proteina",
+      "es": "PCR (proteína C reactiva)",
+      "categoria": "sigla",
+      "definicion": "Valor de la analítica que sube cuando hay inflamación o infección.",
+      "ejemplo": "PCR 186 mg/l al ingreso; 21 mg/l al alta.",
+      "traducciones": {
+        "en": "CRP (C-reactive protein)",
+        "fr": "CRP (protéine C réactive)",
+        "de": "CRP (C-reaktives Protein)",
+        "nl": "CRP (C-reactief proteïne)",
+        "ru": "СРБ (С-реактивный белок)",
+        "uk": "СРБ (С-реактивний білок)"
+      },
+      "nota": "Falso amigo de siglas: en inglés, francés o alemán la proteína es CRP y 'PCR' es la prueba molecular (la de la COVID). En español, PCR sirve para las dos cosas; en una analítica de sangre casi siempre es la proteína.",
+      "revisado": false
+    },
+    {
+      "id": "ecografia",
+      "es": "ecografía (eco)",
+      "categoria": "tramite",
+      "definicion": "Prueba de imagen con ultrasonidos; no usa radiación.",
+      "ejemplo": "Para la ecografía abdominal venga en ayunas.",
+      "traducciones": {
+        "en": "ultrasound scan",
+        "fr": "échographie",
+        "de": "Ultraschalluntersuchung (Sonografie)",
+        "nl": "echografie (echo)",
+        "ru": "УЗИ (ультразвуковое исследование)",
+        "uk": "УЗД (ультразвукове дослідження)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "tac",
+      "es": "TAC (tomografía computarizada, TC, escáner)",
+      "categoria": "sigla",
+      "definicion": "Prueba de imagen con rayos X que obtiene cortes del cuerpo; a veces con contraste intravenoso.",
+      "ejemplo": "Se solicita TAC craneal urgente.",
+      "traducciones": {
+        "en": "CT scan",
+        "fr": "scanner (tomodensitométrie, TDM)",
+        "de": "Computertomografie (CT)",
+        "nl": "CT-scan",
+        "ru": "КТ (компьютерная томография)",
+        "uk": "КТ (комп'ютерна томографія)"
+      },
+      "nota": "Si lleva contraste, preguntarán por alergias y función renal.",
+      "revisado": false
+    },
+    {
+      "id": "resonancia",
+      "es": "RM (resonancia magnética)",
+      "categoria": "sigla",
+      "definicion": "Prueba de imagen con imanes y ondas de radio, sin radiación; dura más y es ruidosa.",
+      "ejemplo": "Antes de la resonancia le preguntarán si lleva marcapasos o algún metal.",
+      "traducciones": {
+        "en": "MRI scan",
+        "fr": "IRM (imagerie par résonance magnétique)",
+        "de": "MRT (Magnetresonanztomografie, Kernspin)",
+        "nl": "MRI-scan",
+        "ru": "МРТ (магнитно-резонансная томография)",
+        "uk": "МРТ (магнітно-резонансна томографія)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "cefalea",
+      "es": "cefalea (dolor de cabeza)",
+      "categoria": "concepto",
+      "definicion": "Término médico para el dolor de cabeza.",
+      "ejemplo": "Refiere cefalea holocraneal de dos días de evolución.",
+      "traducciones": {
+        "en": "headache",
+        "fr": "céphalée (mal de tête)",
+        "de": "Kopfschmerzen (Cephalgie)",
+        "nl": "hoofdpijn",
+        "ru": "головная боль (цефалгия)",
+        "uk": "головний біль (цефалгія)"
+      },
+      "nota": "Migraña es un tipo concreto de cefalea; 'jaqueca' es popular y ambiguo.",
+      "revisado": false
+    },
+    {
+      "id": "disnea",
+      "es": "disnea (ahogo, falta de aire)",
+      "categoria": "concepto",
+      "definicion": "Sensación de dificultad para respirar.",
+      "ejemplo": "Disnea de mínimos esfuerzos.",
+      "traducciones": {
+        "en": "shortness of breath (dyspnoea)",
+        "fr": "dyspnée (essoufflement)",
+        "de": "Atemnot (Dyspnoe)",
+        "nl": "kortademigheid (dyspneu)",
+        "ru": "одышка",
+        "uk": "задишка"
+      },
+      "nota": "En Andalucía el paciente puede decir 'fatiga' para referirse al ahogo (o a náuseas): pregunta qué quiere decir.",
+      "revisado": false
+    },
+    {
+      "id": "dolor_toracico",
+      "es": "dolor torácico (dolor en el pecho)",
+      "categoria": "concepto",
+      "definicion": "Dolor en el pecho; puede ser opresivo (como un peso), punzante o que cambia al respirar.",
+      "ejemplo": "Niega dolor torácico opresivo.",
+      "traducciones": {
+        "en": "chest pain",
+        "fr": "douleur thoracique",
+        "de": "Brustschmerzen (Thoraxschmerz)",
+        "nl": "pijn op de borst",
+        "ru": "боль в груди",
+        "uk": "біль у грудях"
+      },
+      "nota": "Falso amigo: 'angina de pecho' (dolor cardíaco) frente a ruso 'ангина', alemán 'Angina', francés 'angine' = amigdalitis (garganta). Ante dolor opresivo intenso: 112/061.",
+      "revisado": false
+    },
+    {
+      "id": "mareo_vertigo",
+      "es": "mareo / vértigo",
+      "categoria": "concepto",
+      "definicion": "Mareo: sensación de inestabilidad o de ir a desmayarse. Vértigo: sensación de que todo gira.",
+      "ejemplo": "¿Es un mareo o le da vueltas todo?",
+      "traducciones": {
+        "en": "dizziness / vertigo",
+        "fr": "étourdissement / vertige (rotatoire)",
+        "de": "Benommenheit (Schwindel) / Drehschwindel",
+        "nl": "duizeligheid (licht in het hoofd) / draaiduizeligheid",
+        "ru": "головокружение (несистемное) / вертиго (системное головокружение)",
+        "uk": "запаморочення (несистемне) / вертиго (системне запаморочення)"
+      },
+      "nota": "Muchos idiomas usan una sola palabra para los dos; pide al cliente que lo describa.",
+      "revisado": false
+    },
+    {
+      "id": "hta",
+      "es": "HTA (hipertensión arterial, tensión alta)",
+      "categoria": "sigla",
+      "definicion": "Presión arterial elevada de forma mantenida.",
+      "ejemplo": "AP: HTA en tratamiento con enalapril.",
+      "traducciones": {
+        "en": "high blood pressure (hypertension)",
+        "fr": "hypertension artérielle (HTA)",
+        "de": "Bluthochdruck (arterielle Hypertonie)",
+        "nl": "hoge bloeddruk (hypertensie)",
+        "ru": "артериальная гипертензия (повышенное давление)",
+        "uk": "артеріальна гіпертензія (підвищений тиск)"
+      },
+      "nota": "'Tensión' = presión arterial, no estrés.",
+      "revisado": false
+    },
+    {
+      "id": "ictus",
+      "es": "ictus (ACV, accidente cerebrovascular)",
+      "categoria": "concepto",
+      "definicion": "Interrupción brusca del riego de una parte del cerebro (por obstrucción o por sangrado). Es una urgencia vital.",
+      "ejemplo": "Si nota la boca torcida, debilidad en un brazo o dificultad para hablar, llame al 112.",
+      "traducciones": {
+        "en": "stroke",
+        "fr": "AVC (accident vasculaire cérébral)",
+        "de": "Schlaganfall",
+        "nl": "beroerte (CVA)",
+        "ru": "инсульт (ОНМК)",
+        "uk": "інсульт (ГПМК)"
+      },
+      "nota": "La gente dice 'derrame' o 'embolia' aunque el tipo real sea otro. Anota la hora de inicio de los síntomas.",
+      "revisado": false
+    },
+    {
+      "id": "signos_alarma",
+      "es": "signos de alarma",
+      "categoria": "formula",
+      "definicion": "Síntomas que, si aparecen, obligan a volver a urgencias o llamar al 112/061.",
+      "ejemplo": "Acudir a urgencias si aparecen signos de alarma: fiebre persistente, dificultad para respirar…",
+      "traducciones": {
+        "en": "warning signs (red flags)",
+        "fr": "signes d'alerte",
+        "de": "Warnzeichen (Alarmzeichen)",
+        "nl": "alarmsignalen",
+        "ru": "тревожные симптомы",
+        "uk": "тривожні симптоми"
+      },
+      "nota": "Trasládalos todos, uno por uno; es la parte del informe que más se olvida.",
+      "revisado": false
+    },
+    {
+      "id": "baja_laboral",
+      "es": "baja laboral (incapacidad temporal, IT)",
+      "categoria": "documento",
+      "definicion": "Situación en la que el trabajador no puede trabajar por enfermedad o accidente; el médico emite el parte de baja, los de confirmación y el de alta.",
+      "ejemplo": "El médico le da la baja y le entrega una copia del parte.",
+      "traducciones": {
+        "en": "sick leave (sick note, temporary incapacity for work)",
+        "fr": "arrêt de travail (arrêt maladie)",
+        "de": "Krankschreibung (Arbeitsunfähigkeitsbescheinigung)",
+        "nl": "ziekmelding (tijdelijke arbeidsongeschiktheid)",
+        "ru": "больничный (временная нетрудоспособность)",
+        "uk": "лікарняний (тимчасова непрацездатність)"
+      },
+      "nota": "Desde 2023 el trabajador ya no tiene que llevar la copia a la empresa: el INSS se lo comunica (RD 625/2014 modificado por RD 1060/2022).",
+      "revisado": false
+    },
+    {
+      "id": "voluntad_vital_anticipada",
+      "es": "declaración de voluntad vital anticipada",
+      "categoria": "documento",
+      "definicion": "Documento en el que una persona deja por escrito cómo quiere ser atendida si un día no puede expresarlo; en Andalucía debe inscribirse en el Registro de Voluntades Vitales Anticipadas (Ley 5/2003).",
+      "ejemplo": "¿Su padre tiene hecha la voluntad vital anticipada?",
+      "traducciones": {
+        "en": "advance directive (living will)",
+        "fr": "directives anticipées",
+        "de": "Patientenverfügung",
+        "nl": "wilsverklaring (schriftelijke wilsverklaring)",
+        "ru": "заблаговременное медицинское распоряжение (advance directive)",
+        "uk": "попереднє медичне розпорядження (advance directive)"
+      },
+      "nota": "En la ley estatal se llama 'instrucciones previas' (art. 11 Ley 41/2002). El acompañante no la redacta ni aconseja su contenido.",
+      "revisado": false
+    },
+    {
+      "id": "pronostico",
+      "es": "pronóstico (reservado)",
+      "categoria": "concepto",
+      "definicion": "Previsión del médico sobre cómo evolucionará la enfermedad. 'Reservado' significa que no se puede prever todavía y que la situación es seria.",
+      "ejemplo": "El paciente está estable, con pronóstico reservado.",
+      "traducciones": {
+        "en": "prognosis (guarded)",
+        "fr": "pronostic (réservé)",
+        "de": "Prognose (unsicher / vorsichtig)",
+        "nl": "prognose (onzeker)",
+        "ru": "прогноз (сомнительный / осторожный)",
+        "uk": "прогноз (сумнівний / обережний)"
+      },
+      "nota": "No suavices ni dramatices: traslada la expresión y, si el cliente pregunta qué significa, pide al médico que lo explique.",
+      "revisado": false
+    }
+  ]
+}
