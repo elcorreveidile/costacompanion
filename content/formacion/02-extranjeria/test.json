@@ -1,0 +1,125 @@
+{
+  "unidad": "02",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Un cliente alemán acaba de comprar una casa en Estepona y solo necesita un número para la escritura. ¿Qué necesita?",
+      "opciones": [
+        "Una TIE",
+        "Un certificado de registro de ciudadano de la UE",
+        "El NIE",
+        "Una autorización de residencia no lucrativa"
+      ],
+      "correcta": 2,
+      "explicacion": "Para un trámite económico basta el NIE, que es un número de identificación, no una residencia."
+    },
+    {
+      "id": "p2",
+      "enunciado": "Un requerimiento dice: «de no hacerlo, se le tendrá por desistido de su petición». ¿Qué significa?",
+      "opciones": [
+        "Que, si no aporta lo pedido en plazo, se considera que renuncia y se archiva su solicitud",
+        "Que le multarán",
+        "Que su solicitud ha sido denegada",
+        "Que debe presentar un recurso"
+      ],
+      "correcta": 0,
+      "explicacion": "«Tener por desistido» significa considerar que el interesado ha renunciado; el expediente se archiva."
+    },
+    {
+      "id": "p3",
+      "enunciado": "Una clienta recibe un requerimiento de diez días hábiles notificado el viernes 5 de febrero de 2027. Sin festivos locales, ¿último día?",
+      "opciones": [
+        "15 de febrero",
+        "19 de febrero",
+        "14 de febrero",
+        "22 de febrero"
+      ],
+      "correcta": 1,
+      "explicacion": "Se cuenta desde el día siguiente y solo días hábiles: del lunes 8 al viernes 19 son diez días hábiles."
+    },
+    {
+      "id": "p4",
+      "enunciado": "Olga entró en España con visado de residencia no lucrativa el 2 de marzo de 2027. ¿Hasta cuándo tiene para pedir la TIE?",
+      "opciones": [
+        "Hasta el 2 de abril de 2027",
+        "Hasta el 2 de junio de 2027",
+        "Tiene tres meses, como los ciudadanos de la UE",
+        "No hay plazo"
+      ],
+      "correcta": 0,
+      "explicacion": "El titular debe solicitar personalmente la TIE en el plazo de un mes desde la entrada en España (art. 63.5 del Reglamento)."
+    },
+    {
+      "id": "p5",
+      "enunciado": "Una resolución dice: «su eficacia queda condicionada al alta en la Seguridad Social en el plazo de un mes desde la notificación». ¿Cómo lo explicas?",
+      "opciones": [
+        "Que ya puede trabajar sin hacer nada más",
+        "Que le han denegado la autorización",
+        "Que la autorización está concedida, pero no produce efectos hasta que le den de alta, y para eso hay un mes",
+        "Que tiene un mes para recurrir"
+      ],
+      "correcta": 2,
+      "explicacion": "Concesión condicionada: sin alta en plazo, la autorización no despliega efectos."
+    },
+    {
+      "id": "p6",
+      "enunciado": "En la ventanilla, el cliente te pregunta: «¿Tú qué autorización pedirías, la de arraigo social o la sociolaboral?». ¿Qué haces?",
+      "opciones": [
+        "Le recomiendas la que te parezca más fácil",
+        "Le explicas que no puedes aconsejarle y le ofreces el contacto de un abogado de extranjería o una ONG",
+        "Le preguntas al funcionario cuál le conviene y se lo traduces como consejo",
+        "Le dices que pida las dos a la vez"
+      ],
+      "correcta": 1,
+      "explicacion": "Elegir autorización es asesoramiento jurídico: el acompañante deriva."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Una pareja británica vive en Mijas desde 2015. ¿Qué documento les corresponde normalmente?",
+      "opciones": [
+        "Una TIE como beneficiarios del Acuerdo de Retirada",
+        "Un visado de residencia no lucrativa",
+        "Nada: con el pasaporte británico basta",
+        "Un certificado de protección temporal"
+      ],
+      "correcta": 0,
+      "explicacion": "Los británicos residentes antes del fin del periodo transitorio son beneficiarios del Acuerdo de Retirada y se documentan con una TIE específica."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Una resolución dice: «pone fin a la vía administrativa; podrá interponer recurso potestativo de reposición en el plazo de un mes o recurso contencioso-administrativo en el plazo de dos meses». ¿Qué es correcto?",
+      "opciones": [
+        "Debe presentar obligatoriamente la reposición antes del contencioso",
+        "Los dos plazos cuentan desde la fecha de firma de la resolución",
+        "Puede presentar ambos recursos a la vez",
+        "La reposición es opcional; puede ir directamente al juzgado en dos meses"
+      ],
+      "correcta": 3,
+      "explicacion": "«Potestativo» significa opcional (art. 123 Ley 39/2015); los plazos cuentan desde el día siguiente a la notificación, y no cabe contencioso hasta que se resuelva la reposición presentada."
+    },
+    {
+      "id": "p9",
+      "enunciado": "La Oficina de Extranjería pide el certificado de matrimonio «apostillado y con traducción jurada». La clienta quiere que lo traduzca su primo. ¿Qué le explicas?",
+      "opciones": [
+        "Que vale cualquier traducción si está bien hecha",
+        "Que tú puedes traducirlo y firmarlo",
+        "Que tiene que ser una traducción firmada por un traductor-intérprete jurado, y que además el documento debe llevar la apostilla",
+        "Que con la apostilla no hace falta traducción"
+      ],
+      "correcta": 2,
+      "explicacion": "La traducción jurada tiene que hacerla un traductor-intérprete jurado; la apostilla legaliza el documento extranjero. Son dos requisitos distintos."
+    },
+    {
+      "id": "p10",
+      "enunciado": "Un ciudadano neerlandés llega a Fuengirola para vivir allí. ¿Qué debe hacer si se va a quedar más de tres meses?",
+      "opciones": [
+        "Pedir una autorización de residencia no lucrativa en el consulado",
+        "Nada, los ciudadanos de la UE no tienen ninguna obligación",
+        "Pedir una TIE en el plazo de un mes",
+        "Inscribirse en el Registro Central de Extranjeros y obtener el certificado de registro, en el plazo de tres meses desde la entrada"
+      ],
+      "correcta": 3,
+      "explicacion": "Art. 7.5 RD 240/2007: inscripción en el plazo de tres meses desde la entrada; el certificado de registro se expide de forma inmediata."
+    }
+  ]
+}

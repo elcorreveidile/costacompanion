@@ -1,0 +1,855 @@
+{
+  "unidad": "01",
+  "terminos": [
+    {
+      "id": "por_la_presente",
+      "es": "por la presente",
+      "categoria": "formula",
+      "definicion": "Fórmula de inicio que significa 'con este escrito'. No añade contenido.",
+      "ejemplo": "Por la presente se le comunica que su solicitud ha sido admitida a trámite.",
+      "traducciones": {
+        "en": "hereby",
+        "fr": "par la présente",
+        "de": "hiermit",
+        "nl": "hierbij",
+        "ru": "настоящим",
+        "uk": "цим"
+      },
+      "nota": "Se puede omitir al explicárselo al cliente.",
+      "revisado": false
+    },
+    {
+      "id": "el_que_suscribe",
+      "es": "el/la que suscribe",
+      "categoria": "formula",
+      "definicion": "La persona que firma el escrito ('yo, que firmo abajo').",
+      "ejemplo": "El que suscribe, D. Jean-Pierre Martin, con NIE X-0000000-X, EXPONE:",
+      "traducciones": {
+        "en": "the undersigned",
+        "fr": "le/la soussigné(e)",
+        "de": "der/die Unterzeichnende",
+        "nl": "de ondergetekende",
+        "ru": "нижеподписавшийся / нижеподписавшаяся",
+        "uk": "нижчепідписаний / нижчепідписана"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "expone_solicita",
+      "es": "EXPONE / SOLICITA",
+      "categoria": "formula",
+      "definicion": "Estructura de la solicitud: en EXPONE se cuentan los hechos y en SOLICITA se formula la petición concreta.",
+      "ejemplo": "EXPONE: Que reside en este municipio desde 2019. SOLICITA: Que se le expida certificado de empadronamiento.",
+      "traducciones": {
+        "en": "STATES / REQUESTS",
+        "fr": "EXPOSE / DEMANDE",
+        "de": "SACHVERHALT / ANTRAG",
+        "nl": "UITEENZETTING / VERZOEK",
+        "ru": "ИЗЛАГАЕТ / ПРОСИТ",
+        "uk": "ВИКЛАДАЄ / ПРОСИТЬ"
+      },
+      "nota": "La petición suele empezar por 'Que se…' ('Que se le conceda…').",
+      "revisado": false
+    },
+    {
+      "id": "a_efectos_de",
+      "es": "a efectos de",
+      "categoria": "formula",
+      "definicion": "'Para' o 'en lo que se refiere a'. Indica la finalidad de un dato o documento.",
+      "ejemplo": "Indique un domicilio a efectos de notificaciones.",
+      "traducciones": {
+        "en": "for the purposes of",
+        "fr": "aux fins de",
+        "de": "zum Zweck (+ Gen.) / für",
+        "nl": "ten behoeve van",
+        "ru": "для целей",
+        "uk": "для цілей"
+      },
+      "nota": "'A los efectos oportunos' es solo una fórmula de cierre ('para lo que proceda').",
+      "revisado": false
+    },
+    {
+      "id": "en_virtud_de",
+      "es": "en virtud de",
+      "categoria": "formula",
+      "definicion": "'Según' o 'porque lo establece' una norma o un acto.",
+      "ejemplo": "En virtud de lo dispuesto en el artículo 68 de la Ley 39/2015, se le requiere…",
+      "traducciones": {
+        "en": "pursuant to / under",
+        "fr": "en vertu de",
+        "de": "aufgrund / gemäß",
+        "nl": "krachtens / op grond van",
+        "ru": "в силу / на основании",
+        "uk": "на підставі / відповідно до"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "de_conformidad_con",
+      "es": "de conformidad con",
+      "categoria": "formula",
+      "definicion": "'Según lo que dice'. Sinónimos: conforme a, a tenor de.",
+      "ejemplo": "De conformidad con el artículo 30 de la Ley 39/2015, los sábados son inhábiles.",
+      "traducciones": {
+        "en": "in accordance with",
+        "fr": "conformément à",
+        "de": "gemäß / nach Maßgabe von",
+        "nl": "overeenkomstig",
+        "ru": "в соответствии с",
+        "uk": "відповідно до"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "sin_perjuicio_de",
+      "es": "sin perjuicio de",
+      "categoria": "formula",
+      "definicion": "'Sin que esto impida' o 'además de'. Deja a salvo otra posibilidad.",
+      "ejemplo": "Sin perjuicio de que pueda ejercitar cualquier otro recurso que estime procedente.",
+      "traducciones": {
+        "en": "without prejudice to",
+        "fr": "sans préjudice de",
+        "de": "unbeschadet",
+        "nl": "onverminderd",
+        "ru": "без ущерба для",
+        "uk": "без шкоди для"
+      },
+      "nota": "No significa 'sin daño' para el cliente.",
+      "revisado": false
+    },
+    {
+      "id": "en_su_caso",
+      "es": "en su caso",
+      "categoria": "formula",
+      "definicion": "'Si corresponde' o 'si es su situación'. Lo que sigue no siempre se aplica.",
+      "ejemplo": "Aporte, en su caso, el documento acreditativo de la representación.",
+      "traducciones": {
+        "en": "where applicable / if applicable",
+        "fr": "le cas échéant",
+        "de": "gegebenenfalls",
+        "nl": "in voorkomend geval",
+        "ru": "в соответствующих случаях / при необходимости",
+        "uk": "у відповідних випадках / за потреби"
+      },
+      "nota": "Muy importante en listas de documentos: no todo es obligatorio para todos.",
+      "revisado": false
+    },
+    {
+      "id": "lo_que_se_le_notifica",
+      "es": "lo que se le notifica para su conocimiento y efectos",
+      "categoria": "formula",
+      "definicion": "Fórmula de cierre de una notificación: le informan oficialmente. Desde la recepción empiezan a contar los plazos.",
+      "ejemplo": "Lo que se le notifica para su conocimiento y efectos oportunos.",
+      "traducciones": {
+        "en": "you are hereby notified accordingly",
+        "fr": "ce qui vous est notifié pour information et suite à donner",
+        "de": "was Ihnen hiermit zur Kenntnis und Beachtung mitgeteilt wird",
+        "nl": "hetgeen u hierbij ter kennis wordt gebracht",
+        "ru": "о чём Вам сообщается для сведения и исполнения",
+        "uk": "про що Вам повідомляється до відома та виконання"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "se_le_tendra_por_desistido",
+      "es": "se le tendrá por desistido/a de su petición",
+      "categoria": "formula",
+      "definicion": "Advertencia: si no hace lo que se pide en plazo, la solicitud se da por abandonada y se archiva sin estudiarla.",
+      "ejemplo": "Si así no lo hiciera, se le tendrá por desistida de su petición.",
+      "traducciones": {
+        "en": "your application will be deemed withdrawn",
+        "fr": "vous serez réputé(e) avoir renoncé à votre demande",
+        "de": "Ihr Antrag gilt als zurückgenommen",
+        "nl": "uw aanvraag wordt geacht te zijn ingetrokken",
+        "ru": "Ваше заявление будет считаться отозванным",
+        "uk": "Вашу заяву вважатимуть відкликаною"
+      },
+      "nota": "No es una denegación: el asunto no se ha estudiado.",
+      "revisado": false
+    },
+    {
+      "id": "pie_de_recursos",
+      "es": "pie de recursos (contra la presente resolución…)",
+      "categoria": "formula",
+      "definicion": "Parte final de una resolución que indica qué recurso cabe, ante quién y en qué plazo.",
+      "ejemplo": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponer recurso potestativo de reposición en el plazo de un mes.",
+      "traducciones": {
+        "en": "notice of available appeals / appeal information",
+        "fr": "indication des voies et délais de recours",
+        "de": "Rechtsbehelfsbelehrung",
+        "nl": "rechtsmiddelenclausule (bezwaar- en beroepsmogelijkheden)",
+        "ru": "порядок обжалования",
+        "uk": "порядок оскарження"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "a_contar_desde",
+      "es": "a contar desde el día siguiente al de la notificación",
+      "categoria": "formula",
+      "definicion": "El plazo empieza el día después de recibir la notificación; el día de recepción no cuenta.",
+      "ejemplo": "En el plazo de diez días hábiles, a contar desde el día siguiente al de la recepción de la presente.",
+      "traducciones": {
+        "en": "starting from the day after notification",
+        "fr": "à compter du lendemain de la notification",
+        "de": "ab dem Tag nach der Zustellung",
+        "nl": "te rekenen vanaf de dag na de kennisgeving",
+        "ru": "считая со дня, следующего за днём уведомления",
+        "uk": "починаючи з дня, наступного за днем повідомлення"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "poner_fin_via_administrativa",
+      "es": "poner fin a la vía administrativa",
+      "categoria": "concepto",
+      "definicion": "Cuando una resolución 'pone fin a la vía administrativa', ya no cabe recurso de alzada: solo reposición potestativa o el juzgado.",
+      "ejemplo": "Contra la presente resolución, que pone fin a la vía administrativa, …",
+      "traducciones": {
+        "en": "to be final at the administrative level (end the administrative stage)",
+        "fr": "mettre fin à la voie administrative (décision définitive au niveau administratif)",
+        "de": "die verwaltungsinternen Rechtsbehelfe abschließen (verwaltungsintern endgültig sein)",
+        "nl": "de bestuurlijke fase afsluiten (geen administratief beroep meer mogelijk)",
+        "ru": "завершать административный порядок обжалования",
+        "uk": "завершувати адміністративний порядок оскарження"
+      },
+      "nota": "No significa que no se pueda hacer nada.",
+      "revisado": false
+    },
+    {
+      "id": "subsanar",
+      "es": "subsanar",
+      "categoria": "verbo",
+      "definicion": "Corregir un defecto o completar lo que falta en una solicitud.",
+      "ejemplo": "Se le requiere para que subsane la falta de firma en el plazo de diez días.",
+      "traducciones": {
+        "en": "to remedy / to rectify (a defect)",
+        "fr": "régulariser / remédier à",
+        "de": "(einen Mangel) beheben",
+        "nl": "(een verzuim) herstellen",
+        "ru": "устранить недостатки",
+        "uk": "усунути недоліки"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "requerir",
+      "es": "requerir",
+      "categoria": "verbo",
+      "definicion": "Pedir formalmente algo al interesado, con un plazo y una consecuencia si no lo hace.",
+      "ejemplo": "Se le requiere para que aporte el certificado de empadronamiento.",
+      "traducciones": {
+        "en": "to require / to formally request",
+        "fr": "inviter formellement à / demander",
+        "de": "auffordern",
+        "nl": "verzoeken / (formeel) vragen om",
+        "ru": "потребовать / предложить (официально)",
+        "uk": "вимагати / запропонувати (офіційно)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "aportar",
+      "es": "aportar",
+      "categoria": "verbo",
+      "definicion": "Entregar documentos o datos al procedimiento.",
+      "ejemplo": "Deberá aportar copia del pasaporte en vigor.",
+      "traducciones": {
+        "en": "to provide / to submit",
+        "fr": "fournir / produire",
+        "de": "vorlegen / beibringen",
+        "nl": "overleggen / aanleveren",
+        "ru": "представить",
+        "uk": "надати / подати"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "acreditar",
+      "es": "acreditar",
+      "categoria": "verbo",
+      "definicion": "Demostrar algo con un documento.",
+      "ejemplo": "No ha acreditado una antigüedad de empadronamiento de dos años.",
+      "traducciones": {
+        "en": "to prove / to provide evidence of",
+        "fr": "justifier de / attester",
+        "de": "nachweisen",
+        "nl": "aantonen",
+        "ru": "подтвердить (документально)",
+        "uk": "підтвердити (документально)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comparecer",
+      "es": "comparecer",
+      "categoria": "verbo",
+      "definicion": "Presentarse en persona ante una autoridad u oficina (o, electrónicamente, acceder en la sede).",
+      "ejemplo": "Deberá comparecer en la oficina el día 12 a las 10:00 con su documentación original.",
+      "traducciones": {
+        "en": "to appear (in person)",
+        "fr": "comparaître / se présenter",
+        "de": "erscheinen / vorsprechen",
+        "nl": "verschijnen",
+        "ru": "явиться",
+        "uk": "з'явитися"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "notificar",
+      "es": "notificar",
+      "categoria": "verbo",
+      "definicion": "Comunicar oficialmente un acto administrativo, con efectos jurídicos y plazos.",
+      "ejemplo": "La resolución le fue notificada el 15 de marzo.",
+      "traducciones": {
+        "en": "to serve / to formally notify",
+        "fr": "notifier",
+        "de": "zustellen / bekanntgeben",
+        "nl": "betekenen / kennisgeven",
+        "ru": "официально уведомить",
+        "uk": "офіційно повідомити"
+      },
+      "nota": "En inglés jurídico, 'serve' o 'formally notify' es más preciso que 'notify'.",
+      "revisado": false
+    },
+    {
+      "id": "estimar",
+      "es": "estimar",
+      "categoria": "verbo",
+      "definicion": "Dar la razón: conceder lo que se pide.",
+      "ejemplo": "Se estima el recurso y se anula la sanción.",
+      "traducciones": {
+        "en": "to uphold / to grant",
+        "fr": "accueillir / faire droit à",
+        "de": "stattgeben",
+        "nl": "toewijzen / gegrond verklaren",
+        "ru": "удовлетворить",
+        "uk": "задовольнити"
+      },
+      "nota": "Aquí no significa 'apreciar' ni 'calcular'.",
+      "revisado": false
+    },
+    {
+      "id": "desestimar",
+      "es": "desestimar",
+      "categoria": "verbo",
+      "definicion": "No dar la razón: denegar lo que se pide tras estudiarlo.",
+      "ejemplo": "Se desestima la solicitud por no cumplir los requisitos.",
+      "traducciones": {
+        "en": "to reject / to dismiss",
+        "fr": "rejeter",
+        "de": "ablehnen / zurückweisen",
+        "nl": "afwijzen / ongegrond verklaren",
+        "ru": "отклонить",
+        "uk": "відхилити"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "interponer",
+      "es": "interponer (un recurso)",
+      "categoria": "verbo",
+      "definicion": "Presentar formalmente un recurso.",
+      "ejemplo": "Podrá interponer recurso de alzada en el plazo de un mes.",
+      "traducciones": {
+        "en": "to lodge / to file (an appeal)",
+        "fr": "former / introduire (un recours)",
+        "de": "(einen Rechtsbehelf) einlegen",
+        "nl": "(bezwaar/beroep) instellen",
+        "ru": "подать (жалобу)",
+        "uk": "подати (скаргу)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "recaer",
+      "es": "recaer (resolución)",
+      "categoria": "verbo",
+      "definicion": "Dictarse una decisión en un procedimiento.",
+      "ejemplo": "El plazo de suspensión durará hasta que recaiga resolución.",
+      "traducciones": {
+        "en": "to be issued (a decision)",
+        "fr": "intervenir (une décision)",
+        "de": "ergehen (Entscheidung)",
+        "nl": "worden genomen (besluit)",
+        "ru": "быть вынесенным (о решении)",
+        "uk": "бути ухваленим (про рішення)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "alegar",
+      "es": "alegar / formular alegaciones",
+      "categoria": "verbo",
+      "definicion": "Exponer por escrito hechos, argumentos o documentos a favor del interesado antes de que se resuelva.",
+      "ejemplo": "Dispone de quince días hábiles para formular alegaciones.",
+      "traducciones": {
+        "en": "to make representations / to submit observations",
+        "fr": "présenter des observations",
+        "de": "Stellung nehmen / Einwendungen vorbringen",
+        "nl": "een zienswijze indienen",
+        "ru": "представить возражения / доводы",
+        "uk": "подати заперечення / доводи"
+      },
+      "nota": "Qué alegar lo decide el cliente (o su abogado), no el acompañante.",
+      "revisado": false
+    },
+    {
+      "id": "interesado",
+      "es": "interesado/a",
+      "categoria": "persona",
+      "definicion": "Persona a la que afecta el procedimiento: quien lo inicia o cuyos derechos pueden verse afectados. Normalmente, el cliente.",
+      "ejemplo": "El interesado podrá examinar el expediente en cualquier momento.",
+      "traducciones": {
+        "en": "interested party / applicant",
+        "fr": "l'intéressé(e) / le demandeur",
+        "de": "Beteiligte(r) / Antragsteller(in)",
+        "nl": "belanghebbende / aanvrager",
+        "ru": "заинтересованное лицо / заявитель",
+        "uk": "заінтересована особа / заявник"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "representante",
+      "es": "representante",
+      "categoria": "persona",
+      "definicion": "Persona que actúa en nombre del interesado y debe acreditarlo para solicitar, recurrir o desistir.",
+      "ejemplo": "Deberá acreditarse la representación para interponer recursos en nombre de otra persona.",
+      "traducciones": {
+        "en": "representative / authorised agent",
+        "fr": "représentant(e) / mandataire",
+        "de": "Vertreter(in) / Bevollmächtigte(r)",
+        "nl": "vertegenwoordiger / gemachtigde",
+        "ru": "представитель",
+        "uk": "представник"
+      },
+      "nota": "El acompañante no es representante salvo poder formal.",
+      "revisado": false
+    },
+    {
+      "id": "expediente",
+      "es": "expediente",
+      "categoria": "documento",
+      "definicion": "Conjunto ordenado de documentos de un procedimiento, identificado por un número.",
+      "ejemplo": "Indique el número de expediente en todos sus escritos.",
+      "traducciones": {
+        "en": "case file",
+        "fr": "dossier",
+        "de": "Akte / Vorgang (Aktenzeichen = número)",
+        "nl": "dossier",
+        "ru": "дело (административное)",
+        "uk": "справа"
+      },
+      "nota": "Falso amigo en inglés: 'expedient' significa 'conveniente'.",
+      "revisado": false
+    },
+    {
+      "id": "plazo",
+      "es": "plazo",
+      "categoria": "concepto",
+      "definicion": "Tiempo del que se dispone para hacer algo; al terminar se pierde la posibilidad.",
+      "ejemplo": "El plazo para recurrir es de un mes.",
+      "traducciones": {
+        "en": "time limit / deadline",
+        "fr": "délai",
+        "de": "Frist",
+        "nl": "termijn",
+        "ru": "срок",
+        "uk": "строк"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "dias_habiles",
+      "es": "días hábiles",
+      "categoria": "concepto",
+      "definicion": "Días que cuentan en un plazo: todos excepto sábados, domingos y festivos.",
+      "ejemplo": "Dispone de diez días hábiles para subsanar.",
+      "traducciones": {
+        "en": "working days (Monday to Friday, excluding public holidays)",
+        "fr": "jours ouvrés (du lundi au vendredi, hors jours fériés)",
+        "de": "Arbeitstage (Montag bis Freitag, ohne Feiertage)",
+        "nl": "werkdagen (maandag tot en met vrijdag, zonder feestdagen)",
+        "ru": "рабочие дни (пн–пт, без праздников)",
+        "uk": "робочі дні (пн–пт, без свят)"
+      },
+      "nota": "Falsos amigos: 'jours ouvrables' (FR) y 'Werktage' (DE) suelen incluir el sábado.",
+      "revisado": false
+    },
+    {
+      "id": "dias_naturales",
+      "es": "días naturales",
+      "categoria": "concepto",
+      "definicion": "Todos los días del calendario, incluidos sábados, domingos y festivos.",
+      "ejemplo": "La notificación se entenderá rechazada tras diez días naturales.",
+      "traducciones": {
+        "en": "calendar days",
+        "fr": "jours calendaires",
+        "de": "Kalendertage",
+        "nl": "kalenderdagen",
+        "ru": "календарные дни",
+        "uk": "календарні дні"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "silencio_administrativo",
+      "es": "silencio administrativo",
+      "categoria": "concepto",
+      "definicion": "Efecto de que la Administración no conteste en plazo: según el procedimiento, se entiende concedido (positivo) o denegado (negativo).",
+      "ejemplo": "Transcurrido el plazo sin resolución, la solicitud se entenderá estimada por silencio administrativo.",
+      "traducciones": {
+        "en": "administrative silence (deemed approval or refusal)",
+        "fr": "silence de l'administration (décision implicite d'acceptation ou de rejet)",
+        "de": "Schweigen der Behörde (fiktive Genehmigung oder Ablehnung)",
+        "nl": "fictieve beslissing bij niet tijdig beslissen (van rechtswege)",
+        "ru": "административное молчание (молчаливое согласие или отказ)",
+        "uk": "адміністративна мовчанка (мовчазна згода або відмова)"
+      },
+      "nota": "No generalizar: cada procedimiento tiene su sentido del silencio.",
+      "revisado": false
+    },
+    {
+      "id": "desistimiento",
+      "es": "desistimiento",
+      "categoria": "concepto",
+      "definicion": "Abandono de la solicitud, por decisión del interesado o porque no subsanó en plazo. El asunto no se estudia.",
+      "ejemplo": "Se declara el desistimiento y se archivan las actuaciones.",
+      "traducciones": {
+        "en": "withdrawal (of the application)",
+        "fr": "désistement",
+        "de": "Rücknahme (des Antrags)",
+        "nl": "intrekking (van de aanvraag)",
+        "ru": "отзыв заявления / отказ от заявления",
+        "uk": "відкликання заяви / відмова від заяви"
+      },
+      "nota": "Distinto de 'desestimación' (estudiado y denegado).",
+      "revisado": false
+    },
+    {
+      "id": "solicitud",
+      "es": "solicitud / instancia",
+      "categoria": "documento",
+      "definicion": "Escrito con el que el interesado pide algo a la Administración.",
+      "ejemplo": "Presentó una instancia general en el registro del ayuntamiento.",
+      "traducciones": {
+        "en": "application / application form",
+        "fr": "demande / formulaire de demande",
+        "de": "Antrag",
+        "nl": "aanvraag",
+        "ru": "заявление",
+        "uk": "заява"
+      },
+      "nota": "Falso amigo: 'instancia' no es 'instance'.",
+      "revisado": false
+    },
+    {
+      "id": "requerimiento",
+      "es": "requerimiento (de subsanación)",
+      "categoria": "documento",
+      "definicion": "Escrito que pide al interesado que complete o corrija su solicitud en un plazo, normalmente de 10 días.",
+      "ejemplo": "Ha recibido un requerimiento para aportar el presupuesto de la obra.",
+      "traducciones": {
+        "en": "request to remedy defects / request for further documents",
+        "fr": "demande de régularisation (de pièces complémentaires)",
+        "de": "Aufforderung zur Mängelbehebung / Nachforderung von Unterlagen",
+        "nl": "verzoek tot aanvulling (herstel verzuim)",
+        "ru": "требование об устранении недостатков",
+        "uk": "вимога про усунення недоліків"
+      },
+      "nota": "No es una denegación.",
+      "revisado": false
+    },
+    {
+      "id": "resolucion",
+      "es": "resolución",
+      "categoria": "documento",
+      "definicion": "Decisión de la Administración que pone fin a un procedimiento.",
+      "ejemplo": "La resolución desestimatoria le fue notificada en papel.",
+      "traducciones": {
+        "en": "decision (administrative)",
+        "fr": "décision (administrative)",
+        "de": "Bescheid",
+        "nl": "besluit / beschikking",
+        "ru": "решение",
+        "uk": "рішення"
+      },
+      "nota": "Falso amigo: no es 'resolution'.",
+      "revisado": false
+    },
+    {
+      "id": "notificacion",
+      "es": "notificación",
+      "categoria": "documento",
+      "definicion": "Comunicación oficial de un acto administrativo; debe indicar los recursos y plazos.",
+      "ejemplo": "La notificación debe contener el texto íntegro de la resolución.",
+      "traducciones": {
+        "en": "notification / formal service",
+        "fr": "notification",
+        "de": "Zustellung / Bekanntgabe",
+        "nl": "kennisgeving / bekendmaking",
+        "ru": "уведомление",
+        "uk": "повідомлення"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "acuse_de_recibo",
+      "es": "acuse de recibo",
+      "categoria": "documento",
+      "definicion": "Prueba de que el interesado recibió una notificación (firma o acceso electrónico). Su fecha pone en marcha el plazo.",
+      "ejemplo": "Firme el acuse de recibo que le entrega el cartero.",
+      "traducciones": {
+        "en": "acknowledgement of receipt",
+        "fr": "accusé de réception",
+        "de": "Empfangsbestätigung / Zustellnachweis",
+        "nl": "ontvangstbevestiging",
+        "ru": "подтверждение получения",
+        "uk": "підтвердження отримання"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "justificante",
+      "es": "justificante (de registro)",
+      "categoria": "documento",
+      "definicion": "Recibo con número, fecha y hora que prueba que se presentó un escrito.",
+      "ejemplo": "Guarde el justificante de registro: es su prueba de haber presentado en plazo.",
+      "traducciones": {
+        "en": "proof of submission / filing receipt",
+        "fr": "récépissé de dépôt / justificatif",
+        "de": "Eingangsbestätigung / Nachweis",
+        "nl": "ontvangstbewijs / bewijs van indiening",
+        "ru": "квитанция о регистрации",
+        "uk": "квитанція про реєстрацію"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "certificado",
+      "es": "certificado",
+      "categoria": "documento",
+      "definicion": "Documento oficial que da fe de un dato (empadronamiento, estar al corriente de pagos…).",
+      "ejemplo": "Aporte certificado de empadronamiento con fecha de alta.",
+      "traducciones": {
+        "en": "certificate",
+        "fr": "certificat / attestation",
+        "de": "Bescheinigung",
+        "nl": "verklaring / attest / uittreksel",
+        "ru": "справка / свидетельство",
+        "uk": "довідка / свідоцтво"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "declaracion_responsable",
+      "es": "declaración responsable",
+      "categoria": "documento",
+      "definicion": "Documento en el que el interesado declara, bajo su responsabilidad, que cumple los requisitos y tiene los documentos que lo prueban.",
+      "ejemplo": "Presentó una declaración responsable para iniciar la obra menor.",
+      "traducciones": {
+        "en": "responsible declaration (self-declaration of compliance)",
+        "fr": "déclaration sur l'honneur",
+        "de": "Eigenerklärung (auf eigene Verantwortung)",
+        "nl": "verklaring op eer",
+        "ru": "декларация под личную ответственность",
+        "uk": "декларація під особисту відповідальність"
+      },
+      "nota": "Si es falsa o inexacta en lo esencial, tiene consecuencias.",
+      "revisado": false
+    },
+    {
+      "id": "recurso_alzada",
+      "es": "recurso de alzada",
+      "categoria": "tramite",
+      "definicion": "Recurso ante el órgano superior contra una resolución que no pone fin a la vía administrativa. Plazo: un mes si el acto es expreso.",
+      "ejemplo": "Contra esta resolución podrá interponer recurso de alzada ante la Dirección General en el plazo de un mes.",
+      "traducciones": {
+        "en": "administrative appeal to a higher authority (recurso de alzada)",
+        "fr": "recours hiérarchique",
+        "de": "Widerspruch bei der übergeordneten Behörde (recurso de alzada)",
+        "nl": "administratief beroep bij een hoger orgaan (recurso de alzada)",
+        "ru": "жалоба в вышестоящий орган (recurso de alzada)",
+        "uk": "скарга до вищого органу (recurso de alzada)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "recurso_reposicion",
+      "es": "recurso de reposición",
+      "categoria": "tramite",
+      "definicion": "Recurso voluntario ante el mismo órgano que dictó una resolución que pone fin a la vía administrativa. Plazo: un mes si el acto es expreso.",
+      "ejemplo": "Podrá interponer recurso potestativo de reposición ante el Alcalde.",
+      "traducciones": {
+        "en": "request for reconsideration to the same authority (recurso de reposición)",
+        "fr": "recours gracieux",
+        "de": "Widerspruch bei derselben Behörde (recurso de reposición)",
+        "nl": "bezwaarschrift bij hetzelfde bestuursorgaan (recurso de reposición)",
+        "ru": "жалоба в тот же орган (recurso de reposición)",
+        "uk": "скарга до того самого органу (recurso de reposición)"
+      },
+      "nota": "Falso amigo: 'recurso' no es 'resource'.",
+      "revisado": false
+    },
+    {
+      "id": "cita_previa",
+      "es": "cita previa",
+      "categoria": "tramite",
+      "definicion": "Reserva obligatoria de día y hora para ser atendido en una oficina.",
+      "ejemplo": "Sin cita previa no le atenderán en la oficina.",
+      "traducciones": {
+        "en": "prior appointment",
+        "fr": "rendez-vous préalable",
+        "de": "Terminvereinbarung",
+        "nl": "afspraak (vooraf)",
+        "ru": "предварительная запись",
+        "uk": "попередній запис"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "apoderamiento_apud_acta",
+      "es": "apoderamiento apud acta",
+      "categoria": "tramite",
+      "definicion": "Poder de representación que el interesado otorga ante la propia Administración, en persona o en la sede electrónica, y que se inscribe en el registro de apoderamientos.",
+      "ejemplo": "Otorgó un apoderamiento apud acta a favor de su hija para los trámites con la Seguridad Social.",
+      "traducciones": {
+        "en": "power of representation granted before the authority (apud acta)",
+        "fr": "mandat apud acta (donné devant l'administration)",
+        "de": "Vollmacht apud acta (vor der Behörde erteilt)",
+        "nl": "volmacht apud acta (verleend bij de overheidsinstantie)",
+        "ru": "доверенность apud acta (оформленная в самом органе)",
+        "uk": "довіреність apud acta (оформлена в самому органі)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "sede_electronica",
+      "es": "sede electrónica",
+      "categoria": "institucion",
+      "definicion": "Dirección oficial en internet de una Administración donde se hacen trámites, se consultan expedientes y se abren notificaciones.",
+      "ejemplo": "Puede presentar la documentación a través de la sede electrónica del ayuntamiento.",
+      "traducciones": {
+        "en": "official e-government portal (sede electrónica)",
+        "fr": "portail officiel d'administration électronique (sede electrónica)",
+        "de": "offizielles elektronisches Verwaltungsportal (sede electrónica)",
+        "nl": "officieel elektronisch loket (sede electrónica)",
+        "ru": "официальный электронный портал органа (sede electrónica)",
+        "uk": "офіційний електронний портал органу (sede electrónica)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "registro_electronico",
+      "es": "registro electrónico",
+      "categoria": "institucion",
+      "definicion": "Registro de entrada de documentos de una Administración en internet; funciona 24 horas y emite justificante.",
+      "ejemplo": "Presentó el escrito en el registro electrónico a las 23:10 del sábado.",
+      "traducciones": {
+        "en": "electronic registry (official filing system)",
+        "fr": "registre électronique (dépôt officiel)",
+        "de": "elektronisches Register (amtlicher Posteingang)",
+        "nl": "elektronisch register (officiële indiening)",
+        "ru": "электронный регистр (официальная регистрация документов)",
+        "uk": "електронний реєстр (офіційна реєстрація документів)"
+      },
+      "nota": "Un correo electrónico a un funcionario no es el registro.",
+      "revisado": false
+    },
+    {
+      "id": "dehu",
+      "es": "Dirección Electrónica Habilitada única (DEHú)",
+      "categoria": "sigla",
+      "definicion": "Buzón electrónico común donde se pueden consultar y abrir las notificaciones de distintas Administraciones.",
+      "ejemplo": "Tiene una notificación pendiente en la DEHú.",
+      "traducciones": {
+        "en": "single government e-notification mailbox (DEHú)",
+        "fr": "boîte unique de notifications électroniques de l'administration (DEHú)",
+        "de": "zentrales elektronisches Zustellpostfach der Verwaltung (DEHú)",
+        "nl": "centrale elektronische berichtenbox van de overheid (DEHú)",
+        "ru": "единый электронный почтовый ящик для уведомлений (DEHú)",
+        "uk": "єдина електронна скринька для повідомлень (DEHú)"
+      },
+      "nota": "Si no se abre en 10 días naturales, la notificación se entiende rechazada.",
+      "revisado": false
+    },
+    {
+      "id": "clave",
+      "es": "Cl@ve",
+      "categoria": "sigla",
+      "definicion": "Sistema de identificación electrónica de la Administración española, con registro previo, para hacer trámites por internet.",
+      "ejemplo": "Identifíquese con Cl@ve o certificado digital para acceder a la notificación.",
+      "traducciones": {
+        "en": "Cl@ve (Spanish government electronic identification system)",
+        "fr": "Cl@ve (système d'identification électronique de l'administration espagnole)",
+        "de": "Cl@ve (elektronisches Identifizierungssystem der spanischen Verwaltung)",
+        "nl": "Cl@ve (elektronisch identificatiesysteem van de Spaanse overheid)",
+        "ru": "Cl@ve (система электронной идентификации испанской администрации)",
+        "uk": "Cl@ve (система електронної ідентифікації іспанської адміністрації)"
+      },
+      "nota": "Es personal: el acompañante nunca la usa por el cliente.",
+      "revisado": false
+    },
+    {
+      "id": "certificado_digital",
+      "es": "certificado digital (electrónico)",
+      "categoria": "documento",
+      "definicion": "Archivo instalado en el ordenador o el móvil que identifica a la persona y le permite firmar electrónicamente.",
+      "ejemplo": "Para presentar el recurso por internet necesita certificado digital.",
+      "traducciones": {
+        "en": "digital certificate (electronic certificate)",
+        "fr": "certificat électronique",
+        "de": "digitales Zertifikat",
+        "nl": "digitaal certificaat",
+        "ru": "электронный сертификат (цифровая подпись)",
+        "uk": "електронний сертифікат (цифровий підпис)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "csv",
+      "es": "código seguro de verificación (CSV)",
+      "categoria": "sigla",
+      "definicion": "Código impreso en un documento firmado electrónicamente por la Administración que permite comprobar en la sede que es auténtico.",
+      "ejemplo": "Puede verificar la autenticidad de este documento con el CSV en la sede electrónica.",
+      "traducciones": {
+        "en": "secure verification code (CSV)",
+        "fr": "code sécurisé de vérification (CSV)",
+        "de": "sicherer Verifizierungscode (CSV)",
+        "nl": "beveiligde verificatiecode (CSV)",
+        "ru": "защищённый код проверки (CSV)",
+        "uk": "захищений код перевірки (CSV)"
+      },
+      "nota": "",
+      "revisado": false
+    }
+  ]
+}

@@ -1,0 +1,770 @@
+{
+  "unidad": "09",
+  "terminos": [
+    {
+      "id": "educacion_infantil",
+      "es": "Educación Infantil",
+      "categoria": "concepto",
+      "definicion": "Etapa voluntaria de 0 a 6 años, en dos ciclos: el primero hasta los 3 años y el segundo de 3 a 6.",
+      "ejemplo": "Pide plaza en el segundo ciclo de Educación Infantil, curso de 3 años.",
+      "traducciones": {
+        "en": "early childhood education (Educación Infantil, ages 0–6)",
+        "fr": "éducation de la petite enfance (Educación Infantil, 0–6 ans)",
+        "de": "frühkindliche Bildung (Educación Infantil, 0–6 Jahre)",
+        "nl": "voorschoolse educatie (Educación Infantil, 0–6 jaar)",
+        "ru": "дошкольное образование (Educación Infantil, 0–6 лет)",
+        "uk": "дошкільна освіта (Educación Infantil, 0–6 років)"
+      },
+      "nota": "El segundo ciclo (3–6) se cursa en el colegio y no en una guardería: sorprende a muchas familias.",
+      "revisado": false
+    },
+    {
+      "id": "educacion_primaria",
+      "es": "Educación Primaria",
+      "categoria": "concepto",
+      "definicion": "Etapa obligatoria de seis cursos, normalmente de los 6 a los 12 años.",
+      "ejemplo": "Su hijo se incorpora a 3.º de Educación Primaria.",
+      "traducciones": {
+        "en": "primary education (ages 6–12)",
+        "fr": "enseignement primaire (6–12 ans)",
+        "de": "Grundschule / Primarstufe (6–12 Jahre)",
+        "nl": "basisonderwijs (6–12 jaar)",
+        "ru": "начальное образование (6–12 лет)",
+        "uk": "початкова освіта (6–12 років)"
+      },
+      "nota": "En Rusia y Ucrania la escuela abarca todas las edades en un solo centro; en España Primaria y ESO suelen estar en centros distintos.",
+      "revisado": false
+    },
+    {
+      "id": "eso",
+      "es": "Educación Secundaria Obligatoria (ESO)",
+      "categoria": "sigla",
+      "definicion": "Etapa obligatoria de cuatro cursos, normalmente de los 12 a los 16 años. Al superarla se obtiene el título de Graduado en ESO.",
+      "ejemplo": "Está matriculado en 3.º de ESO en el instituto.",
+      "traducciones": {
+        "en": "compulsory secondary education (ESO, ages 12–16)",
+        "fr": "enseignement secondaire obligatoire (ESO, 12–16 ans)",
+        "de": "Pflichtsekundarstufe (ESO, 12–16 Jahre)",
+        "nl": "verplicht voortgezet onderwijs (ESO, 12–16 jaar)",
+        "ru": "обязательное среднее образование (ESO, 12–16 лет)",
+        "uk": "обов'язкова середня освіта (ESO, 12–16 років)"
+      },
+      "nota": "No establecer equivalencias oficiales de curso con otros países (7th grade, 7-й класс…): explicar por edades.",
+      "revisado": false
+    },
+    {
+      "id": "bachillerato",
+      "es": "Bachillerato",
+      "categoria": "concepto",
+      "definicion": "Etapa postobligatoria de dos cursos, normalmente de 16 a 18 años, que da el título de Bachiller y prepara para la universidad.",
+      "ejemplo": "Para hacer Bachillerato en un instituto necesita homologar el título de su país.",
+      "traducciones": {
+        "en": "upper secondary education (Bachillerato, ages 16–18)",
+        "fr": "lycée / enseignement secondaire supérieur (Bachillerato)",
+        "de": "gymnasiale Oberstufe (Bachillerato)",
+        "nl": "bovenbouw voortgezet onderwijs (Bachillerato, 16–18 jaar)",
+        "ru": "старшая ступень средней школы (Bachillerato, 16–18 лет)",
+        "uk": "старша профільна школа (Bachillerato, 16–18 років)"
+      },
+      "nota": "Falso amigo: no es un 'bachelor' universitario. En francés 'baccalauréat' es el examen final, no la etapa.",
+      "revisado": false
+    },
+    {
+      "id": "formacion_profesional",
+      "es": "Formación Profesional (FP)",
+      "categoria": "concepto",
+      "definicion": "Enseñanzas para una profesión, organizadas en ciclos formativos de grado básico, medio y superior, con prácticas en empresa.",
+      "ejemplo": "Quiere hacer un ciclo de Formación Profesional de grado medio en cocina.",
+      "traducciones": {
+        "en": "vocational education and training (Formación Profesional)",
+        "fr": "formation professionnelle",
+        "de": "Berufsausbildung (Formación Profesional, schulisch)",
+        "nl": "beroepsonderwijs (mbo/hbo-achtig, Formación Profesional)",
+        "ru": "профессиональное образование (Formación Profesional)",
+        "uk": "професійна освіта (Formación Profesional)"
+      },
+      "nota": "No equivale exactamente al sistema dual alemán ni al mbo neerlandés; usar descripción.",
+      "revisado": false
+    },
+    {
+      "id": "centro_publico",
+      "es": "centro público",
+      "categoria": "concepto",
+      "definicion": "Centro cuyo titular es la Administración. Gratuito y con admisión según el baremo oficial.",
+      "ejemplo": "El CEIP de su barrio es un centro público.",
+      "traducciones": {
+        "en": "state school",
+        "fr": "établissement public",
+        "de": "öffentliche Schule",
+        "nl": "openbare school",
+        "ru": "государственная школа",
+        "uk": "державна (комунальна) школа"
+      },
+      "nota": "En el Reino Unido 'public school' es un colegio privado de élite: usar 'state school'.",
+      "revisado": false
+    },
+    {
+      "id": "centro_concertado",
+      "es": "centro privado concertado",
+      "categoria": "concepto",
+      "definicion": "Centro de titular privado financiado con fondos públicos mediante concierto. Las enseñanzas concertadas son gratuitas y siguen las mismas reglas de admisión que los públicos.",
+      "ejemplo": "Ha pedido en primer lugar un colegio concertado de Fuengirola.",
+      "traducciones": {
+        "en": "state-funded private school (centro concertado)",
+        "fr": "établissement privé sous contrat (centro concertado)",
+        "de": "staatlich finanzierte Privatschule (centro concertado)",
+        "nl": "particuliere school met overheidsfinanciering (centro concertado)",
+        "ru": "частная школа с государственным финансированием (centro concertado)",
+        "uk": "приватна школа з державним фінансуванням (centro concertado)"
+      },
+      "nota": "En francés 'privé sous contrat' es una figura muy parecida. En los Países Bajos casi todas las escuelas confesionales son públicas en financiación: no asumir equivalencia.",
+      "revisado": false
+    },
+    {
+      "id": "colegio_internacional",
+      "es": "colegio internacional",
+      "categoria": "concepto",
+      "definicion": "Colegio privado que suele seguir el currículo de otro país o un programa internacional, con enseñanza en otro idioma.",
+      "ejemplo": "Su hija estudia en un colegio internacional británico de Estepona.",
+      "traducciones": {
+        "en": "international school",
+        "fr": "école internationale",
+        "de": "internationale Schule",
+        "nl": "internationale school",
+        "ru": "международная школа",
+        "uk": "міжнародна школа"
+      },
+      "nota": "Para que sus estudios valgan en el sistema español puede ser necesaria homologación o convalidación más adelante.",
+      "revisado": false
+    },
+    {
+      "id": "centros_sostenidos_fondos_publicos",
+      "es": "centros sostenidos con fondos públicos",
+      "categoria": "formula",
+      "definicion": "Expresión oficial que engloba los centros públicos y los privados concertados.",
+      "ejemplo": "La admisión en centros sostenidos con fondos públicos se rige por el Decreto 21/2020.",
+      "traducciones": {
+        "en": "publicly funded schools (state and state-funded private)",
+        "fr": "établissements financés par des fonds publics (publics et privés sous contrat)",
+        "de": "öffentlich finanzierte Schulen (öffentliche und staatlich finanzierte private)",
+        "nl": "met publieke middelen gefinancierde scholen (openbaar en gesubsidieerd particulier)",
+        "ru": "учебные заведения, финансируемые из государственных средств",
+        "uk": "заклади освіти, що фінансуються з державних коштів"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ceip",
+      "es": "CEIP (Colegio de Educación Infantil y Primaria)",
+      "categoria": "sigla",
+      "definicion": "Colegio público que imparte el segundo ciclo de Infantil y la Primaria.",
+      "ejemplo": "El CEIP adjudicado está a diez minutos de su casa.",
+      "traducciones": {
+        "en": "state infant and primary school (CEIP)",
+        "fr": "école publique maternelle et élémentaire (CEIP)",
+        "de": "öffentliche Vor- und Grundschule (CEIP)",
+        "nl": "openbare kleuter- en basisschool (CEIP)",
+        "ru": "государственная школа дошкольного и начального образования (CEIP)",
+        "uk": "державна школа дошкільної та початкової освіти (CEIP)"
+      },
+      "nota": "'Colegio' en español no es 'college'.",
+      "revisado": false
+    },
+    {
+      "id": "ies",
+      "es": "IES (Instituto de Educación Secundaria)",
+      "categoria": "sigla",
+      "definicion": "Centro público donde se cursan la ESO, el Bachillerato y, a menudo, la FP.",
+      "ejemplo": "En septiembre empieza 1.º de ESO en el IES.",
+      "traducciones": {
+        "en": "state secondary school (IES)",
+        "fr": "établissement public d'enseignement secondaire (IES; collège-lycée)",
+        "de": "öffentliche Sekundarschule (IES)",
+        "nl": "openbare middelbare school (IES)",
+        "ru": "государственная средняя школа (IES)",
+        "uk": "державна середня школа (IES)"
+      },
+      "nota": "'Instituto' no es un 'institute' de investigación ni de educación superior.",
+      "revisado": false
+    },
+    {
+      "id": "consejeria_educacion",
+      "es": "Consejería de Educación (Junta de Andalucía)",
+      "categoria": "institucion",
+      "definicion": "Departamento del Gobierno andaluz competente en educación no universitaria. Su nombre exacto cambia con cada legislatura.",
+      "ejemplo": "La Consejería publica cada año el calendario de escolarización.",
+      "traducciones": {
+        "en": "Regional Ministry of Education of Andalusia (Consejería de Educación)",
+        "fr": "ministère régional de l'Éducation d'Andalousie (Consejería de Educación)",
+        "de": "andalusisches Bildungsministerium (Consejería de Educación)",
+        "nl": "Andalusisch ministerie van Onderwijs (Consejería de Educación)",
+        "ru": "министерство образования Андалусии (Consejería de Educación)",
+        "uk": "міністерство освіти Андалусії (Consejería de Educación)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "delegacion_territorial",
+      "es": "Delegación Territorial de Educación",
+      "categoria": "institucion",
+      "definicion": "Oficina provincial de la Consejería (en Málaga). Gestiona escolarización fuera de plazo, recursos e inspección.",
+      "ejemplo": "La solicitud fuera de plazo la resuelve la Delegación Territorial.",
+      "traducciones": {
+        "en": "provincial education office (Delegación Territorial de Educación)",
+        "fr": "délégation provinciale de l'Éducation (Delegación Territorial)",
+        "de": "Provinzbehörde für Bildung (Delegación Territorial)",
+        "nl": "provinciaal onderwijskantoor (Delegación Territorial)",
+        "ru": "провинциальное управление образования (Delegación Territorial)",
+        "uk": "провінційне управління освіти (Delegación Territorial)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "inspeccion_educativa",
+      "es": "Servicio de Inspección Educativa",
+      "categoria": "institucion",
+      "definicion": "Servicio de la Administración que supervisa los centros. Se acude a él cuando un conflicto no se resuelve en el centro.",
+      "ejemplo": "Si no está conforme con la respuesta de la dirección, puede dirigirse a la Inspección Educativa.",
+      "traducciones": {
+        "en": "school inspectorate",
+        "fr": "inspection académique / de l'Éducation",
+        "de": "Schulaufsicht",
+        "nl": "onderwijsinspectie",
+        "ru": "инспекция образования",
+        "uk": "інспекція освіти"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comision_garantias",
+      "es": "comisión de garantías de admisión",
+      "categoria": "institucion",
+      "definicion": "Órgano que supervisa la admisión y adjudica plaza al alumnado no admitido en el centro elegido.",
+      "ejemplo": "La comisión de garantías le ha adjudicado plaza en otro colegio.",
+      "traducciones": {
+        "en": "admissions oversight committee",
+        "fr": "commission de garantie des admissions",
+        "de": "Kommission zur Sicherung der Schulaufnahme",
+        "nl": "toelatingscommissie",
+        "ru": "комиссия по обеспечению приёма в школы",
+        "uk": "комісія із забезпечення прийому до шкіл"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "fuera_de_plazo",
+      "es": "escolarización fuera de plazo",
+      "categoria": "tramite",
+      "definicion": "Solicitud de plaza fuera del periodo ordinario, típica de familias recién llegadas. Se asigna un centro con vacantes.",
+      "ejemplo": "Han llegado en noviembre: piden escolarización fuera de plazo.",
+      "traducciones": {
+        "en": "mid-year (late) school admission",
+        "fr": "scolarisation hors délai / en cours d'année",
+        "de": "Schulaufnahme außerhalb der Frist / im laufenden Schuljahr",
+        "nl": "inschrijving buiten de termijn / tijdens het schooljaar",
+        "ru": "зачисление вне установленного срока",
+        "uk": "зарахування поза встановленим строком"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "solicitud_admision",
+      "es": "solicitud de admisión",
+      "categoria": "documento",
+      "definicion": "Formulario para pedir plaza en uno o varios centros por orden de preferencia. Solo se presenta una por alumno y curso.",
+      "ejemplo": "Presentó la solicitud de admisión en el colegio elegido en primer lugar.",
+      "traducciones": {
+        "en": "school admission application",
+        "fr": "demande d'admission scolaire",
+        "de": "Antrag auf Schulaufnahme",
+        "nl": "aanmeldingsformulier voor een schoolplaats",
+        "ru": "заявление о приёме в школу",
+        "uk": "заява про прийом до школи"
+      },
+      "nota": "Presentar dos solicitudes puede hacer perder la prioridad.",
+      "revisado": false
+    },
+    {
+      "id": "baremo",
+      "es": "baremo",
+      "categoria": "concepto",
+      "definicion": "Sistema de puntos que ordena las solicitudes cuando hay más que plazas: hermanos, domicilio, renta, familia numerosa, etc.",
+      "ejemplo": "Con el baremo, la proximidad del domicilio es la circunstancia que más puntúa.",
+      "traducciones": {
+        "en": "admission points scale",
+        "fr": "barème (d'admission)",
+        "de": "Punkteschema für die Aufnahme",
+        "nl": "puntensysteem voor toelating",
+        "ru": "балльная система приёма",
+        "uk": "бальна система прийому"
+      },
+      "nota": "El verbo es 'baremar'. No calcular ni prometer puntuaciones al cliente.",
+      "revisado": false
+    },
+    {
+      "id": "proximidad_domicilio",
+      "es": "proximidad del domicilio",
+      "categoria": "concepto",
+      "definicion": "Criterio de admisión que da puntos según la cercanía del domicilio familiar o del lugar de trabajo de un progenitor al centro.",
+      "ejemplo": "Alega el domicilio laboral de la madre para la proximidad.",
+      "traducciones": {
+        "en": "proximity of home (or workplace) to the school",
+        "fr": "proximité du domicile (ou du lieu de travail)",
+        "de": "Nähe des Wohnorts (oder Arbeitsplatzes)",
+        "nl": "nabijheid van woon- (of werk)adres",
+        "ru": "близость места жительства (или работы)",
+        "uk": "близькість місця проживання (або роботи)"
+      },
+      "nota": "Un domicilio falso puede anular la plaza.",
+      "revisado": false
+    },
+    {
+      "id": "relacion_provisional",
+      "es": "relación provisional de admitidos y no admitidos",
+      "categoria": "documento",
+      "definicion": "Listas que publica el centro con la puntuación de cada solicitud antes de la resolución definitiva. Contra ellas se puede alegar.",
+      "ejemplo": "En la relación provisional figura como no admitido en el primer centro.",
+      "traducciones": {
+        "en": "provisional list of admitted and non-admitted pupils",
+        "fr": "liste provisoire des admis et non admis",
+        "de": "vorläufige Liste der aufgenommenen und nicht aufgenommenen Schüler",
+        "nl": "voorlopige lijst van toegelaten en niet-toegelaten leerlingen",
+        "ru": "предварительный список принятых и не принятых",
+        "uk": "попередній список прийнятих і неприйнятих"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "tramite_audiencia",
+      "es": "trámite de audiencia / alegaciones",
+      "categoria": "tramite",
+      "definicion": "Plazo para presentar por escrito objeciones o corregir datos antes de la resolución definitiva.",
+      "ejemplo": "Durante el trámite de audiencia puede alegar que no le han contado los puntos de hermano.",
+      "traducciones": {
+        "en": "period for submitting objections (hearing procedure)",
+        "fr": "délai pour présenter des observations (procédure contradictoire)",
+        "de": "Anhörungsfrist / Einwendungen",
+        "nl": "termijn voor bezwaren / zienswijze",
+        "ru": "срок для подачи возражений",
+        "uk": "строк для подання заперечень"
+      },
+      "nota": "'Alegación' no es una acusación ni un recurso: es una objeción dentro del mismo procedimiento.",
+      "revisado": false
+    },
+    {
+      "id": "adjudicacion_plaza",
+      "es": "adjudicación de plaza escolar",
+      "categoria": "tramite",
+      "definicion": "Asignación de un centro concreto al alumno, que puede no ser el primero que pidió.",
+      "ejemplo": "Le notifican la adjudicación de plaza en el tercer centro solicitado.",
+      "traducciones": {
+        "en": "school place allocation",
+        "fr": "attribution d'une place scolaire",
+        "de": "Zuweisung eines Schulplatzes",
+        "nl": "toewijzing van een schoolplaats",
+        "ru": "распределение места в школе",
+        "uk": "розподіл місця в школі"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "matricula",
+      "es": "matrícula / formalizar la matrícula",
+      "categoria": "tramite",
+      "definicion": "Inscripción efectiva del alumno en el centro, en un plazo fijo. Tener plaza no es estar matriculado.",
+      "ejemplo": "Si no formaliza la matrícula en plazo, se entenderá que renuncia a la plaza.",
+      "traducciones": {
+        "en": "enrolment / to complete enrolment",
+        "fr": "inscription / finaliser l'inscription",
+        "de": "Anmeldung / Einschreibung abschließen",
+        "nl": "inschrijving / de inschrijving afronden",
+        "ru": "зачисление / оформить зачисление",
+        "uk": "зарахування / оформити зарахування"
+      },
+      "nota": "Admisión ≠ matrícula: si no se matricula, se pierde la plaza.",
+      "revisado": false
+    },
+    {
+      "id": "recurso_alzada",
+      "es": "recurso de alzada",
+      "categoria": "tramite",
+      "definicion": "Recurso ante el órgano superior contra una resolución que no pone fin a la vía administrativa. Plazo: un mes si el acto es expreso.",
+      "ejemplo": "Contra esta resolución cabe recurso de alzada ante la Delegación Territorial.",
+      "traducciones": {
+        "en": "administrative appeal to a higher authority (recurso de alzada)",
+        "fr": "recours hiérarchique (recurso de alzada)",
+        "de": "Widerspruch bei der übergeordneten Behörde (recurso de alzada)",
+        "nl": "administratief beroep bij hogere instantie (recurso de alzada)",
+        "ru": "административная жалоба в вышестоящий орган (recurso de alzada)",
+        "uk": "адміністративна скарга до вищого органу (recurso de alzada)"
+      },
+      "nota": "No suspende, en general, el plazo de matrícula.",
+      "revisado": false
+    },
+    {
+      "id": "empadronamiento",
+      "es": "empadronamiento / certificado de empadronamiento",
+      "categoria": "documento",
+      "definicion": "Inscripción en el padrón municipal; su certificado se usa habitualmente para acreditar el domicilio en la solicitud escolar.",
+      "ejemplo": "Aporte el certificado de empadronamiento o autorice su consulta.",
+      "traducciones": {
+        "en": "registration on the municipal register of residents (padrón municipal)",
+        "fr": "inscription au registre municipal des habitants (padrón municipal)",
+        "de": "Eintragung im Einwohnermelderegister (padrón municipal)",
+        "nl": "inschrijving in het gemeentelijk bevolkingsregister (padrón municipal)",
+        "ru": "регистрация в муниципальном реестре жителей (padrón municipal)",
+        "uk": "реєстрація в муніципальному реєстрі мешканців (padrón municipal)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "homologacion",
+      "es": "homologación de títulos extranjeros",
+      "categoria": "tramite",
+      "definicion": "Reconocimiento por el Ministerio de Educación de que un título extranjero equivale a un título español (p. ej., Graduado en ESO o Bachiller).",
+      "ejemplo": "Para estudiar Bachillerato necesita la homologación de su título de secundaria.",
+      "traducciones": {
+        "en": "recognition (homologation) of foreign qualifications",
+        "fr": "homologation des diplômes étrangers",
+        "de": "Anerkennung (Homologation) ausländischer Abschlüsse",
+        "nl": "erkenning (homologatie) van buitenlandse diploma's",
+        "ru": "признание (гомологация) иностранных документов об образовании",
+        "uk": "визнання (гомологація) іноземних документів про освіту"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "convalidacion",
+      "es": "convalidación de estudios",
+      "categoria": "tramite",
+      "definicion": "Reconocimiento de cursos extranjeros como cursos españoles para seguir estudiando. No hace falta para entrar en Primaria ni en ESO.",
+      "ejemplo": "Ha solicitado la convalidación de 1.º de Bachillerato.",
+      "traducciones": {
+        "en": "recognition of foreign study periods (convalidación)",
+        "fr": "validation / équivalence d'études (convalidación)",
+        "de": "Anrechnung ausländischer Studienzeiten (convalidación)",
+        "nl": "erkenning van gevolgde studiejaren (convalidación)",
+        "ru": "зачёт (признание) пройденных курсов",
+        "uk": "зарахування (визнання) пройдених курсів"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "volante_inscripcion",
+      "es": "volante de inscripción condicional",
+      "categoria": "documento",
+      "definicion": "Justificante sellado de haber pedido la homologación o convalidación que permite matricularse de forma condicional mientras se resuelve.",
+      "ejemplo": "Con el volante de inscripción condicional puede matricularse en 1.º de Bachillerato.",
+      "traducciones": {
+        "en": "conditional enrolment slip",
+        "fr": "attestation d'inscription conditionnelle",
+        "de": "Bescheinigung über vorläufige Einschreibung",
+        "nl": "bewijs van voorwaardelijke inschrijving",
+        "ru": "справка о условном зачислении",
+        "uk": "довідка про умовне зарахування"
+      },
+      "nota": "Si la homologación se deniega, la matrícula queda sin efecto.",
+      "revisado": false
+    },
+    {
+      "id": "tutor",
+      "es": "tutor / tutora",
+      "categoria": "persona",
+      "definicion": "Profesor o profesora responsable de un grupo y primer interlocutor de la familia.",
+      "ejemplo": "La tutora de 2.º B le cita el martes a las cuatro.",
+      "traducciones": {
+        "en": "class tutor / form teacher",
+        "fr": "professeur principal",
+        "de": "Klassenlehrer/in",
+        "nl": "mentor / klassenleraar",
+        "ru": "классный руководитель",
+        "uk": "класний керівник"
+      },
+      "nota": "No confundir con 'tutor legal' (quien ejerce la tutela de un menor).",
+      "revisado": false
+    },
+    {
+      "id": "tutoria",
+      "es": "tutoría (hora de tutoría)",
+      "categoria": "concepto",
+      "definicion": "Reunión entre la familia y el tutor o tutora, en un horario semanal fijo.",
+      "ejemplo": "Se le cita en horario de tutoría para hablar de la asistencia.",
+      "traducciones": {
+        "en": "parent–teacher meeting (tutorial hour)",
+        "fr": "rendez-vous parents-professeur",
+        "de": "Elternsprechstunde",
+        "nl": "oudergesprek / spreekuur van de mentor",
+        "ru": "встреча родителей с классным руководителем",
+        "uk": "зустріч батьків із класним керівником"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "orientador",
+      "es": "orientador / orientadora (EOE, Departamento de Orientación)",
+      "categoria": "persona",
+      "definicion": "Profesional del centro o del equipo de zona que valora necesidades del alumnado, orienta sobre estudios y propone apoyos.",
+      "ejemplo": "La orientadora propone una evaluación psicopedagógica.",
+      "traducciones": {
+        "en": "school counsellor / educational psychologist",
+        "fr": "conseiller/ère d'orientation-psychologue",
+        "de": "Schulpsychologe/-in / Beratungslehrkraft",
+        "nl": "schoolpsycholoog / zorgcoördinator",
+        "ru": "школьный психолог-консультант",
+        "uk": "шкільний психолог-консультант"
+      },
+      "nota": "Es el primer cauce para derivar dudas sobre necesidades o apoyos.",
+      "revisado": false
+    },
+    {
+      "id": "ampa",
+      "es": "AMPA (Asociación de Madres y Padres del Alumnado)",
+      "categoria": "sigla",
+      "definicion": "Asociación voluntaria de familias del centro; organiza actividades y colabora con la dirección.",
+      "ejemplo": "La AMPA organiza las actividades de la tarde.",
+      "traducciones": {
+        "en": "parents' association (PTA)",
+        "fr": "association de parents d'élèves",
+        "de": "Elternverein / Förderverein",
+        "nl": "oudervereniging",
+        "ru": "родительская ассоциация",
+        "uk": "батьківська асоціація"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "plan_apertura",
+      "es": "Plan de Apertura de centros",
+      "categoria": "concepto",
+      "definicion": "Programa andaluz que ofrece aula matinal, comedor y actividades extraescolares fuera del horario lectivo.",
+      "ejemplo": "Los servicios del Plan de Apertura se solicitan con un impreso propio.",
+      "traducciones": {
+        "en": "extended school-day programme (Plan de Apertura)",
+        "fr": "programme d'ouverture élargie des écoles (Plan de Apertura)",
+        "de": "Programm für erweiterte Schulöffnungszeiten (Plan de Apertura)",
+        "nl": "programma voor verlengde schooldag (Plan de Apertura)",
+        "ru": "программа продлённого дня (Plan de Apertura)",
+        "uk": "програма подовженого дня (Plan de Apertura)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "aula_matinal",
+      "es": "aula matinal",
+      "categoria": "concepto",
+      "definicion": "Servicio de acogida del alumnado antes del inicio de las clases.",
+      "ejemplo": "Usa el aula matinal desde las 7:30 porque entra a trabajar temprano.",
+      "traducciones": {
+        "en": "breakfast club / before-school care",
+        "fr": "accueil du matin / garderie",
+        "de": "Frühbetreuung",
+        "nl": "voorschoolse opvang",
+        "ru": "утренняя группа до начала уроков",
+        "uk": "ранкова група до початку уроків"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comedor_escolar",
+      "es": "comedor escolar",
+      "categoria": "concepto",
+      "definicion": "Servicio de comida en el centro tras las clases, con plazas y precios regulados y posibles bonificaciones.",
+      "ejemplo": "Ha pedido plaza de comedor escolar con bonificación.",
+      "traducciones": {
+        "en": "school canteen / school meals service",
+        "fr": "cantine scolaire",
+        "de": "Schulmensa / Mittagsverpflegung",
+        "nl": "overblijven / schoollunch",
+        "ru": "школьная столовая (питание)",
+        "uk": "шкільна їдальня (харчування)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "atal",
+      "es": "ATAL (Aulas Temporales de Adaptación Lingüística)",
+      "categoria": "sigla",
+      "definicion": "Programa andaluz de apoyo en español para alumnado extranjero que no domina la lengua. [No verificado: funcionamiento actual]",
+      "ejemplo": "Dos horas a la semana sale de clase para ir a la ATAL.",
+      "traducciones": {
+        "en": "temporary Spanish language support classes (ATAL)",
+        "fr": "classes temporaires d'adaptation linguistique (ATAL)",
+        "de": "befristeter Spanisch-Förderunterricht (ATAL)",
+        "nl": "tijdelijke taalondersteuning Spaans (ATAL)",
+        "ru": "временные классы языковой адаптации (ATAL)",
+        "uk": "тимчасові класи мовної адаптації (ATAL)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "neae",
+      "es": "NEAE (necesidades específicas de apoyo educativo)",
+      "categoria": "sigla",
+      "definicion": "Categoría amplia de alumnado que necesita apoyos: necesidades educativas especiales, dificultades de aprendizaje, altas capacidades, incorporación tardía o desconocimiento grave de la lengua.",
+      "ejemplo": "El alumno ha sido identificado con NEAE por incorporación tardía.",
+      "traducciones": {
+        "en": "specific educational support needs (broader than SEN)",
+        "fr": "besoins éducatifs particuliers",
+        "de": "sonderpädagogischer bzw. spezifischer Förderbedarf",
+        "nl": "specifieke onderwijsbehoeften (extra ondersteuning)",
+        "ru": "особые образовательные потребности",
+        "uk": "особливі освітні потреби"
+      },
+      "nota": "No es sinónimo de discapacidad. Ayuda a reducir el miedo de muchas familias.",
+      "revisado": false
+    },
+    {
+      "id": "evaluacion_psicopedagogica",
+      "es": "evaluación psicopedagógica",
+      "categoria": "tramite",
+      "definicion": "Valoración que hace el orientador de las capacidades y necesidades del alumno para decidir apoyos. Requiere informar y contar con la familia.",
+      "ejemplo": "Se propone una evaluación psicopedagógica y se pide el consentimiento de los padres.",
+      "traducciones": {
+        "en": "educational psychology assessment",
+        "fr": "évaluation psychopédagogique",
+        "de": "schulpsychologische Diagnostik",
+        "nl": "onderwijskundig-psychologisch onderzoek",
+        "ru": "психолого-педагогическое обследование",
+        "uk": "психолого-педагогічне обстеження"
+      },
+      "nota": "No es un diagnóstico médico.",
+      "revisado": false
+    },
+    {
+      "id": "boletin_calificaciones",
+      "es": "boletín de calificaciones",
+      "categoria": "documento",
+      "definicion": "Informe de notas de cada evaluación, con observaciones, faltas de asistencia y, al final, la decisión de promoción.",
+      "ejemplo": "En el boletín de calificaciones aparecen 14 faltas injustificadas.",
+      "traducciones": {
+        "en": "school report",
+        "fr": "bulletin de notes",
+        "de": "Zeugnis",
+        "nl": "rapport",
+        "ru": "табель успеваемости",
+        "uk": "табель успішності"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "escala_calificaciones",
+      "es": "Insuficiente / Suficiente / Bien / Notable / Sobresaliente",
+      "categoria": "concepto",
+      "definicion": "Escala de notas en Primaria y ESO: Insuficiente es suspenso; Suficiente, aprobado justo; Bien, Notable y Sobresaliente, notas positivas de menor a mayor.",
+      "ejemplo": "Ha sacado un Notable en Educación Física.",
+      "traducciones": {
+        "en": "Fail / Pass / Good / Very good / Excellent",
+        "fr": "Insuffisant / Passable / Assez bien / Bien / Très bien",
+        "de": "nicht bestanden / ausreichend / befriedigend / gut / sehr gut",
+        "nl": "onvoldoende / voldoende / ruim voldoende / goed / uitstekend",
+        "ru": "неудовлетворительно / удовлетворительно / хорошо / очень хорошо / отлично",
+        "uk": "незадовільно / задовільно / добре / дуже добре / відмінно"
+      },
+      "nota": "Falsos amigos: 'Suficiente' es un 5, no un elogio; 'Notable' es un 7–8. Las correspondencias con otras escalas son orientativas.",
+      "revisado": false
+    },
+    {
+      "id": "promocionar",
+      "es": "promocionar / no promocionar (permanecer un año más)",
+      "categoria": "verbo",
+      "definicion": "Pasar o no pasar al curso siguiente según la decisión del equipo docente.",
+      "ejemplo": "Promociona a 4.º con dos materias no superadas.",
+      "traducciones": {
+        "en": "to move up a year / to repeat a year",
+        "fr": "passer en classe supérieure / redoubler",
+        "de": "versetzt werden / sitzen bleiben (wiederholen)",
+        "nl": "overgaan / blijven zitten",
+        "ru": "переводиться в следующий класс / остаться на второй год",
+        "uk": "переходити до наступного класу / залишитися на другий рік"
+      },
+      "nota": "No tiene nada que ver con 'promoción' comercial.",
+      "revisado": false
+    },
+    {
+      "id": "falta_injustificada",
+      "es": "falta de asistencia (justificada / injustificada)",
+      "categoria": "concepto",
+      "definicion": "Ausencia a clase; es injustificada si la familia no presenta justificante aceptado por el centro.",
+      "ejemplo": "Lleva 14 faltas injustificadas este trimestre.",
+      "traducciones": {
+        "en": "authorised / unauthorised absence",
+        "fr": "absence justifiée / injustifiée",
+        "de": "entschuldigte / unentschuldigte Fehlzeit",
+        "nl": "geoorloofd / ongeoorloofd verzuim",
+        "ru": "пропуск по уважительной / неуважительной причине",
+        "uk": "пропуск з поважної / неповажної причини"
+      },
+      "nota": "No confundir con 'falta' de disciplina ni con 'falta' de ortografía.",
+      "revisado": false
+    },
+    {
+      "id": "absentismo",
+      "es": "absentismo escolar (protocolo de)",
+      "categoria": "concepto",
+      "definicion": "Falta reiterada a clase sin justificar en edad obligatoria; obliga al centro a seguir un protocolo que puede llegar a servicios sociales.",
+      "ejemplo": "El centro ha iniciado el protocolo de absentismo escolar.",
+      "traducciones": {
+        "en": "persistent school absence / truancy (procedure)",
+        "fr": "absentéisme scolaire (procédure de suivi)",
+        "de": "Schulabsentismus / Schulpflichtverletzung (Verfahren)",
+        "nl": "schoolverzuim (protocol)",
+        "ru": "систематические прогулы (процедура контроля)",
+        "uk": "систематичні пропуски занять (процедура контролю)"
+      },
+      "nota": "Explicarlo sin dramatizar ni quitarle importancia.",
+      "revisado": false
+    },
+    {
+      "id": "ipasen",
+      "es": "iPasen",
+      "categoria": "sigla",
+      "definicion": "Aplicación de la Junta de Andalucía para la comunicación entre centros y familias: faltas, notas, mensajes y citaciones. [No verificado: nombre y funciones actuales]",
+      "ejemplo": "El tutor le ha enviado la citación por iPasen.",
+      "traducciones": {
+        "en": "iPasen (school–family communication app of Andalusia)",
+        "fr": "iPasen (application de communication école-famille)",
+        "de": "iPasen (Kommunikations-App Schule–Familie)",
+        "nl": "iPasen (communicatie-app school–ouders)",
+        "ru": "iPasen (приложение для связи школы с семьёй)",
+        "uk": "iPasen (застосунок для зв'язку школи з родиною)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "compromiso_educativo",
+      "es": "compromiso educativo",
+      "categoria": "documento",
+      "definicion": "Acuerdo firmado entre la familia y el centro para hacer un seguimiento cercano del aprendizaje del alumno.",
+      "ejemplo": "El tutor propone firmar un compromiso educativo.",
+      "traducciones": {
+        "en": "home–school agreement",
+        "fr": "contrat éducatif famille-école",
+        "de": "Erziehungs- und Bildungsvereinbarung",
+        "nl": "onderwijsovereenkomst ouders–school",
+        "ru": "соглашение между семьёй и школой",
+        "uk": "угода між родиною та школою"
+      },
+      "nota": "",
+      "revisado": false
+    }
+  ]
+}

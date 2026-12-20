@@ -1,0 +1,855 @@
+{
+  "unidad": "05",
+  "terminos": [
+    {
+      "id": "padron_municipal",
+      "es": "Padrón municipal de habitantes",
+      "categoria": "institucion",
+      "definicion": "Registro del ayuntamiento donde constan las personas que viven en el municipio. Sirve como prueba de residencia y de domicilio.",
+      "ejemplo": "Para matricular a su hijo necesita estar inscrita en el padrón municipal.",
+      "traducciones": {
+        "en": "municipal register of residents (padrón municipal)",
+        "fr": "registre municipal des habitants (padrón municipal)",
+        "de": "kommunales Einwohnerregister (padrón municipal)",
+        "nl": "gemeentelijk bevolkingsregister (padrón municipal)",
+        "ru": "муниципальный реестр жителей (padrón municipal)",
+        "uk": "муніципальний реєстр мешканців (padrón municipal)"
+      },
+      "nota": "Estar empadronado no equivale a tener permiso de residencia ni a ser residente fiscal.",
+      "revisado": false
+    },
+    {
+      "id": "empadronamiento",
+      "es": "Empadronamiento / empadronarse",
+      "categoria": "tramite",
+      "definicion": "Inscribirse en el padrón del municipio donde se vive. Es obligatorio para toda persona que viva en España.",
+      "ejemplo": "El empadronamiento se hace en la Oficina de Atención Ciudadana con cita previa.",
+      "traducciones": {
+        "en": "registration with the Town Hall as a resident (empadronamiento)",
+        "fr": "inscription au registre municipal (empadronamiento)",
+        "de": "Anmeldung beim Einwohnerregister der Gemeinde (empadronamiento)",
+        "nl": "inschrijving in het gemeentelijk bevolkingsregister (empadronamiento)",
+        "ru": "регистрация по месту жительства в муниципалитете (empadronamiento)",
+        "uk": "реєстрація за місцем проживання в муніципалітеті (empadronamiento)"
+      },
+      "nota": "En alemán 'Anmeldung' es un buen equivalente funcional, pero el padrón español no da derechos de residencia.",
+      "revisado": false
+    },
+    {
+      "id": "hoja_padronal",
+      "es": "Hoja padronal (hoja de inscripción o modificación padronal)",
+      "categoria": "documento",
+      "definicion": "Formulario para darse de alta, cambiar de domicilio o modificar datos en el padrón. La firman todos los mayores de edad que se inscriben.",
+      "ejemplo": "Rellene la hoja padronal y fírmela usted y su marido.",
+      "traducciones": {
+        "en": "padrón registration/amendment form",
+        "fr": "formulaire d'inscription ou de modification au registre municipal",
+        "de": "Formular zur Anmeldung oder Änderung im Einwohnerregister",
+        "nl": "formulier voor inschrijving of wijziging in het bevolkingsregister",
+        "ru": "бланк регистрации или изменения данных в муниципальном реестре",
+        "uk": "бланк реєстрації або зміни даних у муніципальному реєстрі"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "volante_empadronamiento",
+      "es": "Volante de empadronamiento",
+      "categoria": "documento",
+      "definicion": "Documento informativo que indica dónde y desde cuándo está empadronada una persona. Sirve para trámites corrientes.",
+      "ejemplo": "Para el centro de salud basta con un volante de empadronamiento.",
+      "traducciones": {
+        "en": "informative proof of registration (volante de empadronamiento)",
+        "fr": "attestation informative d'inscription au registre municipal (volante)",
+        "de": "einfache Meldebescheinigung (volante de empadronamiento)",
+        "nl": "informatief uittreksel uit het bevolkingsregister (volante)",
+        "ru": "справка о регистрации (информационная) (volante de empadronamiento)",
+        "uk": "довідка про реєстрацію (інформаційна) (volante de empadronamiento)"
+      },
+      "nota": "No confundir con el certificado: si un organismo pide 'certificado', el volante no sirve.",
+      "revisado": false
+    },
+    {
+      "id": "certificado_empadronamiento",
+      "es": "Certificado de empadronamiento",
+      "categoria": "documento",
+      "definicion": "Documento del padrón con valor de documento público y fehaciente. Lo piden extranjería, nacionalidad, juzgados o notarías.",
+      "ejemplo": "Para el arraigo necesita un certificado de empadronamiento histórico.",
+      "traducciones": {
+        "en": "certificate of registration (certificado de empadronamiento)",
+        "fr": "certificat d'inscription au registre municipal (certificado de empadronamiento)",
+        "de": "amtliche Meldebescheinigung (certificado de empadronamiento)",
+        "nl": "officieel uittreksel uit het bevolkingsregister (certificado de empadronamiento)",
+        "ru": "свидетельство о регистрации (официальное) (certificado de empadronamiento)",
+        "uk": "свідоцтво про реєстрацію (офіційне) (certificado de empadronamiento)"
+      },
+      "nota": "Puede ser individual o colectivo (todas las personas inscritas en la vivienda, útil para acreditar convivencia), actual o histórico.",
+      "revisado": false
+    },
+    {
+      "id": "certificado_historico",
+      "es": "Certificado histórico de empadronamiento",
+      "categoria": "documento",
+      "definicion": "Documento que recoge todas las altas, bajas y cambios de domicilio de una persona con sus fechas. Sirve para acreditar antigüedad de residencia.",
+      "ejemplo": "El certificado histórico muestra que está empadronado en Marbella desde 2022.",
+      "traducciones": {
+        "en": "registration history certificate",
+        "fr": "certificat historique d'inscription",
+        "de": "historische Meldebescheinigung (mit allen früheren Adressen)",
+        "nl": "historisch uittreksel uit het bevolkingsregister",
+        "ru": "справка с историей регистрации",
+        "uk": "довідка з історією реєстрації"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "renovacion_padronal",
+      "es": "Renovación de la inscripción padronal",
+      "categoria": "tramite",
+      "definicion": "Confirmación cada dos años de la inscripción en el padrón, obligatoria para extranjeros no comunitarios sin residencia de larga duración. Si no se hace, el ayuntamiento puede declarar la caducidad.",
+      "ejemplo": "Su inscripción caduca si no la renueva antes de que pasen dos años.",
+      "traducciones": {
+        "en": "renewal of padrón registration (every two years)",
+        "fr": "renouvellement de l'inscription au registre municipal (tous les deux ans)",
+        "de": "Erneuerung der Meldung im Einwohnerregister (alle zwei Jahre)",
+        "nl": "vernieuwing van de inschrijving in het bevolkingsregister (om de twee jaar)",
+        "ru": "продление регистрации в муниципальном реестре (раз в два года)",
+        "uk": "поновлення реєстрації в муніципальному реєстрі (раз на два роки)"
+      },
+      "nota": "La caducidad puede declararse sin audiencia previa: el cliente puede no enterarse (art. 16.1 LBRL).",
+      "revisado": false
+    },
+    {
+      "id": "oac",
+      "es": "Oficina de Atención Ciudadana (OAC) / Servicio de Atención a la Ciudadanía (SAC)",
+      "categoria": "institucion",
+      "definicion": "Ventanilla general del ayuntamiento: información, padrón, registro de escritos y otros trámites. El nombre varía según el municipio.",
+      "ejemplo": "Pida cita en la OAC para el cambio de domicilio.",
+      "traducciones": {
+        "en": "Town Hall citizens' service office",
+        "fr": "bureau d'accueil des citoyens de la mairie",
+        "de": "Bürgerbüro des Rathauses",
+        "nl": "loket burgerzaken van het gemeentehuis",
+        "ru": "отдел обслуживания граждан мэрии",
+        "uk": "відділ обслуговування громадян мерії"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "justificante_registro",
+      "es": "Justificante de registro (registro de entrada)",
+      "categoria": "documento",
+      "definicion": "Copia sellada o recibo con fecha y número que prueba que un escrito se ha presentado a la Administración. Esa fecha cuenta para los plazos.",
+      "ejemplo": "Guarde el justificante de registro: demuestra que presentó el recurso a tiempo.",
+      "traducciones": {
+        "en": "proof of filing / registry receipt",
+        "fr": "récépissé d'enregistrement",
+        "de": "Eingangsbestätigung / Eingangsstempel",
+        "nl": "ontvangstbewijs van indiening",
+        "ru": "подтверждение регистрации входящего документа",
+        "uk": "підтвердження реєстрації вхідного документа"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "referencia_catastral",
+      "es": "Referencia catastral",
+      "categoria": "concepto",
+      "definicion": "Código alfanumérico de 20 caracteres que identifica cada inmueble en el Catastro. Aparece en el recibo del IBI y en la escritura.",
+      "ejemplo": "La referencia catastral está en la parte superior del recibo del IBI.",
+      "traducciones": {
+        "en": "cadastral reference (property ID number)",
+        "fr": "référence cadastrale",
+        "de": "Katasternummer",
+        "nl": "kadastrale referentie",
+        "ru": "кадастровый номер",
+        "uk": "кадастровий номер"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ibi",
+      "es": "IBI (Impuesto sobre Bienes Inmuebles)",
+      "categoria": "sigla",
+      "definicion": "Impuesto municipal anual que paga quien es titular de un inmueble el 1 de enero.",
+      "ejemplo": "El recibo del IBI llega a nombre de quien era propietario el 1 de enero.",
+      "traducciones": {
+        "en": "property tax / council tax on real estate (IBI)",
+        "fr": "taxe foncière (IBI)",
+        "de": "Grundsteuer (IBI)",
+        "nl": "onroerendezaakbelasting (IBI)",
+        "ru": "налог на недвижимость (IBI)",
+        "uk": "податок на нерухомість (IBI)"
+      },
+      "nota": "El IBI lo paga el propietario, no el inquilino; la LAU no permite imponérselo al inquilino.",
+      "revisado": false
+    },
+    {
+      "id": "tasa_basura",
+      "es": "Tasa de basura (tasa de recogida de residuos)",
+      "categoria": "concepto",
+      "definicion": "Pago municipal por el servicio de recogida y tratamiento de residuos. Puede llegar en recibo propio o junto con el agua.",
+      "ejemplo": "La tasa de basura viene incluida en la factura del agua.",
+      "traducciones": {
+        "en": "waste collection charge (bin tax)",
+        "fr": "taxe d'enlèvement des ordures ménagères",
+        "de": "Müllgebühr",
+        "nl": "afvalstoffenheffing",
+        "ru": "сбор за вывоз мусора",
+        "uk": "збір за вивезення сміття"
+      },
+      "nota": "'Tasa' es un pago por un servicio; no es lo mismo que 'impuesto'.",
+      "revisado": false
+    },
+    {
+      "id": "plusvalia_municipal",
+      "es": "Plusvalía municipal (IIVTNU, Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana)",
+      "categoria": "sigla",
+      "definicion": "Impuesto del ayuntamiento que grava el aumento de valor del suelo urbano cuando se vende, se hereda o se dona un inmueble.",
+      "ejemplo": "Tras la venta, tiene 30 días hábiles para presentar la plusvalía municipal.",
+      "traducciones": {
+        "en": "municipal capital gains tax on urban land (plusvalía municipal)",
+        "fr": "taxe municipale sur la plus-value des terrains urbains (plusvalía)",
+        "de": "kommunale Wertzuwachssteuer auf städtische Grundstücke (plusvalía)",
+        "nl": "gemeentelijke meerwaardebelasting op stedelijke grond (plusvalía)",
+        "ru": "муниципальный налог на прирост стоимости городской земли (plusvalía)",
+        "uk": "муніципальний податок на приріст вартості міської землі (plusvalía)"
+      },
+      "nota": "No confundir con la tributación de la ganancia ante Hacienda (IRPF o IRNR): son impuestos distintos.",
+      "revisado": false
+    },
+    {
+      "id": "ivtm",
+      "es": "IVTM (Impuesto sobre Vehículos de Tracción Mecánica)",
+      "categoria": "sigla",
+      "definicion": "Impuesto municipal anual que paga quien figura como titular en el permiso de circulación del vehículo.",
+      "ejemplo": "El IVTM se paga en el municipio que figura en el permiso de circulación.",
+      "traducciones": {
+        "en": "vehicle tax / road tax (IVTM)",
+        "fr": "taxe municipale sur les véhicules (IVTM)",
+        "de": "Kfz-Steuer (IVTM)",
+        "nl": "motorrijtuigenbelasting (IVTM)",
+        "ru": "муниципальный налог на транспортные средства (IVTM)",
+        "uk": "муніципальний податок на транспортні засоби (IVTM)"
+      },
+      "nota": "Coloquialmente, 'impuesto de circulación' o 'sello del coche'.",
+      "revisado": false
+    },
+    {
+      "id": "organismo_recaudacion",
+      "es": "Organismo de recaudación (Patronato de Recaudación Provincial)",
+      "categoria": "institucion",
+      "definicion": "Entidad, normalmente de la Diputación Provincial, que cobra los tributos municipales por delegación de los ayuntamientos.",
+      "ejemplo": "El recibo del IBI lo envía el Patronato de Recaudación, no el ayuntamiento.",
+      "traducciones": {
+        "en": "provincial tax collection agency (Patronato de Recaudación)",
+        "fr": "organisme provincial de recouvrement des impôts locaux",
+        "de": "Steuereinzugsstelle der Provinz (Patronato de Recaudación)",
+        "nl": "provinciale inningsdienst voor gemeentebelastingen",
+        "ru": "провинциальное агентство по сбору местных налогов",
+        "uk": "провінційне агентство зі стягнення місцевих податків"
+      },
+      "nota": "Nombre en Málaga: [No verificado]. En otras provincias tiene otros nombres (p. ej., SUMA en Alicante).",
+      "revisado": false
+    },
+    {
+      "id": "recibo",
+      "es": "Recibo",
+      "categoria": "documento",
+      "definicion": "Documento de cobro de un tributo o servicio periódico (IBI, comunidad, agua). Si está domiciliado, se carga en la cuenta.",
+      "ejemplo": "El banco ha devuelto el recibo de la comunidad.",
+      "traducciones": {
+        "en": "bill / payment demand (recibo)",
+        "fr": "avis de paiement / quittance",
+        "de": "Zahlungsbescheid / Abbuchungsbeleg",
+        "nl": "aanslag / betalingsverzoek",
+        "ru": "квитанция на оплату",
+        "uk": "квитанція на оплату"
+      },
+      "nota": "Falso amigo: en inglés 'receipt' es justificante de pago; el 'recibo' español es también lo que hay que pagar.",
+      "revisado": false
+    },
+    {
+      "id": "domiciliacion",
+      "es": "Domiciliación bancaria / domiciliar",
+      "categoria": "tramite",
+      "definicion": "Orden para que un recibo se cargue automáticamente en una cuenta bancaria en la fecha de cobro.",
+      "ejemplo": "Si domicilia el IBI, se lo cargarán en la cuenta en la fecha del calendario fiscal.",
+      "traducciones": {
+        "en": "direct debit",
+        "fr": "prélèvement automatique / domiciliation bancaire",
+        "de": "Lastschrifteinzug / Einzugsermächtigung",
+        "nl": "automatische incasso",
+        "ru": "автоматическое списание со счёта",
+        "uk": "автоматичне списання з рахунку"
+      },
+      "nota": "Si el banco devuelve el recibo, la deuda pasa a periodo ejecutivo sin aviso previo.",
+      "revisado": false
+    },
+    {
+      "id": "periodo_voluntario",
+      "es": "Periodo voluntario (de pago)",
+      "categoria": "concepto",
+      "definicion": "Plazo normal para pagar un tributo sin recargos.",
+      "ejemplo": "Las fechas del periodo voluntario están en el calendario fiscal del organismo de recaudación.",
+      "traducciones": {
+        "en": "voluntary payment period (no surcharge)",
+        "fr": "délai de paiement volontaire (sans majoration)",
+        "de": "reguläre Zahlungsfrist (ohne Zuschlag)",
+        "nl": "vrijwillige betalingstermijn (zonder toeslag)",
+        "ru": "срок добровольной уплаты (без надбавки)",
+        "uk": "строк добровільної сплати (без надбавки)"
+      },
+      "nota": "'Voluntario' no significa que pagar sea opcional.",
+      "revisado": false
+    },
+    {
+      "id": "periodo_ejecutivo",
+      "es": "Periodo ejecutivo / vía de apremio",
+      "categoria": "concepto",
+      "definicion": "Fase de cobro que empieza al día siguiente de terminar el periodo voluntario sin pagar. Implica recargos y, si no se paga, embargo.",
+      "ejemplo": "La deuda está en periodo ejecutivo desde el 21 de noviembre.",
+      "traducciones": {
+        "en": "enforcement period / enforced collection",
+        "fr": "phase de recouvrement forcé",
+        "de": "Vollstreckungsphase / Beitreibungsverfahren",
+        "nl": "invorderingsfase / dwanginvordering",
+        "ru": "период принудительного взыскания",
+        "uk": "період примусового стягнення"
+      },
+      "nota": "Falso amigo: 'ejecutivo' aquí no tiene que ver con 'executive'; significa cobro forzoso.",
+      "revisado": false
+    },
+    {
+      "id": "recargo_periodo_ejecutivo",
+      "es": "Recargo del periodo ejecutivo (5 %, 10 %, 20 %)",
+      "categoria": "concepto",
+      "definicion": "Aumento sobre la deuda no pagada a tiempo: 5 % si se paga antes de la providencia de apremio, 10 % si se paga en el plazo de la providencia, 20 % más intereses si no.",
+      "ejemplo": "Si paga hoy, el recargo es del 5 %.",
+      "traducciones": {
+        "en": "late payment surcharge (5 %, 10 % or 20 %)",
+        "fr": "majoration de recouvrement (5 %, 10 % ou 20 %)",
+        "de": "Säumniszuschlag (5 %, 10 % oder 20 %)",
+        "nl": "invorderingstoeslag (5 %, 10 % of 20 %)",
+        "ru": "надбавка за просрочку (5 %, 10 % или 20 %)",
+        "uk": "надбавка за прострочення (5 %, 10 % або 20 %)"
+      },
+      "nota": "Los recargos no se suman: se aplica uno u otro (art. 28 LGT).",
+      "revisado": false
+    },
+    {
+      "id": "providencia_apremio",
+      "es": "Providencia de apremio",
+      "categoria": "documento",
+      "definicion": "Documento que inicia el cobro forzoso de una deuda con la Administración: fija el recargo, da un plazo para pagar y advierte de embargo.",
+      "ejemplo": "Ha recibido una providencia de apremio del IBI de 2026.",
+      "traducciones": {
+        "en": "enforcement order / demand for payment (providencia de apremio)",
+        "fr": "titre exécutoire / mise en demeure de payer (providencia de apremio)",
+        "de": "Vollstreckungsanordnung / Mahnbescheid der Behörde (providencia de apremio)",
+        "nl": "dwangbevel (providencia de apremio)",
+        "ru": "постановление о принудительном взыскании (providencia de apremio)",
+        "uk": "постанова про примусове стягнення (providencia de apremio)"
+      },
+      "nota": "No es una multa nueva: es la misma deuda con recargo. Tiene la misma fuerza ejecutiva que una sentencia.",
+      "revisado": false
+    },
+    {
+      "id": "embargo",
+      "es": "Embargo / embargar",
+      "categoria": "verbo",
+      "definicion": "Retener o quitar bienes o dinero (cuentas, salario, devoluciones, vehículos) para cobrar una deuda.",
+      "ejemplo": "Si no paga en el plazo, se procederá al embargo de sus cuentas.",
+      "traducciones": {
+        "en": "seizure / attachment (to seize, to garnish)",
+        "fr": "saisie / saisir",
+        "de": "Pfändung / pfänden",
+        "nl": "beslag / beslag leggen",
+        "ru": "арест имущества / наложить арест",
+        "uk": "арешт майна / накласти арешт"
+      },
+      "nota": "Falso amigo: 'embargo' en inglés suele referirse a prohibiciones comerciales entre países.",
+      "revisado": false
+    },
+    {
+      "id": "recurso_reposicion",
+      "es": "Recurso de reposición",
+      "categoria": "tramite",
+      "definicion": "Escrito para pedir al mismo órgano que dictó un acto que lo revise. En tributos locales, plazo de un mes desde la notificación.",
+      "ejemplo": "Contra esta liquidación puede interponer recurso de reposición en el plazo de un mes.",
+      "traducciones": {
+        "en": "request for reconsideration (administrative appeal to the same body)",
+        "fr": "recours gracieux",
+        "de": "Widerspruch (bei derselben Behörde)",
+        "nl": "bezwaarschrift (bij hetzelfde bestuursorgaan)",
+        "ru": "административная жалоба в тот же орган (recurso de reposición)",
+        "uk": "адміністративна скарга до того самого органу (recurso de reposición)"
+      },
+      "nota": "Decidir si se recurre corresponde al cliente con su abogado o asesor.",
+      "revisado": false
+    },
+    {
+      "id": "sujeto_pasivo",
+      "es": "Sujeto pasivo / obligado tributario",
+      "categoria": "persona",
+      "definicion": "Persona que, según la ley, debe pagar un impuesto. Puede ser contribuyente o sustituto (paga en lugar de otro).",
+      "ejemplo": "En la venta, el sujeto pasivo de la plusvalía es el vendedor.",
+      "traducciones": {
+        "en": "taxpayer / person liable for the tax",
+        "fr": "redevable / assujetti",
+        "de": "Steuerschuldner / Steuerpflichtiger",
+        "nl": "belastingplichtige",
+        "ru": "налогоплательщик / плательщик налога",
+        "uk": "платник податку"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "arrendador",
+      "es": "Arrendador",
+      "categoria": "persona",
+      "definicion": "Quien da en alquiler la vivienda; normalmente el propietario.",
+      "ejemplo": "El arrendador debe depositar la fianza en la Junta de Andalucía.",
+      "traducciones": {
+        "en": "landlord / lessor",
+        "fr": "bailleur",
+        "de": "Vermieter",
+        "nl": "verhuurder",
+        "ru": "арендодатель / наймодатель",
+        "uk": "орендодавець / наймодавець"
+      },
+      "nota": "Arrendador y arrendatario se confunden fácilmente: arrendador = casero.",
+      "revisado": false
+    },
+    {
+      "id": "arrendatario",
+      "es": "Arrendatario",
+      "categoria": "persona",
+      "definicion": "Quien toma la vivienda en alquiler; el inquilino.",
+      "ejemplo": "Serán de cuenta del arrendatario los suministros con contador.",
+      "traducciones": {
+        "en": "tenant / lessee",
+        "fr": "locataire / preneur",
+        "de": "Mieter",
+        "nl": "huurder",
+        "ru": "арендатор / наниматель",
+        "uk": "орендар / наймач"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "contrato_arrendamiento",
+      "es": "Contrato de arrendamiento de vivienda",
+      "categoria": "documento",
+      "definicion": "Contrato de alquiler de una vivienda, regulado por la Ley de Arrendamientos Urbanos (LAU).",
+      "ejemplo": "Traiga el contrato de arrendamiento para empadronarse.",
+      "traducciones": {
+        "en": "residential tenancy agreement / lease",
+        "fr": "contrat de bail d'habitation",
+        "de": "Wohnungsmietvertrag",
+        "nl": "huurovereenkomst voor woonruimte",
+        "ru": "договор аренды (найма) жилья",
+        "uk": "договір оренди (найму) житла"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "fianza",
+      "es": "Fianza",
+      "categoria": "concepto",
+      "definicion": "Dinero obligatorio que entrega el inquilino al firmar: una mensualidad de renta en vivienda. Se devuelve al final si no hay deudas ni daños.",
+      "ejemplo": "La fianza es de una mensualidad: 1.000 euros.",
+      "traducciones": {
+        "en": "security deposit (statutory, one month's rent)",
+        "fr": "dépôt de garantie",
+        "de": "Mietkaution",
+        "nl": "waarborgsom",
+        "ru": "залог (гарантийный депозит)",
+        "uk": "застава (гарантійний депозит)"
+      },
+      "nota": "Distinguir de la 'garantía adicional' (con límite legal) y de los honorarios de agencia.",
+      "revisado": false
+    },
+    {
+      "id": "deposito_fianza",
+      "es": "Depósito de la fianza (en la Junta de Andalucía)",
+      "categoria": "tramite",
+      "definicion": "Obligación del arrendador de depositar la fianza en el organismo autonómico competente.",
+      "ejemplo": "Pregunte al propietario si ha hecho el depósito de la fianza.",
+      "traducciones": {
+        "en": "lodging of the deposit with the regional government",
+        "fr": "dépôt de la caution auprès de l'administration régionale",
+        "de": "Hinterlegung der Kaution bei der Regionalregierung",
+        "nl": "deponeren van de waarborgsom bij de regionale overheid",
+        "ru": "депонирование залога в региональном органе",
+        "uk": "депонування застави в регіональному органі"
+      },
+      "nota": "Organismo, impreso y plazo en Andalucía: [No verificado].",
+      "revisado": false
+    },
+    {
+      "id": "prorroga",
+      "es": "Prórroga (obligatoria / tácita)",
+      "categoria": "concepto",
+      "definicion": "Renovación del contrato al vencer. La obligatoria llega hasta 5 años (7 si el arrendador es empresa); la tácita, hasta 3 años más si nadie avisa.",
+      "ejemplo": "El contrato se prorrogará tácitamente si ninguna parte avisa.",
+      "traducciones": {
+        "en": "extension / renewal (mandatory / automatic)",
+        "fr": "prorogation / reconduction (obligatoire / tacite)",
+        "de": "Verlängerung (gesetzlich / stillschweigend)",
+        "nl": "verlenging (verplicht / stilzwijgend)",
+        "ru": "продление (обязательное / молчаливое)",
+        "uk": "продовження (обов'язкове / мовчазне)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "desistimiento",
+      "es": "Desistimiento (del contrato)",
+      "categoria": "tramite",
+      "definicion": "Decisión del inquilino de terminar el contrato antes de tiempo. En vivienda habitual, a partir de 6 meses y avisando con 30 días.",
+      "ejemplo": "Puede desistir del contrato a partir del séptimo mes, avisando con 30 días.",
+      "traducciones": {
+        "en": "early termination by the tenant",
+        "fr": "résiliation anticipée par le locataire",
+        "de": "vorzeitige Kündigung durch den Mieter",
+        "nl": "voortijdige opzegging door de huurder",
+        "ru": "досрочное расторжение договора арендатором",
+        "uk": "дострокове розірвання договору орендарем"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "actualizacion_renta",
+      "es": "Actualización de la renta",
+      "categoria": "concepto",
+      "definicion": "Subida (o bajada) anual del alquiler, solo si el contrato la pacta, con el límite del índice IRAV.",
+      "ejemplo": "La actualización de la renta se aplica en la fecha de aniversario del contrato.",
+      "traducciones": {
+        "en": "annual rent review / indexation",
+        "fr": "révision annuelle du loyer",
+        "de": "jährliche Mietanpassung (Indexierung)",
+        "nl": "jaarlijkse huurindexatie",
+        "ru": "ежегодная индексация арендной платы",
+        "uk": "щорічна індексація орендної плати"
+      },
+      "nota": "Falso amigo: 'renta' en español también es el impuesto sobre la renta (IRPF).",
+      "revisado": false
+    },
+    {
+      "id": "inventario",
+      "es": "Inventario (anexo del contrato)",
+      "categoria": "documento",
+      "definicion": "Lista del mobiliario y del estado de la vivienda al entrar, mejor con fotos fechadas. Sirve para la devolución de la fianza.",
+      "ejemplo": "Compruebe el inventario antes de firmar y haga fotos.",
+      "traducciones": {
+        "en": "inventory (schedule of contents and condition)",
+        "fr": "inventaire / état des lieux",
+        "de": "Inventarliste / Übergabeprotokoll",
+        "nl": "inventarislijst / plaatsbeschrijving",
+        "ru": "опись имущества (приложение к договору)",
+        "uk": "опис майна (додаток до договору)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "vivienda_uso_turistico",
+      "es": "Vivienda de uso turístico (vivienda con fines turísticos)",
+      "categoria": "concepto",
+      "definicion": "Vivienda que se alquila por días a turistas a través de canales turísticos. No se rige por la LAU sino por la normativa turística y debe estar registrada.",
+      "ejemplo": "Este apartamento es una vivienda con fines turísticos; no es un alquiler de larga duración.",
+      "traducciones": {
+        "en": "holiday rental property / short-term tourist let",
+        "fr": "meublé de tourisme",
+        "de": "Ferienwohnung (touristische Vermietung)",
+        "nl": "vakantiewoning (toeristische verhuur)",
+        "ru": "жильё для туристической аренды",
+        "uk": "житло для туристичної оренди"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comunidad_propietarios",
+      "es": "Comunidad de propietarios",
+      "categoria": "institucion",
+      "definicion": "Conjunto de propietarios de un edificio o urbanización que gestionan juntos los elementos comunes (piscina, ascensor, jardines).",
+      "ejemplo": "La comunidad de propietarios ha aprobado arreglar la piscina.",
+      "traducciones": {
+        "en": "owners' association / homeowners' community",
+        "fr": "copropriété / syndicat des copropriétaires",
+        "de": "Eigentümergemeinschaft",
+        "nl": "Vereniging van Eigenaars (VvE)",
+        "ru": "сообщество собственников (товарищество собственников жилья)",
+        "uk": "об'єднання співвласників (ОСББ)"
+      },
+      "nota": "Falso amigo: no es 'community' en sentido social.",
+      "revisado": false
+    },
+    {
+      "id": "junta_propietarios",
+      "es": "Junta de propietarios (ordinaria / extraordinaria)",
+      "categoria": "institucion",
+      "definicion": "Reunión de los propietarios que decide sobre la comunidad. La ordinaria, al menos una vez al año, aprueba cuentas y presupuesto.",
+      "ejemplo": "La junta ordinaria se celebrará en primera convocatoria a las 18:00 y en segunda a las 18:30.",
+      "traducciones": {
+        "en": "general meeting of owners (AGM / EGM)",
+        "fr": "assemblée générale des copropriétaires",
+        "de": "Eigentümerversammlung",
+        "nl": "ledenvergadering van de VvE",
+        "ru": "общее собрание собственников",
+        "uk": "загальні збори співвласників"
+      },
+      "nota": "Segunda convocatoria: normalmente la misma reunión media hora después, sin quórum mínimo.",
+      "revisado": false
+    },
+    {
+      "id": "cuota_comunidad",
+      "es": "Cuota de comunidad / cuota de participación",
+      "categoria": "concepto",
+      "definicion": "La cuota de comunidad es el pago periódico para gastos comunes; la cuota de participación es el porcentaje de cada piso que decide cuánto paga y cuánto vale su voto.",
+      "ejemplo": "Su cuota de participación es del 2,15 %, según la escritura.",
+      "traducciones": {
+        "en": "community fee / service charge; ownership share (percentage)",
+        "fr": "charges de copropriété ; quote-part (tantièmes)",
+        "de": "Hausgeld; Miteigentumsanteil",
+        "nl": "servicekosten (VvE-bijdrage); breukdeel",
+        "ru": "взнос на общие расходы; доля участия",
+        "uk": "внесок на спільні витрати; частка участі"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "derrama",
+      "es": "Derrama",
+      "categoria": "concepto",
+      "definicion": "Pago extraordinario que aprueba la junta para una obra o gasto no previsto. Obliga a todos los propietarios según su cuota.",
+      "ejemplo": "Se aprueba una derrama de 30.000 € para impermeabilizar la cubierta.",
+      "traducciones": {
+        "en": "special levy / one-off contribution",
+        "fr": "appel de fonds exceptionnel",
+        "de": "Sonderumlage",
+        "nl": "extra bijdrage / bijzondere heffing",
+        "ru": "единовременный (целевой) взнос",
+        "uk": "одноразовий (цільовий) внесок"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "acta_junta",
+      "es": "Acta de la junta",
+      "categoria": "documento",
+      "definicion": "Documento que recoge lo tratado y los acuerdos de la junta, con votos a favor y en contra. Desde que se cierra, los acuerdos son ejecutivos.",
+      "ejemplo": "El acta se enviará a todos los propietarios en los próximos días.",
+      "traducciones": {
+        "en": "minutes of the meeting",
+        "fr": "procès-verbal de l'assemblée",
+        "de": "Versammlungsprotokoll",
+        "nl": "notulen van de vergadering",
+        "ru": "протокол собрания",
+        "uk": "протокол зборів"
+      },
+      "nota": "Los plazos para impugnar acuerdos son breves: derivar a abogado.",
+      "revisado": false
+    },
+    {
+      "id": "administrador_fincas",
+      "es": "Administrador de fincas",
+      "categoria": "persona",
+      "definicion": "Profesional que gestiona la comunidad: cuentas, recibos, convocatorias y proveedores.",
+      "ejemplo": "Pida al administrador de fincas el certificado de deudas con la comunidad.",
+      "traducciones": {
+        "en": "property manager / community administrator",
+        "fr": "syndic de copropriété",
+        "de": "Hausverwalter / WEG-Verwalter",
+        "nl": "VvE-beheerder",
+        "ru": "управляющий (администратор) недвижимости",
+        "uk": "управитель (адміністратор) нерухомості"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "alta_suministro",
+      "es": "Alta de suministro / dar de alta (luz, agua, gas)",
+      "categoria": "tramite",
+      "definicion": "Contratar un suministro en una vivienda que no lo tiene activo. Si nunca lo tuvo, puede requerir certificado de instalación y pagos a la distribuidora.",
+      "ejemplo": "Para dar de alta el agua, traiga el contrato de alquiler y su NIE.",
+      "traducciones": {
+        "en": "connection / setting up a utility supply",
+        "fr": "mise en service / ouverture d'un compteur",
+        "de": "Neuanmeldung eines Anschlusses (Strom, Wasser, Gas)",
+        "nl": "nieuwe aansluiting / aanmelden van een nutsvoorziening",
+        "ru": "подключение коммунальной услуги",
+        "uk": "підключення комунальної послуги"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "cambio_titular",
+      "es": "Cambio de titular (del contrato de suministro)",
+      "categoria": "tramite",
+      "definicion": "Poner a nombre de otra persona un contrato de luz, agua o gas que ya está activo. No implica cambiar de compañía.",
+      "ejemplo": "Al comprar el piso, haga el cambio de titular de la luz con el CUPS.",
+      "traducciones": {
+        "en": "change of account holder",
+        "fr": "changement de titulaire du contrat",
+        "de": "Vertragsübernahme / Inhaberwechsel",
+        "nl": "wijziging van contracthouder",
+        "ru": "переоформление договора на другое лицо",
+        "uk": "переоформлення договору на іншу особу"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "cups",
+      "es": "CUPS (Código Universal del Punto de Suministro)",
+      "categoria": "sigla",
+      "definicion": "Código que identifica el punto de suministro de luz o de gas. Empieza por ES y no cambia aunque cambie la compañía.",
+      "ejemplo": "Dígame el CUPS que aparece en su factura.",
+      "traducciones": {
+        "en": "supply point ID (CUPS)",
+        "fr": "identifiant du point de livraison (CUPS)",
+        "de": "Zählpunktbezeichnung (CUPS)",
+        "nl": "EAN-code / aansluitpuntnummer (CUPS)",
+        "ru": "идентификатор точки поставки (CUPS)",
+        "uk": "ідентифікатор точки постачання (CUPS)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "potencia_contratada",
+      "es": "Potencia contratada (kW)",
+      "categoria": "concepto",
+      "definicion": "Cantidad máxima de electricidad que se puede usar a la vez. Se paga aunque no se consuma.",
+      "ejemplo": "Con 3,45 kW no puede poner a la vez el horno y la lavadora.",
+      "traducciones": {
+        "en": "contracted power (kW)",
+        "fr": "puissance souscrite (kVA/kW)",
+        "de": "vertraglich vereinbarte Anschlussleistung (kW)",
+        "nl": "gecontracteerd vermogen (kW)",
+        "ru": "договорная (разрешённая) мощность (кВт)",
+        "uk": "договірна (дозволена) потужність (кВт)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "termino_potencia",
+      "es": "Término de potencia (término fijo)",
+      "categoria": "concepto",
+      "definicion": "Parte de la factura de la luz que depende de la potencia contratada y de los días, no del consumo.",
+      "ejemplo": "El término de potencia se paga aunque la casa esté vacía.",
+      "traducciones": {
+        "en": "standing charge (capacity charge)",
+        "fr": "part fixe (abonnement)",
+        "de": "Leistungspreis / Grundpreis",
+        "nl": "vastrecht / capaciteitstarief",
+        "ru": "фиксированная плата за мощность",
+        "uk": "фіксована плата за потужність"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "termino_energia",
+      "es": "Término de energía (término variable)",
+      "categoria": "concepto",
+      "definicion": "Parte de la factura que depende de los kWh consumidos, con precios distintos en punta, llano y valle.",
+      "ejemplo": "El término de energía ha subido porque usó más la calefacción.",
+      "traducciones": {
+        "en": "energy charge (unit rate)",
+        "fr": "part variable (consommation)",
+        "de": "Arbeitspreis",
+        "nl": "leveringstarief per kWh",
+        "ru": "плата за потреблённую энергию",
+        "uk": "плата за спожиту енергію"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comercializadora_distribuidora",
+      "es": "Comercializadora / distribuidora",
+      "categoria": "institucion",
+      "definicion": "La comercializadora vende la energía y factura; se elige. La distribuidora es dueña de la red y atiende averías; no se elige.",
+      "ejemplo": "Para un apagón, llame a la distribuidora; para la factura, a la comercializadora.",
+      "traducciones": {
+        "en": "energy supplier (retailer) / distribution network operator",
+        "fr": "fournisseur d'énergie / gestionnaire du réseau de distribution",
+        "de": "Energieversorger (Lieferant) / Verteilnetzbetreiber",
+        "nl": "energieleverancier / netbeheerder",
+        "ru": "поставщик (сбытовая компания) / сетевая (распределительная) компания",
+        "uk": "постачальник енергії / оператор розподільної мережі"
+      },
+      "nota": "Confusión muy frecuente entre clientes extranjeros.",
+      "revisado": false
+    },
+    {
+      "id": "pvpc",
+      "es": "PVPC (Precio Voluntario para el Pequeño Consumidor)",
+      "categoria": "sigla",
+      "definicion": "Tarifa regulada de electricidad que solo ofrecen las comercializadoras de referencia; su precio varía cada hora. Es necesaria para el bono social.",
+      "ejemplo": "Para pedir el bono social tiene que estar en el PVPC.",
+      "traducciones": {
+        "en": "regulated electricity tariff (PVPC)",
+        "fr": "tarif réglementé d'électricité (PVPC)",
+        "de": "regulierter Stromtarif (PVPC)",
+        "nl": "gereguleerd elektriciteitstarief (PVPC)",
+        "ru": "регулируемый тариф на электроэнергию (PVPC)",
+        "uk": "регульований тариф на електроенергію (PVPC)"
+      },
+      "nota": "Lo contrario es el 'mercado libre'.",
+      "revisado": false
+    },
+    {
+      "id": "bono_social",
+      "es": "Bono social (de electricidad)",
+      "categoria": "concepto",
+      "definicion": "Descuento en la factura de la luz para consumidores vulnerables que cumplen ciertos requisitos y tienen el PVPC con una comercializadora de referencia.",
+      "ejemplo": "Los servicios sociales pueden informarle sobre el bono social.",
+      "traducciones": {
+        "en": "social electricity discount for vulnerable consumers (bono social)",
+        "fr": "chèque/réduction sociale sur l'électricité (bono social)",
+        "de": "Sozialrabatt auf Strom (bono social)",
+        "nl": "sociale korting op elektriciteit (bono social)",
+        "ru": "социальная скидка на электроэнергию (bono social)",
+        "uk": "соціальна знижка на електроенергію (bono social)"
+      },
+      "nota": "Requisitos y porcentajes: [No verificado].",
+      "revisado": false
+    },
+    {
+      "id": "omic",
+      "es": "OMIC (Oficina Municipal de Información al Consumidor)",
+      "categoria": "sigla",
+      "definicion": "Oficina del ayuntamiento que informa a los consumidores y tramita sus reclamaciones (suministros, telefonía, comercios).",
+      "ejemplo": "Si la compañía no responde a su reclamación, puede acudir a la OMIC.",
+      "traducciones": {
+        "en": "municipal consumer advice office (OMIC)",
+        "fr": "bureau municipal d'information des consommateurs (OMIC)",
+        "de": "kommunale Verbraucherberatungsstelle (OMIC)",
+        "nl": "gemeentelijk consumentenloket (OMIC)",
+        "ru": "муниципальное бюро защиты прав потребителей (OMIC)",
+        "uk": "муніципальне бюро захисту прав споживачів (OMIC)"
+      },
+      "nota": "",
+      "revisado": false
+    }
+  ]
+}

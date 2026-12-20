@@ -1,0 +1,855 @@
+{
+  "unidad": "03",
+  "terminos": [
+    {
+      "id": "policia_nacional",
+      "es": "Policía Nacional (Cuerpo Nacional de Policía, CNP)",
+      "categoria": "institucion",
+      "definicion": "Cuerpo policial del Estado que actúa en las ciudades donde tiene comisaría. Recoge denuncias y se ocupa también de extranjería y documentación. Teléfono 091.",
+      "ejemplo": "En Marbella la denuncia se presenta en la comisaría de la Policía Nacional.",
+      "traducciones": {
+        "en": "National Police (Policía Nacional)",
+        "fr": "Police nationale espagnole (Policía Nacional)",
+        "de": "Nationalpolizei (Policía Nacional)",
+        "nl": "Nationale Politie (Policía Nacional)",
+        "ru": "Национальная полиция (Policía Nacional)",
+        "uk": "Національна поліція (Policía Nacional)"
+      },
+      "nota": "No confundir con la Policía Local, que depende del ayuntamiento.",
+      "revisado": false
+    },
+    {
+      "id": "guardia_civil",
+      "es": "Guardia Civil",
+      "categoria": "institucion",
+      "definicion": "Cuerpo policial del Estado de naturaleza militar. Actúa en municipios sin comisaría de Policía Nacional y en el tráfico de carreteras interurbanas. Teléfono 062.",
+      "ejemplo": "En Manilva hay que ir al puesto de la Guardia Civil para denunciar.",
+      "traducciones": {
+        "en": "Civil Guard (Guardia Civil), national police force with military status",
+        "fr": "Garde civile (Guardia Civil), comparable à la gendarmerie",
+        "de": "Guardia Civil (Polizei mit militärischem Status)",
+        "nl": "Guardia Civil (politiekorps met militaire status, vergelijkbaar met de marechaussee)",
+        "ru": "Гражданская гвардия (Guardia Civil), полиция с военным статусом",
+        "uk": "Цивільна гвардія (Guardia Civil), поліція з військовим статусом"
+      },
+      "nota": "Su dependencia se llama 'puesto' o 'cuartel', no 'comisaría'.",
+      "revisado": false
+    },
+    {
+      "id": "policia_local",
+      "es": "Policía Local",
+      "categoria": "institucion",
+      "definicion": "Policía del ayuntamiento: tráfico urbano, ordenanzas municipales, accidentes en el casco urbano y primera atención. Teléfono 092 en muchos municipios.",
+      "ejemplo": "La Policía Local levantó el atestado del accidente en la rotonda.",
+      "traducciones": {
+        "en": "Local (municipal) Police",
+        "fr": "Police municipale",
+        "de": "Gemeindepolizei / Ortspolizei (Policía Local)",
+        "nl": "Gemeentepolitie (Policía Local)",
+        "ru": "Местная (муниципальная) полиция",
+        "uk": "Місцева (муніципальна) поліція"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comisaria",
+      "es": "comisaría / dependencias policiales",
+      "categoria": "institucion",
+      "definicion": "Oficina de la Policía Nacional donde se atiende al público y se presentan denuncias. En las actas se dice 'estas dependencias'.",
+      "ejemplo": "Que se persona en estas dependencias al objeto de formular denuncia.",
+      "traducciones": {
+        "en": "police station",
+        "fr": "commissariat de police",
+        "de": "Polizeidienststelle / Polizeirevier",
+        "nl": "politiebureau",
+        "ru": "полицейский участок (комиссариат)",
+        "uk": "відділок поліції"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "denuncia",
+      "es": "denuncia",
+      "categoria": "tramite",
+      "definicion": "Comunicación a la policía, al fiscal o al juzgado de un hecho que puede ser delito. Puede hacerse de palabra o por escrito.",
+      "ejemplo": "Vengo a poner una denuncia porque me han quitado la cartera.",
+      "traducciones": {
+        "en": "police report / criminal complaint",
+        "fr": "plainte (dépôt de plainte)",
+        "de": "Strafanzeige / Anzeige",
+        "nl": "aangifte",
+        "ru": "заявление о преступлении (в полицию)",
+        "uk": "заява про злочин (до поліції)"
+      },
+      "nota": "Falso amigo: inglés 'denunciation' y alemán 'Denunziation' significan delación o acusación pública con matiz negativo. 'Denuncia' (penal) no es 'demanda' (civil).",
+      "revisado": false
+    },
+    {
+      "id": "denunciante",
+      "es": "denunciante",
+      "categoria": "persona",
+      "definicion": "Persona que presenta la denuncia. Puede ser la víctima u otra persona que conoce los hechos.",
+      "ejemplo": "El denunciante será informado de sus derechos.",
+      "traducciones": {
+        "en": "complainant / person reporting the offence",
+        "fr": "plaignant(e) / auteur de la plainte",
+        "de": "Anzeigeerstatter(in)",
+        "nl": "aangever",
+        "ru": "заявитель",
+        "uk": "заявник"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "manifestacion",
+      "es": "manifestación / MANIFIESTA",
+      "categoria": "formula",
+      "definicion": "Relato de los hechos tal como lo cuenta el compareciente y lo redacta el agente, en tercera persona y con párrafos que empiezan por 'Que…'.",
+      "ejemplo": "Quien, enterada del objeto de su comparecencia, MANIFIESTA: Que sobre las 19:00 horas…",
+      "traducciones": {
+        "en": "statement (\"states:\")",
+        "fr": "déclaration (« déclare : »)",
+        "de": "Aussage (\"gibt an:\")",
+        "nl": "verklaring (\"verklaart:\")",
+        "ru": "показания («заявляет:»)",
+        "uk": "показання («заявляє:»)"
+      },
+      "nota": "En este contexto no tiene nada que ver con una manifestación callejera.",
+      "revisado": false
+    },
+    {
+      "id": "comparecer",
+      "es": "comparecer / compareciente",
+      "categoria": "verbo",
+      "definicion": "Presentarse ante una autoridad (policía, juzgado). El compareciente es quien se presenta.",
+      "ejemplo": "Comparece la persona que dice ser y llamarse Margaret Haines.",
+      "traducciones": {
+        "en": "to appear (before an authority) / person appearing",
+        "fr": "comparaître / comparant(e)",
+        "de": "erscheinen / Erschienene(r)",
+        "nl": "verschijnen / verschijnende partij",
+        "ru": "явиться / явившееся лицо",
+        "uk": "з'явитися / особа, що з'явилася"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "personarse",
+      "es": "personarse / mostrarse parte",
+      "categoria": "verbo",
+      "definicion": "1) Presentarse en un lugar ('se persona en estas dependencias'). 2) Intervenir formalmente en un proceso como parte, con abogado y procurador.",
+      "ejemplo": "Se le instruye del derecho que le asiste a mostrarse parte en el procedimiento.",
+      "traducciones": {
+        "en": "1) to attend in person; 2) to join the proceedings as a party",
+        "fr": "1) se présenter ; 2) se constituer partie (civile)",
+        "de": "1) persönlich erscheinen; 2) sich dem Verfahren als Partei (Nebenkläger) anschließen",
+        "nl": "1) zich melden; 2) zich als partij stellen / zich voegen in het strafproces",
+        "ru": "1) явиться лично; 2) вступить в процесс в качестве стороны",
+        "uk": "1) з'явитися особисто; 2) вступити в процес як сторона"
+      },
+      "nota": "Doble sentido: fíjate en el contexto. El segundo es una decisión jurídica que el acompañante no aconseja.",
+      "revisado": false
+    },
+    {
+      "id": "ratificarse",
+      "es": "ratificarse (en la denuncia)",
+      "categoria": "verbo",
+      "definicion": "Confirmar en persona y con firma lo que se dijo o escribió antes, por ejemplo una denuncia iniciada por internet o por teléfono.",
+      "ejemplo": "Deberá personarse en la comisaría para ratificar la denuncia.",
+      "traducciones": {
+        "en": "to confirm (a statement) in person and sign it",
+        "fr": "confirmer (sa plainte) en personne",
+        "de": "(die Anzeige) persönlich bestätigen",
+        "nl": "(de aangifte) persoonlijk bevestigen",
+        "ru": "подтвердить (заявление) лично",
+        "uk": "підтвердити (заяву) особисто"
+      },
+      "nota": "No es 'ratificar' un tratado: aquí es un trámite personal.",
+      "revisado": false
+    },
+    {
+      "id": "atestado",
+      "es": "atestado",
+      "categoria": "documento",
+      "definicion": "Conjunto de documentos en los que la policía recoge la denuncia y todas sus actuaciones. Se envía al juzgado.",
+      "ejemplo": "Indique el número de atestado para cualquier consulta.",
+      "traducciones": {
+        "en": "police report / police case file (atestado)",
+        "fr": "procès-verbal de police (atestado)",
+        "de": "polizeiliche Ermittlungsakte (atestado)",
+        "nl": "proces-verbaal (atestado)",
+        "ru": "полицейский протокол, материалы полиции (atestado)",
+        "uk": "поліцейський протокол, матеріали поліції (atestado)"
+      },
+      "nota": "Guarda siempre el número de atestado: es la referencia para el seguro y para preguntar después.",
+      "revisado": false
+    },
+    {
+      "id": "diligencias",
+      "es": "diligencia / diligencias",
+      "categoria": "documento",
+      "definicion": "Cada actuación documentada de la policía o del juzgado (de comparecencia, de información de derechos, de inspección…). En plural, el conjunto de actuaciones.",
+      "ejemplo": "Diligencia de información de derechos al perjudicado.",
+      "traducciones": {
+        "en": "recorded procedural step(s) / proceedings",
+        "fr": "acte(s) de procédure",
+        "de": "Ermittlungshandlung(en) / Protokollvermerk",
+        "nl": "proceshandeling(en)",
+        "ru": "процессуальное(ые) действие(я)",
+        "uk": "процесуальна(і) дія(ї)"
+      },
+      "nota": "Falso amigo: no es 'diligence' (en/fr) en el sentido de esmero.",
+      "revisado": false
+    },
+    {
+      "id": "diligencias_previas",
+      "es": "diligencias previas (DP)",
+      "categoria": "tramite",
+      "definicion": "Fase de investigación que abre el juzgado de instrucción cuando el hecho no es un delito leve o necesita investigarse.",
+      "ejemplo": "El juzgado ha incoado diligencias previas n.º 0000/0000.",
+      "traducciones": {
+        "en": "preliminary criminal investigation (diligencias previas)",
+        "fr": "enquête préliminaire judiciaire (diligencias previas)",
+        "de": "gerichtliches Vorermittlungsverfahren (diligencias previas)",
+        "nl": "gerechtelijk vooronderzoek (diligencias previas)",
+        "ru": "предварительное судебное расследование (diligencias previas)",
+        "uk": "попереднє судове розслідування (diligencias previas)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "inspeccion_ocular",
+      "es": "inspección técnico-ocular",
+      "categoria": "tramite",
+      "definicion": "Visita de la policía científica al lugar de los hechos para buscar huellas y otras pruebas.",
+      "ejemplo": "No limpien la zona de la puerta hasta que se practique la inspección ocular.",
+      "traducciones": {
+        "en": "crime scene examination",
+        "fr": "constatations techniques sur les lieux",
+        "de": "Tatortbesichtigung / Spurensicherung",
+        "nl": "sporenonderzoek / plaatsdelictonderzoek",
+        "ru": "осмотр места происшествия",
+        "uk": "огляд місця події"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "sustraccion",
+      "es": "sustraer / sustracción",
+      "categoria": "verbo",
+      "definicion": "Quitar algo a alguien. Término neutro de las actas que sirve tanto para hurto como para robo.",
+      "ejemplo": "Le fue sustraída la cartera mientras paseaba por el mercadillo.",
+      "traducciones": {
+        "en": "to steal / theft (neutral term)",
+        "fr": "soustraire / vol (terme neutre)",
+        "de": "entwenden / Entwendung",
+        "nl": "ontvreemden / ontvreemding",
+        "ru": "похитить / хищение",
+        "uk": "викрасти / викрадення"
+      },
+      "nota": "Que el acta diga 'sustraído' no decide aún si es hurto o robo.",
+      "revisado": false
+    },
+    {
+      "id": "hurto",
+      "es": "hurto",
+      "categoria": "concepto",
+      "definicion": "Quitar una cosa ajena sin fuerza en las cosas ni violencia o intimidación (carterista, descuido). Si no supera 400 €, en principio es delito leve.",
+      "ejemplo": "Le sacaron el móvil del bolsillo sin que lo notara: es un hurto.",
+      "traducciones": {
+        "en": "theft (without force or violence), e.g. pickpocketing",
+        "fr": "vol simple",
+        "de": "Diebstahl",
+        "nl": "(eenvoudige) diefstal",
+        "ru": "кража",
+        "uk": "крадіжка"
+      },
+      "nota": "En español coloquial se dice 'me han robado' aunque sea hurto.",
+      "revisado": false
+    },
+    {
+      "id": "robo_fuerza",
+      "es": "robo con fuerza en las cosas",
+      "categoria": "concepto",
+      "definicion": "Apoderarse de algo ajeno usando fuerza para entrar o salir: puerta o ventana forzada, escalamiento, cerradura rota.",
+      "ejemplo": "La puerta de la terraza estaba forzada: robo con fuerza en las cosas.",
+      "traducciones": {
+        "en": "burglary / theft with forced entry",
+        "fr": "vol avec effraction",
+        "de": "Einbruchdiebstahl",
+        "nl": "diefstal met braak / inbraak",
+        "ru": "кража со взломом",
+        "uk": "крадіжка зі зламом"
+      },
+      "nota": "En ruso y ucraniano no traducir como 'разбой'/'розбій', que implica violencia grave contra la persona.",
+      "revisado": false
+    },
+    {
+      "id": "robo_violencia",
+      "es": "robo con violencia o intimidación",
+      "categoria": "concepto",
+      "definicion": "Apoderarse de algo ajeno empleando violencia o amenazas contra una persona (tirón violento, amenaza con arma).",
+      "ejemplo": "Le dieron un tirón al bolso y la tiraron al suelo.",
+      "traducciones": {
+        "en": "robbery (with violence or intimidation)",
+        "fr": "vol avec violence",
+        "de": "Raub",
+        "nl": "beroving / diefstal met geweld",
+        "ru": "грабёж / разбой (с насилием или угрозой)",
+        "uk": "грабіж / розбій (із насильством або погрозою)"
+      },
+      "nota": "Inglés: theft (hurto), burglary (con fuerza, en vivienda), robbery (con violencia).",
+      "revisado": false
+    },
+    {
+      "id": "estafa",
+      "es": "estafa",
+      "categoria": "concepto",
+      "definicion": "Engañar a alguien para que entregue o transfiera dinero o bienes en su propio perjuicio.",
+      "ejemplo": "Pagó la fianza de un piso que no existía: es una estafa.",
+      "traducciones": {
+        "en": "fraud / scam",
+        "fr": "escroquerie",
+        "de": "Betrug",
+        "nl": "oplichting",
+        "ru": "мошенничество",
+        "uk": "шахрайство"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "perdida_extravio",
+      "es": "pérdida / extravío",
+      "categoria": "concepto",
+      "definicion": "Desaparición de un objeto o documento sin intervención de otra persona. No es delito, pero se denuncia para dejar constancia.",
+      "ejemplo": "Denuncia por extravío del pasaporte.",
+      "traducciones": {
+        "en": "loss",
+        "fr": "perte",
+        "de": "Verlust",
+        "nl": "verlies",
+        "ru": "утеря / потеря",
+        "uk": "втрата / загублення"
+      },
+      "nota": "Denunciar como robo lo que fue una pérdida puede ser delito (simulación de delito).",
+      "revisado": false
+    },
+    {
+      "id": "efectos",
+      "es": "efectos (relación de efectos sustraídos)",
+      "categoria": "concepto",
+      "definicion": "Los objetos (y el dinero) relacionados con el hecho. La 'relación de efectos' es la lista con su descripción y valor.",
+      "ejemplo": "Relación de efectos sustraídos: un portátil, un anillo, un reloj.",
+      "traducciones": {
+        "en": "items / property (list of stolen items)",
+        "fr": "effets / objets (liste des objets volés)",
+        "de": "Gegenstände (Liste der entwendeten Gegenstände)",
+        "nl": "voorwerpen (lijst van gestolen voorwerpen)",
+        "ru": "предметы, вещи (перечень похищенного)",
+        "uk": "предмети, речі (перелік викраденого)"
+      },
+      "nota": "Lo que no figura en la relación difícilmente lo cubrirá el seguro.",
+      "revisado": false
+    },
+    {
+      "id": "autor_desconocido",
+      "es": "autor desconocido / contra desconocidos",
+      "categoria": "formula",
+      "definicion": "Se denuncia sin saber quién cometió el hecho.",
+      "ejemplo": "Que desconoce la identidad del autor o autores de los hechos.",
+      "traducciones": {
+        "en": "unknown offender / against person(s) unknown",
+        "fr": "auteur inconnu / plainte contre X",
+        "de": "unbekannter Täter / Anzeige gegen Unbekannt",
+        "nl": "onbekende dader / aangifte tegen onbekend",
+        "ru": "неустановленное лицо",
+        "uk": "невстановлена особа"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "leida_conforme",
+      "es": "leída que le es la presente, la encuentra conforme y firma",
+      "categoria": "formula",
+      "definicion": "Fórmula de cierre: el compareciente ha leído (o le han leído) el texto, está de acuerdo y firma.",
+      "ejemplo": "Leída la presente y hallada conforme, firma en unión del Instructor.",
+      "traducciones": {
+        "en": "having read this statement, he/she agrees with its content and signs",
+        "fr": "lecture faite, persiste et signe",
+        "de": "vorgelesen, genehmigt und unterschrieben",
+        "nl": "na voorlezing volhardt hij/zij en ondertekent",
+        "ru": "прочитано, с записанным согласен(на), подписывает",
+        "uk": "прочитано, із записаним згоден(на), підписує"
+      },
+      "nota": "Clave: antes de firmar se pueden pedir correcciones. Firmar significa aceptar el texto.",
+      "revisado": false
+    },
+    {
+      "id": "copia_certificada",
+      "es": "copia (certificada) de la denuncia",
+      "categoria": "documento",
+      "definicion": "Copia que la víctima tiene derecho a recibir al presentar la denuncia. La necesita para el seguro, el banco, el consulado o los duplicados.",
+      "ejemplo": "Se le hace entrega de copia de la presente.",
+      "traducciones": {
+        "en": "(certified) copy of the police report",
+        "fr": "copie (certifiée) de la plainte / récépissé",
+        "de": "(beglaubigte) Kopie der Anzeige",
+        "nl": "(gewaarmerkt) afschrift van de aangifte",
+        "ru": "(заверенная) копия заявления",
+        "uk": "(засвідчена) копія заяви"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "victima_ofendido",
+      "es": "víctima / ofendido",
+      "categoria": "persona",
+      "definicion": "Persona que sufre directamente el daño del delito, en su persona o en su patrimonio.",
+      "ejemplo": "La víctima podrá estar acompañada por una persona de su elección.",
+      "traducciones": {
+        "en": "victim / injured party",
+        "fr": "victime",
+        "de": "Opfer / Verletzte(r)",
+        "nl": "slachtoffer",
+        "ru": "потерпевший / пострадавший",
+        "uk": "потерпілий / постраждалий"
+      },
+      "nota": "En ruso y ucraniano 'жертва' suena más dramático; en contexto procesal se usa 'потерпевший'/'потерпілий'.",
+      "revisado": false
+    },
+    {
+      "id": "perjudicado",
+      "es": "perjudicado",
+      "categoria": "persona",
+      "definicion": "Quien sufre un perjuicio por el delito, aunque no sea la víctima directa (p. ej. la empresa dueña del coche robado o la aseguradora).",
+      "ejemplo": "Diligencia de ofrecimiento de acciones al perjudicado.",
+      "traducciones": {
+        "en": "aggrieved party / injured party",
+        "fr": "partie lésée",
+        "de": "Geschädigte(r)",
+        "nl": "benadeelde (partij)",
+        "ru": "лицо, которому причинён ущерб",
+        "uk": "особа, якій завдано шкоди"
+      },
+      "nota": "A menudo víctima y perjudicado son la misma persona.",
+      "revisado": false
+    },
+    {
+      "id": "investigado",
+      "es": "investigado (antes 'imputado')",
+      "categoria": "persona",
+      "definicion": "Persona a la que se atribuye un delito durante la investigación. No significa culpable ni acusado.",
+      "ejemplo": "Se le cita en calidad de investigado, asistido de abogado.",
+      "traducciones": {
+        "en": "suspect / person under investigation",
+        "fr": "personne mise en cause / mis(e) en examen",
+        "de": "Beschuldigte(r)",
+        "nl": "verdachte",
+        "ru": "подозреваемый (лицо, в отношении которого ведётся расследование)",
+        "uk": "підозрюваний (особа, щодо якої ведеться розслідування)"
+      },
+      "nota": "'Imputado' es el término antiguo (cambió en 2015) y todavía se oye. En el juicio pasa a ser 'acusado'.",
+      "revisado": false
+    },
+    {
+      "id": "denunciado",
+      "es": "denunciado",
+      "categoria": "persona",
+      "definicion": "Persona contra la que se presenta la denuncia. En el juicio por delito leve es quien puede ser condenado.",
+      "ejemplo": "Al denunciado se le acompaña copia de la denuncia.",
+      "traducciones": {
+        "en": "reported person / defendant (in a minor offence trial)",
+        "fr": "personne visée par la plainte / prévenu(e)",
+        "de": "Angezeigte(r) / Beschuldigte(r)",
+        "nl": "aangegeven persoon / verdachte",
+        "ru": "лицо, на которое подано заявление (обвиняемый по делу о лёгком преступлении)",
+        "uk": "особа, на яку подано заяву (обвинувачений у справі про незначний злочин)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "detenido",
+      "es": "detenido / puesto a disposición judicial",
+      "categoria": "persona",
+      "definicion": "Persona privada de libertad por la policía. Debe ser puesta en libertad o llevada ante el juez en un máximo de 72 horas.",
+      "ejemplo": "El detenido fue puesto a disposición del Juzgado de Guardia.",
+      "traducciones": {
+        "en": "arrested person / brought before the judge",
+        "fr": "personne arrêtée (en garde à vue) / présentée au juge",
+        "de": "Festgenommene(r) / dem Richter vorgeführt",
+        "nl": "aangehoudene / voorgeleid aan de rechter",
+        "ru": "задержанный / доставлен к судье",
+        "uk": "затриманий / доставлений до судді"
+      },
+      "nota": "El acompañante nunca interpreta para un detenido: tiene derecho a intérprete oficial gratuito.",
+      "revisado": false
+    },
+    {
+      "id": "testigo",
+      "es": "testigo",
+      "categoria": "persona",
+      "definicion": "Persona que vio u oyó algo sobre los hechos. Tiene obligación de comparecer si se le cita y de decir verdad.",
+      "ejemplo": "Se le cita en calidad de testigo para el juicio.",
+      "traducciones": {
+        "en": "witness",
+        "fr": "témoin",
+        "de": "Zeuge / Zeugin",
+        "nl": "getuige",
+        "ru": "свидетель",
+        "uk": "свідок"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "citacion",
+      "es": "citación / cédula de citación",
+      "categoria": "documento",
+      "definicion": "Escrito del juzgado que ordena a una persona presentarse en una fecha, hora y lugar.",
+      "ejemplo": "Ha recibido una cédula de citación para el 12 de enero.",
+      "traducciones": {
+        "en": "summons",
+        "fr": "citation / convocation",
+        "de": "Ladung",
+        "nl": "oproeping (getuige) / dagvaarding (verdachte)",
+        "ru": "повестка (вызов в суд)",
+        "uk": "повістка (виклик до суду)"
+      },
+      "nota": "Lee primero la casilla 'en calidad de'.",
+      "revisado": false
+    },
+    {
+      "id": "en_calidad_de",
+      "es": "en calidad de",
+      "categoria": "formula",
+      "definicion": "Indica el papel de la persona en el procedimiento: testigo, denunciante, perjudicado, denunciado, investigado.",
+      "ejemplo": "Se le cita en calidad de TESTIGO.",
+      "traducciones": {
+        "en": "as / in the capacity of",
+        "fr": "en qualité de",
+        "de": "in der Eigenschaft als",
+        "nl": "in de hoedanigheid van",
+        "ru": "в качестве",
+        "uk": "як / у статусі"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "apercibimiento",
+      "es": "apercibimiento / bajo apercibimiento de",
+      "categoria": "formula",
+      "definicion": "Advertencia formal de las consecuencias de no cumplir lo que se ordena (multa, conducción por la policía, juicio sin su presencia).",
+      "ejemplo": "Bajo apercibimiento de multa de 200 a 2.000 euros si no comparece sin justa causa.",
+      "traducciones": {
+        "en": "formal warning (of the consequences of non-compliance)",
+        "fr": "avertissement (sous peine de…)",
+        "de": "Belehrung / Androhung (der Folgen)",
+        "nl": "waarschuwing (op straffe van…)",
+        "ru": "предупреждение (о последствиях)",
+        "uk": "попередження (про наслідки)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "justa_causa",
+      "es": "justa causa",
+      "categoria": "concepto",
+      "definicion": "Razón válida y demostrable para no cumplir una citación (enfermedad, ingreso hospitalario…). Hay que comunicarla y acreditarla.",
+      "ejemplo": "De no comparecer sin justa causa, podrá ser multado.",
+      "traducciones": {
+        "en": "good cause / valid reason",
+        "fr": "motif légitime",
+        "de": "triftiger Grund / genügende Entschuldigung",
+        "nl": "gegronde reden",
+        "ru": "уважительная причина",
+        "uk": "поважна причина"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "medios_prueba",
+      "es": "medios de prueba de que intente valerse",
+      "categoria": "formula",
+      "definicion": "Todas las pruebas que una parte quiere usar en el juicio: documentos, fotos, mensajes, informes médicos, testigos.",
+      "ejemplo": "Deberán acudir al juicio con los medios de prueba de que intenten valerse.",
+      "traducciones": {
+        "en": "the evidence one intends to rely on",
+        "fr": "les moyens de preuve dont on entend se prévaloir",
+        "de": "die Beweismittel, auf die man sich stützen will",
+        "nl": "de bewijsmiddelen waarop men zich wil beroepen",
+        "ru": "доказательства, на которые сторона намерена ссылаться",
+        "uk": "докази, на які сторона має намір посилатися"
+      },
+      "nota": "En el juicio por delito leve, si no se llevan ese día, puede que no se tengan en cuenta.",
+      "revisado": false
+    },
+    {
+      "id": "delito_leve",
+      "es": "delito leve",
+      "categoria": "concepto",
+      "definicion": "Delito de menor gravedad (p. ej. hurto o estafa de hasta 400 €, lesiones leves, amenazas leves), normalmente castigado con multa.",
+      "ejemplo": "Los hechos podrían ser constitutivos de un delito leve de hurto.",
+      "traducciones": {
+        "en": "minor criminal offence (delito leve)",
+        "fr": "infraction pénale mineure (delito leve)",
+        "de": "leichte Straftat (delito leve)",
+        "nl": "licht strafbaar feit (delito leve)",
+        "ru": "лёгкое (незначительное) преступление (delito leve)",
+        "uk": "незначний злочин (delito leve)"
+      },
+      "nota": "Sustituyó en 2015 a las antiguas 'faltas'. Sigue siendo un delito y puede generar antecedentes.",
+      "revisado": false
+    },
+    {
+      "id": "juicio_delito_leve",
+      "es": "juicio sobre delitos leves",
+      "categoria": "tramite",
+      "definicion": "Juicio rápido y sencillo ante el juzgado de instrucción para los delitos leves. Puede celebrarse durante la guardia o en pocos días.",
+      "ejemplo": "Juicio sobre delitos leves n.º 0000/0000.",
+      "traducciones": {
+        "en": "summary trial for a minor offence",
+        "fr": "audience de jugement pour infraction mineure",
+        "de": "Hauptverhandlung über eine leichte Straftat",
+        "nl": "zitting voor een licht strafbaar feit",
+        "ru": "судебное разбирательство по лёгкому преступлению",
+        "uk": "судовий розгляд справи про незначний злочин"
+      },
+      "nota": "El abogado es en general voluntario en este juicio.",
+      "revisado": false
+    },
+    {
+      "id": "juzgado_guardia",
+      "es": "juzgado de guardia",
+      "categoria": "institucion",
+      "definicion": "Juzgado de instrucción que, por turno, recibe ese día los detenidos, los atestados y las denuncias urgentes.",
+      "ejemplo": "El atestado se remitirá al Juzgado de Guardia.",
+      "traducciones": {
+        "en": "duty court (juzgado de guardia)",
+        "fr": "tribunal de permanence (juzgado de guardia)",
+        "de": "Bereitschaftsgericht (juzgado de guardia)",
+        "nl": "dienstdoende rechtbank (juzgado de guardia)",
+        "ru": "дежурный суд (juzgado de guardia)",
+        "uk": "черговий суд (juzgado de guardia)"
+      },
+      "nota": "Con la Ley Orgánica 1/2025 puede aparecer como 'Sección de Instrucción en funciones de guardia' del Tribunal de Instancia.",
+      "revisado": false
+    },
+    {
+      "id": "tribunal_instancia",
+      "es": "Tribunal de Instancia, Sección de Instrucción",
+      "categoria": "institucion",
+      "definicion": "Nombre de los antiguos juzgados de instrucción tras la reforma de la Ley Orgánica 1/2025. La Sección de Instrucción investiga los delitos y juzga los delitos leves.",
+      "ejemplo": "Tribunal de Instancia de Marbella, Sección de Instrucción, plaza n.º 3.",
+      "traducciones": {
+        "en": "Court of First Instance, Criminal Investigation Section (Tribunal de Instancia, Sección de Instrucción)",
+        "fr": "tribunal de première instance, section d'instruction (Tribunal de Instancia, Sección de Instrucción)",
+        "de": "Gericht erster Instanz, Ermittlungsabteilung (Tribunal de Instancia, Sección de Instrucción)",
+        "nl": "rechtbank van eerste aanleg, afdeling strafrechtelijk onderzoek (Tribunal de Instancia, Sección de Instrucción)",
+        "ru": "суд первой инстанции, следственная секция (Tribunal de Instancia, Sección de Instrucción)",
+        "uk": "суд першої інстанції, слідча секція (Tribunal de Instancia, Sección de Instrucción)"
+      },
+      "nota": "Verás también el nombre antiguo, 'Juzgado de Instrucción n.º X'.",
+      "revisado": false
+    },
+    {
+      "id": "ministerio_fiscal",
+      "es": "Ministerio Fiscal / fiscal",
+      "categoria": "institucion",
+      "definicion": "Órgano que acusa en defensa del interés público y que reclama la indemnización por la víctima si esta no lo hace ni renuncia.",
+      "ejemplo": "El Ministerio Fiscal ejercitará las acciones civiles si correspondiere.",
+      "traducciones": {
+        "en": "Public Prosecutor's Office / public prosecutor",
+        "fr": "ministère public / procureur",
+        "de": "Staatsanwaltschaft / Staatsanwalt",
+        "nl": "Openbaar Ministerie / officier van justitie",
+        "ru": "прокуратура / прокурор",
+        "uk": "прокуратура / прокурор"
+      },
+      "nota": "Falso amigo: ru/uk 'прокурор' y fr 'procureur' son el fiscal, no el 'procurador' español (representante procesal de la parte).",
+      "revisado": false
+    },
+    {
+      "id": "laj",
+      "es": "Letrado/a de la Administración de Justicia (LAJ)",
+      "categoria": "persona",
+      "definicion": "Funcionario del juzgado que da fe de las actuaciones y firma citaciones y diligencias. Antes se llamaba 'secretario judicial'.",
+      "ejemplo": "El Letrado de la Administración de Justicia le instruirá de sus derechos.",
+      "traducciones": {
+        "en": "court registrar / court clerk (LAJ)",
+        "fr": "greffier / greffière (LAJ)",
+        "de": "Urkundsbeamter der Geschäftsstelle / Rechtspfleger (LAJ)",
+        "nl": "griffier (LAJ)",
+        "ru": "секретарь суда (LAJ)",
+        "uk": "секретар суду (LAJ)"
+      },
+      "nota": "'Letrado' aquí no es el abogado del cliente.",
+      "revisado": false
+    },
+    {
+      "id": "ofrecimiento_acciones",
+      "es": "ofrecimiento de acciones",
+      "categoria": "tramite",
+      "definicion": "Acto en el que se informa a la víctima o perjudicado de que puede participar en el proceso penal y reclamar la devolución o indemnización, o renunciar a ello.",
+      "ejemplo": "Diligencia de información de derechos y ofrecimiento de acciones.",
+      "traducciones": {
+        "en": "notice of the right to join the proceedings and claim compensation (ofrecimiento de acciones)",
+        "fr": "information sur le droit de se constituer partie civile (ofrecimiento de acciones)",
+        "de": "Belehrung über das Recht auf Verfahrensbeteiligung und Schadensersatz (ofrecimiento de acciones)",
+        "nl": "kennisgeving van het recht zich als partij te stellen en schadevergoeding te vorderen (ofrecimiento de acciones)",
+        "ru": "разъяснение права участвовать в процессе и требовать возмещения (ofrecimiento de acciones)",
+        "uk": "роз'яснення права брати участь у процесі та вимагати відшкодування (ofrecimiento de acciones)"
+      },
+      "nota": "No es una 'oferta' de nada: es una información de derechos con casillas que hay que marcar.",
+      "revisado": false
+    },
+    {
+      "id": "accion_civil",
+      "es": "acción civil (reclamar, reservarse, renunciar)",
+      "categoria": "concepto",
+      "definicion": "Derecho a pedir la devolución de lo robado, la reparación del daño o una indemnización. Se puede reclamar en el proceso penal, reservarla para un juicio civil aparte o renunciar a ella.",
+      "ejemplo": "Se reserva la acción civil para ejercitarla en el procedimiento civil correspondiente.",
+      "traducciones": {
+        "en": "civil claim for compensation (claim / reserve / waive)",
+        "fr": "action civile (exercer / réserver / renoncer)",
+        "de": "zivilrechtlicher Anspruch auf Schadensersatz (geltend machen / vorbehalten / verzichten)",
+        "nl": "civiele vordering tot schadevergoeding (instellen / voorbehouden / afstand doen)",
+        "ru": "гражданский иск о возмещении (заявить / оставить за собой / отказаться)",
+        "uk": "цивільний позов про відшкодування (заявити / залишити за собою / відмовитися)"
+      },
+      "nota": "La renuncia debe ser 'clara y terminante' y es difícil de deshacer.",
+      "revisado": false
+    },
+    {
+      "id": "sobreseimiento",
+      "es": "sobreseimiento (provisional) y archivo",
+      "categoria": "tramite",
+      "definicion": "Decisión del juez de cerrar el procedimiento, por ejemplo porque no se conoce al autor. El provisional puede reabrirse; la víctima puede recurrirlo.",
+      "ejemplo": "Se acuerda el sobreseimiento provisional y archivo de las actuaciones.",
+      "traducciones": {
+        "en": "(provisional) dismissal / case closed",
+        "fr": "non-lieu (provisoire) / classement de l'affaire",
+        "de": "(vorläufige) Einstellung des Verfahrens",
+        "nl": "(voorlopige) seponering / buitenvervolgingstelling",
+        "ru": "(временное) прекращение производства по делу",
+        "uk": "(тимчасове) закриття провадження у справі"
+      },
+      "nota": "'Archivo' no significa siempre fin definitivo.",
+      "revisado": false
+    },
+    {
+      "id": "abogado_oficio",
+      "es": "abogado de oficio (turno de oficio)",
+      "categoria": "persona",
+      "definicion": "Abogado que asigna el Colegio de Abogados cuando la persona no designa uno, o cuando tiene derecho a asistencia jurídica gratuita.",
+      "ejemplo": "Si no designa abogado, será asistido por un abogado de oficio.",
+      "traducciones": {
+        "en": "court-appointed / legal aid lawyer",
+        "fr": "avocat(e) commis(e) d'office",
+        "de": "Pflichtverteidiger / beigeordnete(r) Anwalt/Anwältin",
+        "nl": "toegevoegde advocaat / pro-Deoadvocaat",
+        "ru": "адвокат по назначению",
+        "uk": "адвокат за призначенням"
+      },
+      "nota": "'De oficio' no siempre significa gratis: depende de que se reconozca la asistencia jurídica gratuita.",
+      "revisado": false
+    },
+    {
+      "id": "asistencia_juridica_gratuita",
+      "es": "asistencia jurídica gratuita (justicia gratuita)",
+      "categoria": "tramite",
+      "definicion": "Derecho a abogado y procurador sin coste para quien acredita falta de recursos. Las víctimas de violencia de género, terrorismo o trata la tienen con independencia de sus recursos.",
+      "ejemplo": "Puede solicitar el reconocimiento del derecho a la asistencia jurídica gratuita.",
+      "traducciones": {
+        "en": "free legal aid",
+        "fr": "aide juridictionnelle",
+        "de": "Prozesskostenhilfe / kostenlose Rechtsberatung und Vertretung",
+        "nl": "gesubsidieerde rechtsbijstand (pro Deo)",
+        "ru": "бесплатная юридическая помощь",
+        "uk": "безоплатна правова допомога"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "interprete_judicial",
+      "es": "intérprete (judicial / oficial)",
+      "categoria": "persona",
+      "definicion": "Profesional que nombra la Administración para interpretar en declaraciones y juicios. Es gratuito para víctimas, investigados y detenidos que no entienden el castellano.",
+      "ejemplo": "Tiene derecho a ser asistido gratuitamente por un intérprete.",
+      "traducciones": {
+        "en": "court interpreter",
+        "fr": "interprète judiciaire",
+        "de": "Gerichtsdolmetscher(in)",
+        "nl": "gerechtstolk / beëdigd tolk",
+        "ru": "судебный переводчик",
+        "uk": "судовий перекладач"
+      },
+      "nota": "El acompañante no es intérprete oficial. Intérprete jurado (traducciones juradas) es otra figura.",
+      "revisado": false
+    },
+    {
+      "id": "oficina_asistencia_victimas",
+      "es": "Oficina de Asistencia a las Víctimas (OAV)",
+      "categoria": "institucion",
+      "definicion": "Servicio público, gratuito y confidencial que informa y apoya a las víctimas (jurídica, psicológica y socialmente). En Andalucía se conoce como SAVA.",
+      "ejemplo": "Puede acudir a la Oficina de Asistencia a las Víctimas del partido judicial.",
+      "traducciones": {
+        "en": "Victim Support Office (Oficina de Asistencia a las Víctimas)",
+        "fr": "bureau d'aide aux victimes (Oficina de Asistencia a las Víctimas)",
+        "de": "Opferhilfestelle (Oficina de Asistencia a las Víctimas)",
+        "nl": "bureau slachtofferhulp (Oficina de Asistencia a las Víctimas)",
+        "ru": "служба помощи потерпевшим (Oficina de Asistencia a las Víctimas)",
+        "uk": "служба допомоги потерпілим (Oficina de Asistencia a las Víctimas)"
+      },
+      "nota": "Denominación andaluza SAVA pendiente de verificar.",
+      "revisado": false
+    },
+    {
+      "id": "estatuto_victima",
+      "es": "Estatuto de la víctima del delito (Ley 4/2015)",
+      "categoria": "concepto",
+      "definicion": "Ley que reconoce los derechos de las víctimas: entender y ser entendidas, ir acompañadas, información, copia de la denuncia, intérprete, asistencia y protección.",
+      "ejemplo": "De conformidad con la Ley 4/2015, del Estatuto de la víctima del delito.",
+      "traducciones": {
+        "en": "Spanish Victims of Crime Act (Ley 4/2015, Estatuto de la víctima del delito)",
+        "fr": "loi espagnole sur le statut de la victime (Ley 4/2015)",
+        "de": "spanisches Opferschutzgesetz (Ley 4/2015, Estatuto de la víctima del delito)",
+        "nl": "Spaanse wet op de positie van het slachtoffer (Ley 4/2015)",
+        "ru": "испанский закон о статусе жертвы преступления (Ley 4/2015)",
+        "uk": "іспанський закон про статус жертви злочину (Ley 4/2015)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "violencia_genero",
+      "es": "violencia de género",
+      "categoria": "concepto",
+      "definicion": "En el derecho español, la violencia que ejerce sobre una mujer su pareja o expareja, aunque no hayan convivido. Tiene juzgados y servicios especializados (016).",
+      "ejemplo": "La competencia corresponde a la Sección de Violencia sobre la Mujer.",
+      "traducciones": {
+        "en": "gender-based violence (by a partner or ex-partner against a woman)",
+        "fr": "violence de genre (violences conjugales contre une femme)",
+        "de": "geschlechtsspezifische Gewalt (Partnergewalt gegen Frauen)",
+        "nl": "gendergerelateerd geweld (partnergeweld tegen vrouwen)",
+        "ru": "гендерное насилие (насилие в отношении женщины со стороны партнёра или бывшего партнёра)",
+        "uk": "гендерно зумовлене насильство (насильство щодо жінки з боку партнера або колишнього партнера)"
+      },
+      "nota": "El concepto legal español es más estricto que el uso general del término en otros países. Derivar siempre: 016 o, si hay peligro, 112.",
+      "revisado": false
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "unidad": "07",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Una carta de la AEAT dice: \"ESTE DOCUMENTO NO ES APTO PARA EL INGRESO\" y concede diez días hábiles para alegar. ¿Qué es?",
+      "opciones": [
+        "Una liquidación provisional que hay que pagar ya",
+        "Una providencia de apremio",
+        "Una propuesta de liquidación: todavía no se paga y se puede alegar",
+        "Un acuerdo de sanción"
+      ],
+      "correcta": 2,
+      "explicacion": "La propuesta abre el trámite de alegaciones antes de la liquidación (arts. 132.3 y 99.8 LGT). El pago se exige después, con la liquidación."
+    },
+    {
+      "id": "p2",
+      "enunciado": "La clienta abrió la notificación electrónica el martes 3 de noviembre. El plazo es de diez días hábiles. ¿Cuándo empieza a contar?",
+      "opciones": [
+        "El miércoles 4 de noviembre",
+        "El martes 3 de noviembre",
+        "El día en que Hacienda firmó la carta",
+        "El lunes siguiente"
+      ],
+      "correcta": 0,
+      "explicacion": "Los plazos se cuentan desde el día siguiente al de la notificación, y en días hábiles se excluyen sábados, domingos y festivos (art. 30 Ley 39/2015)."
+    },
+    {
+      "id": "p3",
+      "enunciado": "Un cliente recibe una \"providencia de apremio\". ¿Qué le explicas?",
+      "opciones": [
+        "Que es un aviso informativo sin consecuencias",
+        "Que es urgente: la deuda no se pagó en voluntaria, ya hay recargo y, si no paga en el nuevo plazo, pueden embargarle",
+        "Que tiene diez días para alegar",
+        "Que es la devolución de la renta"
+      ],
+      "correcta": 1,
+      "explicacion": "La providencia de apremio inicia el cobro forzoso con recargos del 5, 10 o 20 % y riesgo de embargo (arts. 28 y 62.5 LGT). Derivar enseguida."
+    },
+    {
+      "id": "p4",
+      "enunciado": "Hans vive en Alemania, pasa seis semanas al año en su apartamento vacío de Fuengirola y pregunta qué tiene que presentar. ¿Qué haces?",
+      "opciones": [
+        "Le dices que, como no alquila, no tiene que presentar nada",
+        "Le rellenas tú el modelo 210 y lo presentas con tu Cl@ve",
+        "Le dices que se empadrone para no pagar",
+        "Le explicas que existe el modelo 210 por la renta imputada de los no residentes y que su asesor le dirá cómo y cuánto"
+      ],
+      "correcta": 3,
+      "explicacion": "El acompañante explica el concepto y deriva. No presenta nada en nombre del cliente ni da consejo fiscal."
+    },
+    {
+      "id": "p5",
+      "enunciado": "¿Qué afirmación sobre la residencia fiscal es correcta?",
+      "opciones": [
+        "Quien tiene TIE es siempre residente fiscal",
+        "Se es residente fiscal, entre otros supuestos, si se permanece más de 183 días del año natural en España",
+        "Estar empadronado convierte automáticamente en residente fiscal",
+        "La residencia fiscal la decide el acompañante según los días que el cliente le cuente"
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 9 Ley 35/2006: más de 183 días o núcleo de intereses económicos en España. Es distinta de la TIE y del padrón."
+    },
+    {
+      "id": "p6",
+      "enunciado": "Peter y Ann se han mudado dentro de Estepona y ya han cambiado el padrón. ¿Qué les dices sobre Hacienda?",
+      "opciones": [
+        "Que Hacienda ya lo sabe por el padrón",
+        "Que tienen que presentar el modelo 720",
+        "Que basta con decírselo al banco",
+        "Que deben comunicar el cambio de domicilio fiscal con el modelo 030 en el plazo de tres meses"
+      ],
+      "correcta": 3,
+      "explicacion": "Art. 17.2 RGAT: personas físicas no empresarias, tres meses, mediante el modelo 030 (causas 103/104)."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Iryna acaba de recibir su número de la Seguridad Social y pregunta si ya tiene médico de cabecera. ¿Qué es correcto?",
+      "opciones": [
+        "No: el número la identifica en la Seguridad Social; la asistencia sanitaria depende del alta o del reconocimiento del derecho, y la tarjeta se pide en el centro de salud",
+        "Sí, el número de afiliación da derecho automático a médico",
+        "Sí, pero solo si tiene la Tarjeta Sanitaria Europea",
+        "No, tiene que pedirlo al SEPE"
+      ],
+      "correcta": 0,
+      "explicacion": "Número de afiliación, alta y tarjeta sanitaria son cosas distintas (art. 21 RD 84/1996)."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Un pensionista británico residente en Mijas necesita acceder a la sanidad pública española a cargo de su país. ¿Qué documento entra en juego?",
+      "opciones": [
+        "La Tarjeta Sanitaria Europea",
+        "El informe de vida laboral",
+        "El formulario S1, que emite su país y se registra en el INSS",
+        "El modelo 030"
+      ],
+      "correcta": 2,
+      "explicacion": "El S1 lo expide el país que paga la pensión; la TSE es solo para estancias temporales."
+    },
+    {
+      "id": "p9",
+      "enunciado": "En la vida laboral de Sophie la columna \"C.T.P. %\" pone 500. ¿Qué significa?",
+      "opciones": [
+        "Que tenía un contrato a tiempo parcial del 50 % de la jornada",
+        "Que cobraba 500 € al mes",
+        "Que trabajó 500 días",
+        "Que es el código de su empresa"
+      ],
+      "correcta": 0,
+      "explicacion": "El coeficiente de tiempo parcial se expresa en milésimas: 500 = 50 %."
+    },
+    {
+      "id": "p10",
+      "enunciado": "Olga te pide: \"Dime tú si alego o pago, que te fías más que el asesor\". ¿Qué respondes?",
+      "opciones": [
+        "\"Alegue siempre, nunca se pierde nada\"",
+        "\"Pague y olvídese\"",
+        "\"Firmo yo la alegación para que vaya más rápido\"",
+        "\"Yo le explico qué dice la carta, el plazo y lo que pasa en cada caso; la decisión es suya, con su asesor. ¿Llamamos hoy a su gestoría?\""
+      ],
+      "correcta": 3,
+      "explicacion": "El acompañante no asesora ni firma por el cliente: explica el lenguaje y los plazos y deriva."
+    }
+  ]
+}

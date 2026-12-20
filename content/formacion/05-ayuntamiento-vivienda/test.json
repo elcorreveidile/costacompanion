@@ -1,0 +1,125 @@
+{
+  "unidad": "05",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Un cliente debe presentar en extranjería un documento que acredite que vive en Marbella desde hace tres años. ¿Qué le pides en el ayuntamiento?",
+      "opciones": [
+        "Un volante de empadronamiento colectivo actual",
+        "Un certificado de empadronamiento histórico",
+        "Una copia de la hoja padronal que firmó al inscribirse",
+        "El último recibo del IBI"
+      ],
+      "correcta": 1,
+      "explicacion": "Extranjería exige un documento con valor de documento público (certificado), y para acreditar antigüedad hace falta el histórico, con las fechas de alta y cambios."
+    },
+    {
+      "id": "p2",
+      "enunciado": "Un cliente ruso con residencia temporal recibe una carta que dice: 'Se declara la caducidad de su inscripción padronal'. ¿Qué significa?",
+      "opciones": [
+        "Que su permiso de residencia ha caducado",
+        "Que debe pagar una multa por no renovar",
+        "Que el ayuntamiento le ha dado de baja del padrón por no renovar la inscripción en el plazo de dos años",
+        "Que debe cambiar de domicilio"
+      ],
+      "correcta": 2,
+      "explicacion": "Los extranjeros no comunitarios sin residencia de larga duración deben renovar el padrón cada dos años; si no, el ayuntamiento puede declarar la caducidad (art. 16.1 LBRL). No afecta directamente al permiso de residencia."
+    },
+    {
+      "id": "p3",
+      "enunciado": "Una providencia de apremio del IBI se notificó el 18 de febrero. Según el documento, ¿hasta cuándo puede pagar el cliente con el recargo del 10 %?",
+      "opciones": [
+        "Hasta el 5 de marzo (o el siguiente día hábil)",
+        "Hasta el 20 de febrero",
+        "Hasta el 18 de marzo, un mes después",
+        "Hasta el 20 de marzo"
+      ],
+      "correcta": 0,
+      "explicacion": "Notificación entre el 16 y el último día del mes: hasta el día 5 del mes siguiente, o el inmediato hábil siguiente (art. 62.5 LGT)."
+    },
+    {
+      "id": "p4",
+      "enunciado": "El cliente dice: 'Me han puesto una multa del 20 % por el IBI'. La carta es una providencia de apremio con recargo del 10 %. ¿Qué le explicas?",
+      "opciones": [
+        "Que tiene razón: es una multa y debe recurrirla",
+        "Que es la misma deuda del IBI con un recargo del 10 % si paga en el plazo que indica la carta; si no paga en ese plazo, pasa al 20 % más intereses y pueden embargarle",
+        "Que el 10 % y el 20 % se suman y deberá pagar un 30 %",
+        "Que no se preocupe, que el recargo se anula si paga con tarjeta"
+      ],
+      "correcta": 1,
+      "explicacion": "El recargo no es una sanción nueva; los recargos del periodo ejecutivo (5, 10 o 20 %) no se suman, se aplica uno u otro según cuándo se pague (art. 28 LGT)."
+    },
+    {
+      "id": "p5",
+      "enunciado": "Un contrato de alquiler de vivienda habitual dice 'duración: un año'. El arrendador es una persona física. ¿Qué le explicas al inquilino?",
+      "opciones": [
+        "Que al año tendrá que irse si el propietario lo pide",
+        "Que el contrato es nulo porque la ley exige cinco años",
+        "Que, salvo que él avise de que no quiere renovar con 30 días, el contrato se prorroga cada año hasta cinco años, con algunas excepciones legales",
+        "Que la duración depende de lo que decida la agencia"
+      ],
+      "correcta": 2,
+      "explicacion": "Art. 9 LAU: prórroga obligatoria anual hasta cinco años (siete si el arrendador es persona jurídica), salvo que el inquilino comunique con 30 días que no renueva. Se mencionan las excepciones sin interpretarlas."
+    },
+    {
+      "id": "p6",
+      "enunciado": "En la agencia, el cliente pregunta si debe firmar el contrato porque 'le parece caro'. ¿Qué haces?",
+      "opciones": [
+        "Le dices que firme, que los precios en la Costa del Sol son así",
+        "Le dices que no firme y que busques otro piso",
+        "Negocias tú directamente el precio con la agencia",
+        "Le explicas las cláusulas tal como están escritas y le dices que la decisión es suya; si tiene dudas sobre su legalidad, que consulte con un abogado o con la OMIC antes de firmar"
+      ],
+      "correcta": 3,
+      "explicacion": "El acompañante no aconseja firmar ni no firmar ni negocia por su cuenta: explica con fidelidad y deriva cuando hay dudas jurídicas."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Cláusula: 'Serán de cuenta del arrendatario los gastos de comunidad, cuyo importe anual a la fecha del contrato asciende a 1.200 €'. ¿Qué significa?",
+      "opciones": [
+        "Que el inquilino paga la comunidad; a la firma son 1.200 € al año",
+        "Que el propietario paga la comunidad y la descuenta de la fianza",
+        "Que el inquilino debe pagar 1.200 € al firmar",
+        "Que la comunidad cobra 1.200 € de derrama"
+      ],
+      "correcta": 0,
+      "explicacion": "'Ser de cuenta de' = pagarlo. La LAU exige que el pacto conste por escrito con el importe anual a la fecha del contrato (art. 20)."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Esta noche se ha ido la luz en todo el edificio de una clienta. ¿A quién debe llamar?",
+      "opciones": [
+        "A la comercializadora con la que tiene el contrato",
+        "A la distribuidora de su zona (teléfono de averías de la factura)",
+        "Al ayuntamiento",
+        "A la OMIC"
+      ],
+      "correcta": 1,
+      "explicacion": "Las averías y cortes en la red los gestiona la distribuidora; la comercializadora vende la energía y factura."
+    },
+    {
+      "id": "p9",
+      "enunciado": "Una clienta jubilada con pocos ingresos tiene un contrato de luz en el mercado libre y pregunta por el bono social. ¿Qué le explicas?",
+      "opciones": [
+        "Que el bono social se aplica automáticamente a todos los jubilados",
+        "Que el bono social solo existe para el gas",
+        "Que el bono social exige tener el PVPC con una comercializadora de referencia y cumplir requisitos; que puede informarse en esas compañías o en servicios sociales",
+        "Que debe cambiar de compañía hoy mismo para ahorrar"
+      ],
+      "correcta": 2,
+      "explicacion": "El bono social está ligado al PVPC con comercializadora de referencia y a requisitos de vulnerabilidad. El acompañante informa de la condición y deriva, sin recomendar el cambio."
+    },
+    {
+      "id": "p10",
+      "enunciado": "En la convocatoria de la junta de propietarios pone: 'primera convocatoria 18:00, segunda convocatoria 18:30'. La clienta pregunta si es otra reunión otro día. ¿Qué le dices?",
+      "opciones": [
+        "Que sí, que la segunda reunión será otro día",
+        "Que la segunda convocatoria solo es para los morosos",
+        "Que solo puede votar si va a las 18:00",
+        "Que es la misma reunión: si a las 18:00 no hay suficientes propietarios, se celebra a las 18:30 con los que haya, y los acuerdos valen"
+      ],
+      "correcta": 3,
+      "explicacion": "Art. 16 LPH: en segunda convocatoria la junta se celebra sin quórum, y puede ser el mismo día media hora después de la primera."
+    }
+  ]
+}

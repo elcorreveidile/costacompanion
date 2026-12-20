@@ -1,0 +1,53 @@
+# Curso de formación de acompañantes lingüísticos
+
+Curso obligatorio para darse de alta como acompañante en Costa Companion.
+Online, más una sesión en vivo con la formadora. En español, con un glosario
+en los idiomas de cada acompañante.
+
+Diseño común de todas las unidades: [GUIA-DEL-CURSO.md](GUIA-DEL-CURSO.md).
+
+## Unidades
+
+| N.º | Unidad | Horas | Glosario | Carpeta |
+|---|---|---|---|---|
+| 00 | El acompañante lingüístico: papel, ética y técnica | 2,5 | 46 | `00-papel-del-acompanante/` |
+| 01 | El lenguaje administrativo: claves comunes | 4 | 50 | `01-lenguaje-administrativo/` |
+| 02 | Extranjería | 2,5 | 53 | `02-extranjeria/` |
+| 03 | Policía, denuncias y juzgado de guardia | 2,5 | 50 | `03-policia-denuncias/` |
+| 04 | Sanidad | 4 | 50 | `04-sanidad/` |
+| 05 | Ayuntamiento, padrón, vivienda y suministros | 2,5 | 50 | `05-ayuntamiento-vivienda/` |
+| 06 | Tráfico, vehículos e ITV | 2,5 | 50 | `06-trafico-itv/` |
+| 07 | Hacienda y Seguridad Social | 3 | 50 | `07-hacienda-seguridad-social/` |
+| 08 | Notaría, registros y justicia civil | 3 | 49 | `08-notaria-justicia/` |
+| 09 | Escolarización y educación | 2,5 | 45 | `09-escolarizacion/` |
+| 10 | Banca, seguros y consumo | 2,5 | 50 | `10-banca-seguros-consumo/` |
+| — | Sesión en vivo (con la formadora) | 2 | — | `sesion-en-vivo/guion-sesion.md` |
+| — | Evaluación final | 1 | — | `sesion-en-vivo/evaluacion-final.md` |
+| | **Total** | **34,5** (31,5 online + 2 en vivo + 1 evaluación) | **543** | |
+
+Cada unidad: `unidad.md` (contenido), `documentos/` (documentos recreados,
+sin validez oficial), `ejercicios.md`, `solucionario.md` (solo formadora),
+`glosario.json` y `test.json` (aprobado: 8/10).
+
+## Políticas de Costa Companion que el curso da por supuestas (pendientes de decidir)
+
+- El acompañante nunca interpreta para un detenido ni en un juicio (unidad 03).
+- Si puede actuar como intérprete designado por el cliente en una escritura
+  notarial (art. 150 del Reglamento Notarial; unidad 08).
+- Si puede firmar en un hospital como «persona que facilita la comunicación»
+  (unidad 04).
+- Si puede actuar como representante del cliente (apoderamiento *apud acta*;
+  unidad 01).
+- Regalos y propinas, recomendación de profesionales y comisiones de
+  terceros (unidad 00).
+- Quién es responsable del tratamiento de los documentos del cliente:
+  la política de privacidad dice que la plataforma es «encargada» (unidad 00).
+- Cómo comunica el acompañante una brecha de seguridad y en qué plazo.
+- Qué hacer si el cliente insiste en declarar hechos falsos (unidad 03).
+
+## Estado
+
+Borrador. Antes de publicar:
+- Revisión de contenido por Javier.
+- Revisión de los glosarios por hablantes nativos (`"revisado": false`).
+- Verificar los puntos de "Pendiente de verificar" de cada unidad.

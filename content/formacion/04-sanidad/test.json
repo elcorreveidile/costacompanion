@@ -1,0 +1,125 @@
+{
+  "unidad": "04",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Un informe de alta dice: 'Furosemida 40 mg: 1-½-0'. ¿Qué le trasladas al cliente?",
+      "opciones": [
+        "Un comprimido y medio por la mañana.",
+        "Un comprimido en el desayuno, medio en la comida y nada en la cena.",
+        "Un comprimido cada medio día.",
+        "Uno o medio comprimido según cómo se encuentre."
+      ],
+      "correcta": 1,
+      "explicacion": "Las tres posiciones son desayuno-comida-cena. 1-½-0 = uno en el desayuno, medio en la comida, ninguno en la cena."
+    },
+    {
+      "id": "p2",
+      "enunciado": "En la anamnesis del informe pone: 'Niega dolor torácico'. ¿Qué significa?",
+      "opciones": [
+        "Que el paciente se negó a que le exploraran el pecho.",
+        "Que el médico sospecha que el paciente oculta el dolor.",
+        "Que el paciente dice que no tiene dolor en el pecho.",
+        "Que el médico ha descartado un infarto con pruebas."
+      ],
+      "correcta": 2,
+      "explicacion": "'Niega' en un informe médico es la fórmula para registrar que el paciente dice no tener ese síntoma. No implica rechazo ni sospecha."
+    },
+    {
+      "id": "p3",
+      "enunciado": "Tu cliente, residente en Marbella, quiere ir directamente al cardiólogo de la sanidad pública. ¿Qué le explicas?",
+      "opciones": [
+        "Que en la pública debe pasar antes por su médico de familia, que le derivará si lo considera necesario.",
+        "Que pida cita con el cardiólogo en la app con su tarjeta sanitaria.",
+        "Que vaya a urgencias del hospital y pida que le vea el cardiólogo.",
+        "Que con la Tarjeta Sanitaria Europea puede ir a cualquier especialista."
+      ],
+      "correcta": 0,
+      "explicacion": "La atención primaria es la puerta de entrada; al especialista se llega normalmente por derivación del médico de familia."
+    },
+    {
+      "id": "p4",
+      "enunciado": "Un pensionista neerlandés que se ha mudado a Estepona quiere médico de familia en la pública. ¿Cuál es el camino habitual?",
+      "opciones": [
+        "Presentar la Tarjeta Sanitaria Europea en el centro de salud.",
+        "Contratar un seguro privado sin copagos.",
+        "Pedir el formulario S1 en su país, registrarlo en el INSS y, con el documento del INSS y el padrón, darse de alta en el centro de salud.",
+        "Firmar un convenio especial desde el primer día."
+      ],
+      "correcta": 2,
+      "explicacion": "La TSE es para estancias temporales. El pensionista de la UE residente se da de alta con su S1 registrado en el INSS."
+    },
+    {
+      "id": "p5",
+      "enunciado": "Antes de una colonoscopia, el cliente te pide: 'Firma tú el consentimiento, que lo entiendes mejor que yo'. ¿Qué haces?",
+      "opciones": [
+        "Firmas como testigo para ayudarle.",
+        "Le explicas que no puedes firmar por él; le ayudas a entender el documento y que pregunte sus dudas al médico.",
+        "Firmas tú y escribes 'en nombre de' al lado.",
+        "Le dices que no hace falta leerlo, que es un trámite."
+      ],
+      "correcta": 1,
+      "explicacion": "Firma el paciente o, si no puede decidir, su representante. El acompañante nunca firma ni sustituye la decisión del paciente."
+    },
+    {
+      "id": "p6",
+      "enunciado": "La pediatra dice: 'Ibuprofeno 5 ml cada 8 horas si fiebre de más de 38'. La madre dice que en su país le da '200'. ¿Qué haces?",
+      "opciones": [
+        "Le dices a la madre que 200 mg es lo mismo y que siga como en su país.",
+        "Calculas tú la dosis según el peso del niño.",
+        "No dices nada: la pediatra ya ha dado la pauta.",
+        "Trasladas a la pediatra lo que dice la madre, tal cual, y repites a la madre la pauta que confirme la pediatra en ml."
+      ],
+      "correcta": 3,
+      "explicacion": "Un número sin unidad es ambiguo. No interpretas ni calculas: trasladas la duda al profesional y repites la pauta confirmada con la unidad de la jeringa."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Una analítica marca la creatinina con una 'H'. El hijo del paciente te pregunta si su padre tiene una enfermedad de riñón. ¿Qué respondes?",
+      "opciones": [
+        "'La H significa que el valor está por encima del rango de referencia; qué supone para su padre lo tiene que explicar el médico.'",
+        "'Sí, eso es insuficiencia renal.'",
+        "'No se preocupe, es normal a su edad.'",
+        "'La H significa que es un valor sano (healthy).'"
+      ],
+      "correcta": 0,
+      "explicacion": "H = alto (high). Un valor fuera de rango no es un diagnóstico; el acompañante no interpreta resultados ni tranquiliza sin base."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Un cliente ruso dice que 'tiene angina' (ангина). ¿Qué es lo más prudente?",
+      "opciones": [
+        "Decir al médico que el paciente tiene angina de pecho.",
+        "Decir al médico que tiene amigdalitis.",
+        "Trasladar que el paciente dice tener 'ангина' y aclarar con él los síntomas (garganta o pecho), porque en ruso suele referirse a la amigdalitis.",
+        "No traducirlo, porque es un término médico."
+      ],
+      "correcta": 2,
+      "explicacion": "Falso amigo: en ruso, alemán o francés 'angina/angine' suele ser amigdalitis; en español 'angina de pecho' es dolor cardíaco. Se aclara, no se supone."
+    },
+    {
+      "id": "p9",
+      "enunciado": "La hija de un paciente alemán con deterioro cognitivo te pide que no le traduzcas a su padre lo que diga el neurólogo. ¿Qué haces?",
+      "opciones": [
+        "Le haces caso, porque ella es quien ha contratado el servicio.",
+        "Traduces solo a la hija y le resumes después al padre.",
+        "Lo traduces todo a escondidas para no crear un conflicto.",
+        "Le explicas que trasladas lo que se dice en la consulta y planteas su petición al médico, que decidirá cómo informar al paciente."
+      ],
+      "correcta": 3,
+      "explicacion": "El paciente es el titular de la información (art. 5 Ley 41/2002) y se le informa según su capacidad de comprensión. Cómo hacerlo lo decide el médico, no el acompañante ni la familia."
+    },
+    {
+      "id": "p10",
+      "enunciado": "El hospital ofrece su servicio de interpretación telefónica para explicar el consentimiento de una operación. Tu cliente prefiere que lo hagas tú. ¿Qué es lo correcto?",
+      "opciones": [
+        "Facilitar que se use el servicio del hospital para el consentimiento y quedarte para apoyar antes y después (preguntas, explicar el documento ya entregado).",
+        "Rechazar el servicio del hospital, porque el cliente paga por ti.",
+        "Usar el servicio del hospital y corregir al intérprete cuando no estés de acuerdo.",
+        "Irte, porque ya no haces falta."
+      ],
+      "correcta": 0,
+      "explicacion": "En el consentimiento informado, si el hospital provee intérprete, el acompañante no lo sustituye. Su papel es complementario."
+    }
+  ]
+}

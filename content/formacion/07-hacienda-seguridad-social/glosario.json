@@ -1,0 +1,855 @@
+{
+  "unidad": "07",
+  "terminos": [
+    {
+      "id": "aeat",
+      "es": "Agencia Estatal de Administración Tributaria (AEAT)",
+      "categoria": "institucion",
+      "definicion": "La administración del Estado que gestiona los impuestos estatales; en lenguaje común, \"Hacienda\".",
+      "ejemplo": "La AEAT le ha enviado una notificación a la DEHú.",
+      "traducciones": {
+        "en": "Spanish Tax Agency (Agencia Tributaria, AEAT)",
+        "fr": "Agence fiscale espagnole (Agencia Tributaria, AEAT)",
+        "de": "Spanische Steuerbehörde (Agencia Tributaria, AEAT)",
+        "nl": "Spaanse belastingdienst (Agencia Tributaria, AEAT)",
+        "ru": "Налоговое агентство Испании (Agencia Tributaria, AEAT)",
+        "uk": "Податкова агенція Іспанії (Agencia Tributaria, AEAT)"
+      },
+      "nota": "No confundir con la Agencia Tributaria de Andalucía ni con el ayuntamiento.",
+      "revisado": false
+    },
+    {
+      "id": "agencia_tributaria_andalucia",
+      "es": "Agencia Tributaria de Andalucía (ATA)",
+      "categoria": "institucion",
+      "definicion": "Administración autonómica que gestiona impuestos cedidos como Transmisiones Patrimoniales y Sucesiones y Donaciones.",
+      "ejemplo": "El impuesto de sucesiones se presenta ante la Agencia Tributaria de Andalucía.",
+      "traducciones": {
+        "en": "Andalusian Regional Tax Agency (Agencia Tributaria de Andalucía)",
+        "fr": "Agence fiscale régionale d'Andalousie (Agencia Tributaria de Andalucía)",
+        "de": "Andalusische Regionalsteuerbehörde (Agencia Tributaria de Andalucía)",
+        "nl": "Andalusische regionale belastingdienst (Agencia Tributaria de Andalucía)",
+        "ru": "Налоговое агентство Андалусии (Agencia Tributaria de Andalucía)",
+        "uk": "Податкова агенція Андалусії (Agencia Tributaria de Andalucía)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "obligado_tributario",
+      "es": "obligado tributario",
+      "categoria": "persona",
+      "definicion": "La persona o entidad que tiene obligaciones fiscales; en las cartas, es el destinatario.",
+      "ejemplo": "El obligado tributario deberá aportar la documentación requerida.",
+      "traducciones": {
+        "en": "taxpayer",
+        "fr": "contribuable (obligé fiscal)",
+        "de": "Steuerpflichtiger",
+        "nl": "belastingplichtige",
+        "ru": "налогоплательщик",
+        "uk": "платник податків"
+      },
+      "nota": "También aparecen \"contribuyente\" y \"sujeto pasivo\" con matices técnicos.",
+      "revisado": false
+    },
+    {
+      "id": "residencia_fiscal",
+      "es": "residencia fiscal",
+      "categoria": "concepto",
+      "definicion": "Condición de quien, para Hacienda, vive en España: más de 183 días al año o el centro de sus intereses económicos aquí.",
+      "ejemplo": "Para obtener el certificado debe acreditar su residencia fiscal en España.",
+      "traducciones": {
+        "en": "tax residence",
+        "fr": "résidence fiscale",
+        "de": "steuerliche Ansässigkeit (steuerlicher Wohnsitz)",
+        "nl": "fiscale woonplaats",
+        "ru": "налоговое резидентство",
+        "uk": "податкове резидентство"
+      },
+      "nota": "No es lo mismo que la residencia legal (TIE) ni que el empadronamiento.",
+      "revisado": false
+    },
+    {
+      "id": "regla_183_dias",
+      "es": "regla de los 183 días",
+      "categoria": "concepto",
+      "definicion": "Criterio de la Ley del IRPF: quien permanece más de 183 días en el año natural en España es residente fiscal.",
+      "ejemplo": "Este año ha pasado más de 183 días aquí, según dice su gestoría.",
+      "traducciones": {
+        "en": "183-day rule",
+        "fr": "règle des 183 jours",
+        "de": "183-Tage-Regel",
+        "nl": "183-dagenregel",
+        "ru": "правило 183 дней",
+        "uk": "правило 183 днів"
+      },
+      "nota": "La ley dice \"más de 183 días\" y se computan las ausencias esporádicas. Otros países tienen reglas distintas.",
+      "revisado": false
+    },
+    {
+      "id": "no_residente",
+      "es": "no residente (fiscal)",
+      "categoria": "persona",
+      "definicion": "Persona que no es residente fiscal en España; tributa solo por lo que obtiene en España, por el IRNR.",
+      "ejemplo": "Como no residente, debe presentar el modelo 210 por su apartamento.",
+      "traducciones": {
+        "en": "non-resident (for tax purposes)",
+        "fr": "non-résident (fiscal)",
+        "de": "beschränkt Steuerpflichtiger (Nichtansässiger)",
+        "nl": "niet-ingezetene (buitenlands belastingplichtige)",
+        "ru": "налоговый нерезидент",
+        "uk": "податковий нерезидент"
+      },
+      "nota": "Un no residente fiscal puede tener una vivienda en España y estar empadronado.",
+      "revisado": false
+    },
+    {
+      "id": "nif",
+      "es": "Número de Identificación Fiscal (NIF)",
+      "categoria": "documento",
+      "definicion": "Número que identifica a cada persona ante Hacienda; para un extranjero con NIE, el NIE hace de NIF.",
+      "ejemplo": "Indique el NIF en la casilla 01.",
+      "traducciones": {
+        "en": "Tax Identification Number (NIF)",
+        "fr": "numéro d'identification fiscale (NIF)",
+        "de": "Steueridentifikationsnummer (NIF)",
+        "nl": "fiscaal identificatienummer (NIF)",
+        "ru": "налоговый идентификационный номер (NIF)",
+        "uk": "податковий ідентифікаційний номер (NIF)"
+      },
+      "nota": "No confundir con la Steuer-ID alemana, el NI number británico o el ИНН/РНОКПП del cliente.",
+      "revisado": false
+    },
+    {
+      "id": "irpf",
+      "es": "Impuesto sobre la Renta de las Personas Físicas (IRPF)",
+      "categoria": "concepto",
+      "definicion": "Impuesto que pagan los residentes fiscales por sus ingresos del año (trabajo, pensiones, alquileres, intereses…).",
+      "ejemplo": "La declaración del IRPF se presenta en la campaña de la renta.",
+      "traducciones": {
+        "en": "Personal Income Tax (IRPF)",
+        "fr": "impôt sur le revenu des personnes physiques (IRPF)",
+        "de": "Einkommensteuer (IRPF)",
+        "nl": "inkomstenbelasting (IRPF)",
+        "ru": "налог на доходы физических лиц (IRPF)",
+        "uk": "податок на доходи фізичних осіб (IRPF)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "irnr",
+      "es": "Impuesto sobre la Renta de No Residentes (IRNR)",
+      "categoria": "concepto",
+      "definicion": "Impuesto que pagan los no residentes por las rentas obtenidas en España.",
+      "ejemplo": "El alquiler del piso tributa por el IRNR.",
+      "traducciones": {
+        "en": "Non-Resident Income Tax (IRNR)",
+        "fr": "impôt sur le revenu des non-résidents (IRNR)",
+        "de": "Einkommensteuer für Nichtansässige (IRNR)",
+        "nl": "inkomstenbelasting voor niet-ingezetenen (IRNR)",
+        "ru": "налог на доходы нерезидентов (IRNR)",
+        "uk": "податок на доходи нерезидентів (IRNR)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "declaracion_renta",
+      "es": "declaración de la renta",
+      "categoria": "tramite",
+      "definicion": "Autoliquidación anual del IRPF en la que se declaran los ingresos y se calcula si sale a pagar o a devolver.",
+      "ejemplo": "Este año la declaración le sale a devolver.",
+      "traducciones": {
+        "en": "income tax return",
+        "fr": "déclaration de revenus",
+        "de": "Einkommensteuererklärung",
+        "nl": "aangifte inkomstenbelasting",
+        "ru": "декларация о доходах",
+        "uk": "податкова декларація про доходи"
+      },
+      "nota": "\"Sale a pagar / sale a devolver\" son fórmulas coloquiales frecuentes.",
+      "revisado": false
+    },
+    {
+      "id": "borrador",
+      "es": "borrador de la declaración",
+      "categoria": "documento",
+      "definicion": "Propuesta de declaración que prepara Hacienda con los datos que tiene; el contribuyente debe revisarla antes de presentarla.",
+      "ejemplo": "Revise el borrador antes de confirmarlo en Renta Web.",
+      "traducciones": {
+        "en": "draft tax return",
+        "fr": "projet de déclaration (déclaration préremplie)",
+        "de": "Entwurf der Steuererklärung (vorausgefüllte Erklärung)",
+        "nl": "concept-aangifte (vooraf ingevulde aangifte)",
+        "ru": "черновик декларации",
+        "uk": "проєкт декларації"
+      },
+      "nota": "Que lo prepare Hacienda no la hace responsable de los errores.",
+      "revisado": false
+    },
+    {
+      "id": "modelo_030",
+      "es": "modelo 030",
+      "categoria": "documento",
+      "definicion": "Formulario de Hacienda para personas que no son empresarios ni profesionales: alta en el censo, NIF, cambio de domicilio y de datos personales.",
+      "ejemplo": "Comunique su nuevo domicilio con el modelo 030.",
+      "traducciones": {
+        "en": "Form 030 (census registration and change of address)",
+        "fr": "modèle 030 (déclaration de recensement et changement d'adresse)",
+        "de": "Formular 030 (Meldung an das Steuerregister, Adressänderung)",
+        "nl": "formulier 030 (inschrijving en adreswijziging)",
+        "ru": "форма 030 (регистрация и изменение адреса)",
+        "uk": "форма 030 (реєстрація та зміна адреси)"
+      },
+      "nota": "Los autónomos usan el 036/037, no el 030.",
+      "revisado": false
+    },
+    {
+      "id": "modelo_210",
+      "es": "modelo 210",
+      "categoria": "documento",
+      "definicion": "Autoliquidación del IRNR para no residentes sin establecimiento permanente; por ejemplo, por un piso en España.",
+      "ejemplo": "Su asesor presentará el modelo 210 por la renta imputada.",
+      "traducciones": {
+        "en": "Form 210 (non-resident income tax return)",
+        "fr": "modèle 210 (déclaration d'impôt des non-résidents)",
+        "de": "Formular 210 (Steuererklärung für Nichtansässige)",
+        "nl": "formulier 210 (aangifte niet-ingezetenen)",
+        "ru": "форма 210 (декларация нерезидента)",
+        "uk": "форма 210 (декларація нерезидента)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "modelo_720",
+      "es": "modelo 720",
+      "categoria": "documento",
+      "definicion": "Declaración informativa de bienes y derechos en el extranjero que deben presentar algunos residentes fiscales.",
+      "ejemplo": "Pregunte a su asesor si debe presentar el modelo 720.",
+      "traducciones": {
+        "en": "Form 720 (informative return on assets abroad)",
+        "fr": "modèle 720 (déclaration des biens à l'étranger)",
+        "de": "Formular 720 (Erklärung über Auslandsvermögen)",
+        "nl": "formulier 720 (aangifte buitenlandse bezittingen)",
+        "ru": "форма 720 (декларация об имуществе за рубежом)",
+        "uk": "форма 720 (декларація про майно за кордоном)"
+      },
+      "nota": "Tema delicado: el acompañante nunca dice si a un cliente le corresponde.",
+      "revisado": false
+    },
+    {
+      "id": "renta_imputada",
+      "es": "renta imputada (imputación de rentas inmobiliarias)",
+      "categoria": "concepto",
+      "definicion": "Renta que la ley presume por ser propietario de un inmueble urbano que no está alquilado ni es la vivienda habitual.",
+      "ejemplo": "Aunque no lo alquile, el piso genera una renta imputada.",
+      "traducciones": {
+        "en": "deemed (imputed) income from property",
+        "fr": "revenu imputé (revenu foncier présumé)",
+        "de": "fiktives Einkommen aus Immobilienbesitz (unterstelltes Einkommen)",
+        "nl": "fictief inkomen uit onroerend goed",
+        "ru": "условный (вменённый) доход от недвижимости",
+        "uk": "умовний дохід від нерухомості"
+      },
+      "nota": "Muchos sistemas fiscales no tienen esta figura: explicar el concepto, no solo traducirlo.",
+      "revisado": false
+    },
+    {
+      "id": "convenio_doble_imposicion",
+      "es": "convenio para evitar la doble imposición (CDI)",
+      "categoria": "documento",
+      "definicion": "Tratado entre dos países que decide dónde tributa cada tipo de renta para no pagar dos veces.",
+      "ejemplo": "Según el convenio con Alemania, esa pensión podría tributar allí.",
+      "traducciones": {
+        "en": "double taxation agreement (DTA / tax treaty)",
+        "fr": "convention fiscale de non-double imposition",
+        "de": "Doppelbesteuerungsabkommen (DBA)",
+        "nl": "belastingverdrag (verdrag ter voorkoming van dubbele belasting)",
+        "ru": "соглашение об избежании двойного налогообложения",
+        "uk": "конвенція про уникнення подвійного оподаткування"
+      },
+      "nota": "Su aplicación concreta es materia de asesor fiscal.",
+      "revisado": false
+    },
+    {
+      "id": "certificado_residencia_fiscal",
+      "es": "certificado de residencia fiscal",
+      "categoria": "documento",
+      "definicion": "Documento de la AEAT que acredita que una persona es residente fiscal en España, normalmente a efectos de un convenio.",
+      "ejemplo": "El fondo de pensiones británico pide un certificado de residencia fiscal.",
+      "traducciones": {
+        "en": "certificate of tax residence",
+        "fr": "certificat de résidence fiscale",
+        "de": "Ansässigkeitsbescheinigung",
+        "nl": "verklaring van fiscale woonplaats",
+        "ru": "справка о налоговом резидентстве",
+        "uk": "довідка про податкове резидентство"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "domicilio_fiscal",
+      "es": "domicilio fiscal",
+      "categoria": "concepto",
+      "definicion": "Dirección que Hacienda considera como residencia habitual de la persona.",
+      "ejemplo": "Su domicilio fiscal sigue siendo el antiguo porque no presentó el 030.",
+      "traducciones": {
+        "en": "tax address (registered tax domicile)",
+        "fr": "domicile fiscal",
+        "de": "steuerlicher Wohnsitz (Steueradresse)",
+        "nl": "fiscaal adres",
+        "ru": "налоговый адрес (адрес для налоговых целей)",
+        "uk": "податкова адреса"
+      },
+      "nota": "Empadronarse no cambia el domicilio fiscal.",
+      "revisado": false
+    },
+    {
+      "id": "requerimiento",
+      "es": "requerimiento",
+      "categoria": "documento",
+      "definicion": "Escrito en que la Administración pide aportar documentos o datos en un plazo.",
+      "ejemplo": "Ha recibido un requerimiento para justificar la deducción.",
+      "traducciones": {
+        "en": "request for information (formal demand)",
+        "fr": "demande de renseignements (mise en demeure)",
+        "de": "Aufforderung (Auskunftsersuchen)",
+        "nl": "verzoek om informatie (aanmaning)",
+        "ru": "требование (запрос) о предоставлении сведений",
+        "uk": "вимога (запит) про надання відомостей"
+      },
+      "nota": "No es una multa, pero desatenderlo puede ser infracción.",
+      "revisado": false
+    },
+    {
+      "id": "propuesta_liquidacion",
+      "es": "propuesta de liquidación (provisional)",
+      "categoria": "documento",
+      "definicion": "Escrito en que Hacienda anuncia cuánto cree que se debe y por qué, antes de decidirlo, para que se pueda alegar.",
+      "ejemplo": "La propuesta de liquidación no es apta para el ingreso.",
+      "traducciones": {
+        "en": "proposed tax assessment",
+        "fr": "proposition de rectification (proposition de liquidation)",
+        "de": "Entwurf eines Steuerbescheids (Anhörung)",
+        "nl": "voorstel van (navorderings)aanslag",
+        "ru": "проект налогового начисления (предварительный расчёт)",
+        "uk": "проєкт податкового нарахування (попередній розрахунок)"
+      },
+      "nota": "Todavía no se paga.",
+      "revisado": false
+    },
+    {
+      "id": "liquidacion_provisional",
+      "es": "liquidación provisional",
+      "categoria": "documento",
+      "definicion": "Decisión de Hacienda que fija la cantidad a pagar o a devolver; se paga o se recurre.",
+      "ejemplo": "Le han notificado la liquidación provisional del IRPF de 2025.",
+      "traducciones": {
+        "en": "provisional tax assessment",
+        "fr": "avis d'imposition rectificatif (liquidation provisoire)",
+        "de": "vorläufiger Steuerbescheid",
+        "nl": "voorlopige (navorderings)aanslag",
+        "ru": "предварительное налоговое начисление (налоговое уведомление)",
+        "uk": "попереднє податкове повідомлення-рішення"
+      },
+      "nota": "Falso amigo: \"liquidación\" no es *liquidation*. \"Provisional\" no significa que no haya que pagar.",
+      "revisado": false
+    },
+    {
+      "id": "tramite_alegaciones",
+      "es": "trámite de alegaciones / de audiencia",
+      "categoria": "tramite",
+      "definicion": "Plazo para explicar por escrito el desacuerdo y aportar pruebas antes de que se decida.",
+      "ejemplo": "Dispone de diez días hábiles para el trámite de alegaciones.",
+      "traducciones": {
+        "en": "period for submissions (right to be heard)",
+        "fr": "délai pour présenter des observations",
+        "de": "Anhörung (Frist zur Stellungnahme)",
+        "nl": "termijn voor zienswijze (hoorrecht)",
+        "ru": "срок для представления возражений",
+        "uk": "строк для подання заперечень"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "alegar",
+      "es": "alegar / formular alegaciones",
+      "categoria": "verbo",
+      "definicion": "Presentar por escrito razones y documentos para defender la propia postura.",
+      "ejemplo": "Si no está de acuerdo, puede formular alegaciones por la sede.",
+      "traducciones": {
+        "en": "to make submissions (to file objections)",
+        "fr": "présenter des observations",
+        "de": "Stellung nehmen (Einwendungen erheben)",
+        "nl": "een zienswijze indienen",
+        "ru": "представить возражения",
+        "uk": "подати заперечення"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ejercicio",
+      "es": "ejercicio (fiscal)",
+      "categoria": "concepto",
+      "definicion": "Año al que se refiere el impuesto, que no es el año en que llega la carta.",
+      "ejemplo": "Concepto: IRPF, ejercicio 2025.",
+      "traducciones": {
+        "en": "tax year",
+        "fr": "exercice (fiscal)",
+        "de": "Steuerjahr (Veranlagungszeitraum)",
+        "nl": "belastingjaar",
+        "ru": "налоговый год (налоговый период)",
+        "uk": "податковий рік (період)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "intereses_demora",
+      "es": "intereses de demora",
+      "categoria": "concepto",
+      "definicion": "Intereses que se cobran por pagar después de cuando se debía; no son una sanción.",
+      "ejemplo": "La propuesta incluye intereses de demora.",
+      "traducciones": {
+        "en": "late-payment interest",
+        "fr": "intérêts de retard",
+        "de": "Verzugszinsen (Nachzahlungszinsen)",
+        "nl": "belastingrente (nalatigheidsinteresten)",
+        "ru": "пени (проценты за просрочку)",
+        "uk": "пеня (відсотки за прострочення)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "periodo_voluntario",
+      "es": "período voluntario (de pago)",
+      "categoria": "concepto",
+      "definicion": "Plazo para pagar una deuda sin recargo.",
+      "ejemplo": "Si paga en período voluntario no tendrá recargo.",
+      "traducciones": {
+        "en": "voluntary payment period",
+        "fr": "délai de paiement amiable",
+        "de": "Zahlungsfrist (freiwillige Zahlungsfrist)",
+        "nl": "betalingstermijn",
+        "ru": "срок добровольной уплаты",
+        "uk": "строк добровільної сплати"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "providencia_apremio",
+      "es": "providencia de apremio",
+      "categoria": "documento",
+      "definicion": "Orden de cobro que se notifica cuando una deuda no se pagó a tiempo; añade recargo y puede llevar al embargo.",
+      "ejemplo": "Ha recibido una providencia de apremio con un recargo del 10 %.",
+      "traducciones": {
+        "en": "enforcement order (writ of execution for tax debt)",
+        "fr": "titre exécutoire (avis de mise en recouvrement forcé)",
+        "de": "Vollstreckungsanordnung (Zahlungsaufforderung mit Säumniszuschlag)",
+        "nl": "dwangbevel",
+        "ru": "постановление о принудительном взыскании",
+        "uk": "постанова про примусове стягнення"
+      },
+      "nota": "Es la carta más urgente: derivar el mismo día.",
+      "revisado": false
+    },
+    {
+      "id": "recargo",
+      "es": "recargo (ejecutivo / de apremio)",
+      "categoria": "concepto",
+      "definicion": "Porcentaje que se añade a la deuda por no pagarla en período voluntario: 5 %, 10 % o 20 %, según cuándo se pague.",
+      "ejemplo": "Si paga antes de la providencia, el recargo es del 5 %.",
+      "traducciones": {
+        "en": "surcharge",
+        "fr": "majoration",
+        "de": "Säumniszuschlag (Zuschlag)",
+        "nl": "verhoging (toeslag)",
+        "ru": "надбавка (штрафная надбавка)",
+        "uk": "надбавка"
+      },
+      "nota": "No confundir con los recargos por presentar fuera de plazo sin requerimiento (art. 27 LGT).",
+      "revisado": false
+    },
+    {
+      "id": "embargo",
+      "es": "embargo / diligencia de embargo",
+      "categoria": "tramite",
+      "definicion": "Retención forzosa de dinero o bienes del deudor para cobrar la deuda.",
+      "ejemplo": "Le han embargado la cuenta por una deuda con Hacienda.",
+      "traducciones": {
+        "en": "attachment / garnishment (seizure order)",
+        "fr": "saisie (avis à tiers détenteur)",
+        "de": "Pfändung (Pfändungsverfügung)",
+        "nl": "beslag (beslaglegging)",
+        "ru": "арест (взыскание) имущества или счетов",
+        "uk": "арешт (стягнення) майна чи рахунків"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "sancion_tributaria",
+      "es": "sanción tributaria",
+      "categoria": "documento",
+      "definicion": "Multa por una infracción fiscal; se tramita en un procedimiento separado de la liquidación.",
+      "ejemplo": "Si paga en plazo y no recurre, la sanción se reduce.",
+      "traducciones": {
+        "en": "tax penalty",
+        "fr": "pénalité fiscale (amende)",
+        "de": "Steuerstrafe (Bußgeld)",
+        "nl": "fiscale boete",
+        "ru": "налоговый штраф",
+        "uk": "податковий штраф"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "aplazamiento_fraccionamiento",
+      "es": "aplazamiento / fraccionamiento",
+      "categoria": "tramite",
+      "definicion": "Solicitud para pagar una deuda más tarde (aplazamiento) o en varios plazos (fraccionamiento).",
+      "ejemplo": "Puede solicitar el fraccionamiento de la deuda en la sede.",
+      "traducciones": {
+        "en": "deferral / payment in instalments",
+        "fr": "report de paiement / paiement échelonné",
+        "de": "Stundung / Ratenzahlung",
+        "nl": "uitstel van betaling / betalingsregeling",
+        "ru": "отсрочка / рассрочка платежа",
+        "uk": "відстрочка / розстрочка платежу"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "recurso_reposicion",
+      "es": "recurso de reposición",
+      "categoria": "tramite",
+      "definicion": "Recurso que se presenta ante el mismo órgano que dictó el acto, en el plazo de un mes.",
+      "ejemplo": "Contra esta liquidación cabe recurso de reposición.",
+      "traducciones": {
+        "en": "request for reconsideration (administrative appeal to the same body)",
+        "fr": "recours gracieux",
+        "de": "Einspruch",
+        "nl": "bezwaar",
+        "ru": "жалоба в тот же орган (апелляция)",
+        "uk": "скарга до того ж органу"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "reclamacion_economico_administrativa",
+      "es": "reclamación económico-administrativa",
+      "categoria": "tramite",
+      "definicion": "Reclamación ante el Tribunal Económico-Administrativo, órgano de revisión dentro de Hacienda; plazo de un mes.",
+      "ejemplo": "Presentó una reclamación económico-administrativa ante el TEAR.",
+      "traducciones": {
+        "en": "economic-administrative claim (appeal to the tax appeals tribunal)",
+        "fr": "réclamation devant le tribunal économico-administratif",
+        "de": "Beschwerde beim Wirtschaftsverwaltungsgericht (TEAR)",
+        "nl": "administratief beroep bij het fiscale beroepsorgaan (TEAR)",
+        "ru": "жалоба в экономико-административный трибунал (TEAR)",
+        "uk": "скарга до економіко-адміністративного трибуналу (TEAR)"
+      },
+      "nota": "No es un tribunal de justicia: es administrativo. No se puede simultanear con la reposición.",
+      "revisado": false
+    },
+    {
+      "id": "dias_habiles",
+      "es": "días hábiles",
+      "categoria": "concepto",
+      "definicion": "Días que cuentan en un plazo administrativo: se excluyen sábados, domingos y festivos.",
+      "ejemplo": "Tiene diez días hábiles para alegar.",
+      "traducciones": {
+        "en": "working days (business days)",
+        "fr": "jours ouvrables",
+        "de": "Werktage",
+        "nl": "werkdagen",
+        "ru": "рабочие дни",
+        "uk": "робочі дні"
+      },
+      "nota": "Frente a \"días naturales\", que son todos.",
+      "revisado": false
+    },
+    {
+      "id": "dehu",
+      "es": "Dirección Electrónica Habilitada única (DEHú)",
+      "categoria": "institucion",
+      "definicion": "Buzón electrónico común de las administraciones donde se reciben notificaciones.",
+      "ejemplo": "La notificación está disponible en la DEHú desde el viernes.",
+      "traducciones": {
+        "en": "Single Authorised Electronic Address (DEHú, official e-notification inbox)",
+        "fr": "adresse électronique habilitée unique (boîte de notifications DEHú)",
+        "de": "einheitliche elektronische Zustelladresse (DEHú)",
+        "nl": "centraal elektronisch berichtenbox (DEHú)",
+        "ru": "единый электронный адрес для уведомлений (DEHú)",
+        "uk": "єдина електронна адреса для повідомлень (DEHú)"
+      },
+      "nota": "Una notificación no abierta se da por rechazada a los 10 días naturales y el plazo corre igual.",
+      "revisado": false
+    },
+    {
+      "id": "clave",
+      "es": "Cl@ve",
+      "categoria": "sigla",
+      "definicion": "Sistema de identificación electrónica de las administraciones españolas (Cl@ve PIN, Cl@ve Permanente, Cl@ve Móvil).",
+      "ejemplo": "Para descargar la vida laboral necesita Cl@ve o certificado digital.",
+      "traducciones": {
+        "en": "Cl@ve (Spanish government digital ID system)",
+        "fr": "Cl@ve (identification électronique de l'administration espagnole)",
+        "de": "Cl@ve (elektronisches Identifizierungssystem der spanischen Verwaltung)",
+        "nl": "Cl@ve (digitale identificatie van de Spaanse overheid)",
+        "ru": "Cl@ve (система электронной идентификации)",
+        "uk": "Cl@ve (система електронної ідентифікації)"
+      },
+      "nota": "Las claves son personales: el acompañante nunca las usa.",
+      "revisado": false
+    },
+    {
+      "id": "tgss",
+      "es": "Tesorería General de la Seguridad Social (TGSS)",
+      "categoria": "institucion",
+      "definicion": "Organismo que asigna el número de la Seguridad Social, tramita altas y bajas, cobra cuotas y emite la vida laboral.",
+      "ejemplo": "Pida el número de afiliación en la TGSS.",
+      "traducciones": {
+        "en": "General Treasury of Social Security (TGSS)",
+        "fr": "Trésorerie générale de la Sécurité sociale (TGSS)",
+        "de": "Allgemeine Kasse der Sozialversicherung (TGSS)",
+        "nl": "Algemene Thesaurie van de Sociale Zekerheid (TGSS)",
+        "ru": "Главное казначейство социального страхования (TGSS)",
+        "uk": "Головне казначейство соціального забезпечення (TGSS)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "inss",
+      "es": "Instituto Nacional de la Seguridad Social (INSS)",
+      "categoria": "institucion",
+      "definicion": "Organismo que reconoce pensiones y prestaciones, el derecho a la asistencia sanitaria, la TSE y registra el S1.",
+      "ejemplo": "El INSS ha reconocido su derecho a la asistencia sanitaria.",
+      "traducciones": {
+        "en": "National Social Security Institute (INSS)",
+        "fr": "Institut national de la Sécurité sociale (INSS)",
+        "de": "Nationales Institut für Sozialversicherung (INSS)",
+        "nl": "Nationaal Instituut voor de Sociale Zekerheid (INSS)",
+        "ru": "Национальный институт социального страхования (INSS)",
+        "uk": "Національний інститут соціального забезпечення (INSS)"
+      },
+      "nota": "Se atiende en los CAISS con cita previa.",
+      "revisado": false
+    },
+    {
+      "id": "numero_seguridad_social",
+      "es": "número de la Seguridad Social (número de afiliación, NUSS)",
+      "categoria": "documento",
+      "definicion": "Número único y vitalicio que identifica a una persona en la Seguridad Social.",
+      "ejemplo": "La empresa le pide el número de la Seguridad Social para el contrato.",
+      "traducciones": {
+        "en": "Social Security number (NUSS)",
+        "fr": "numéro de Sécurité sociale (NUSS)",
+        "de": "Sozialversicherungsnummer (NUSS)",
+        "nl": "socialezekerheidsnummer (NUSS)",
+        "ru": "номер социального страхования (NUSS)",
+        "uk": "номер соціального страхування (NUSS)"
+      },
+      "nota": "Tener número no significa estar de alta ni tener tarjeta sanitaria. En el Reino Unido el equivalente funcional es el National Insurance number.",
+      "revisado": false
+    },
+    {
+      "id": "alta_baja",
+      "es": "alta / baja (en la Seguridad Social)",
+      "categoria": "tramite",
+      "definicion": "Alta: comunicación de que alguien empieza a trabajar y cotizar. Baja: de que deja de hacerlo.",
+      "ejemplo": "La empresa la dará de alta el primer día de trabajo.",
+      "traducciones": {
+        "en": "registration / deregistration (start / end of insured employment)",
+        "fr": "affiliation / radiation (début / fin d'activité déclarée)",
+        "de": "Anmeldung / Abmeldung (bei der Sozialversicherung)",
+        "nl": "aanmelding / afmelding (bij de sociale zekerheid)",
+        "ru": "регистрация / снятие с учёта (в соцстрахе)",
+        "uk": "реєстрація / зняття з обліку (у соцстраху)"
+      },
+      "nota": "\"Baja\" también significa baja médica (incapacidad temporal): aclarar por el contexto.",
+      "revisado": false
+    },
+    {
+      "id": "reta",
+      "es": "Régimen Especial de Trabajadores Autónomos (RETA)",
+      "categoria": "sigla",
+      "definicion": "Régimen de la Seguridad Social de los trabajadores por cuenta propia.",
+      "ejemplo": "Lleva cinco años de alta en el RETA.",
+      "traducciones": {
+        "en": "self-employed workers' scheme (RETA)",
+        "fr": "régime spécial des travailleurs indépendants (RETA)",
+        "de": "Sonderregelung für Selbstständige (RETA)",
+        "nl": "bijzondere regeling voor zelfstandigen (RETA)",
+        "ru": "специальный режим для самозанятых (RETA)",
+        "uk": "спеціальний режим для самозайнятих (RETA)"
+      },
+      "nota": "El alta en Hacienda (036/037) es un trámite distinto.",
+      "revisado": false
+    },
+    {
+      "id": "vida_laboral",
+      "es": "informe de vida laboral",
+      "categoria": "documento",
+      "definicion": "Informe de la TGSS con todos los períodos de alta y baja, empresas, régimen y días en alta.",
+      "ejemplo": "El banco le pide el informe de vida laboral actualizado.",
+      "traducciones": {
+        "en": "employment history report (Social Security contribution record)",
+        "fr": "relevé de carrière (historique d'affiliation)",
+        "de": "Versicherungsverlauf",
+        "nl": "overzicht arbeidsverleden (verzekeringsloopbaan)",
+        "ru": "выписка о трудовом стаже",
+        "uk": "виписка про трудовий стаж"
+      },
+      "nota": "No indica importes cotizados ni derecho a pensión.",
+      "revisado": false
+    },
+    {
+      "id": "cotizar",
+      "es": "cotizar / cotización",
+      "categoria": "verbo",
+      "definicion": "Pagar cuotas a la Seguridad Social, lo que da derecho a prestaciones.",
+      "ejemplo": "Ha cotizado once años en España.",
+      "traducciones": {
+        "en": "to pay social security contributions",
+        "fr": "cotiser",
+        "de": "Sozialversicherungsbeiträge zahlen",
+        "nl": "sociale premies betalen",
+        "ru": "платить взносы на социальное страхование",
+        "uk": "сплачувати внески на соцстрахування"
+      },
+      "nota": "Falso amigo: *cotiser* coincide; *to quote* (EN) no.",
+      "revisado": false
+    },
+    {
+      "id": "tarjeta_sanitaria_europea",
+      "es": "Tarjeta Sanitaria Europea (TSE)",
+      "categoria": "documento",
+      "definicion": "Tarjeta del INSS que da acceso a la atención necesaria durante una estancia temporal en otro país de la UE/EEE o Suiza.",
+      "ejemplo": "Pida la Tarjeta Sanitaria Europea antes del viaje.",
+      "traducciones": {
+        "en": "European Health Insurance Card (EHIC)",
+        "fr": "carte européenne d'assurance maladie (CEAM)",
+        "de": "Europäische Krankenversicherungskarte (EKVK)",
+        "nl": "Europese ziekteverzekeringskaart (EHIC)",
+        "ru": "Европейская карта медицинского страхования (EHIC)",
+        "uk": "Європейська картка медичного страхування (EHIC)"
+      },
+      "nota": "No sirve para trasladarse a vivir ni para ir a tratarse a otro país. Los británicos tienen su propia GHIC.",
+      "revisado": false
+    },
+    {
+      "id": "formulario_s1",
+      "es": "formulario S1",
+      "categoria": "documento",
+      "definicion": "Certificado europeo que emite el país que paga la pensión para que el pensionista reciba asistencia sanitaria en el país donde vive.",
+      "ejemplo": "Registre el S1 en el INSS y después vaya al centro de salud.",
+      "traducciones": {
+        "en": "S1 form (certificate of entitlement to healthcare)",
+        "fr": "formulaire S1",
+        "de": "Formular S1 (Anspruchsbescheinigung)",
+        "nl": "formulier S1",
+        "ru": "форма S1",
+        "uk": "форма S1"
+      },
+      "nota": "Lo expide el país de origen, no España.",
+      "revisado": false
+    },
+    {
+      "id": "derecho_asistencia_sanitaria",
+      "es": "reconocimiento del derecho a la asistencia sanitaria",
+      "categoria": "documento",
+      "definicion": "Resolución o certificado del INSS que acredita que una persona tiene derecho a la sanidad pública.",
+      "ejemplo": "En el centro de salud le piden el documento de reconocimiento del derecho.",
+      "traducciones": {
+        "en": "certificate of entitlement to public healthcare",
+        "fr": "attestation de droit aux soins de santé",
+        "de": "Bescheinigung über den Anspruch auf öffentliche Gesundheitsversorgung",
+        "nl": "bewijs van recht op openbare gezondheidszorg",
+        "ru": "подтверждение права на государственное медицинское обслуживание",
+        "uk": "підтвердження права на державне медичне обслуговування"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "fe_de_vida",
+      "es": "fe de vida (certificado de vida)",
+      "categoria": "documento",
+      "definicion": "Documento con el que un pensionista acredita ante su caja de pensiones que sigue vivo; lo firma una autoridad aceptada.",
+      "ejemplo": "Si no envía la fe de vida, le suspenderán la pensión.",
+      "traducciones": {
+        "en": "life certificate (proof of life)",
+        "fr": "certificat de vie",
+        "de": "Lebensbescheinigung",
+        "nl": "attestatie de vita (levensbewijs)",
+        "ru": "справка о том, что лицо живо (подтверждение жизни)",
+        "uk": "довідка про те, що особа жива (підтвердження життя)"
+      },
+      "nota": "Seguir siempre las instrucciones del formulario extranjero sobre quién puede firmarlo.",
+      "revisado": false
+    },
+    {
+      "id": "sepe",
+      "es": "Servicio Público de Empleo Estatal (SEPE)",
+      "categoria": "institucion",
+      "definicion": "Organismo que reconoce y paga la prestación por desempleo.",
+      "ejemplo": "Para cobrar el paro tiene que solicitarlo al SEPE.",
+      "traducciones": {
+        "en": "State Public Employment Service (SEPE)",
+        "fr": "Service public de l'emploi de l'État (SEPE)",
+        "de": "Staatliche Arbeitsverwaltung (SEPE)",
+        "nl": "Openbare Dienst voor Arbeidsbemiddeling (SEPE)",
+        "ru": "Государственная служба занятости (SEPE)",
+        "uk": "Державна служба зайнятості (SEPE)"
+      },
+      "nota": "La inscripción como demandante de empleo se hace en el servicio andaluz (SAE).",
+      "revisado": false
+    },
+    {
+      "id": "se_le_requiere",
+      "es": "se le requiere para que…",
+      "categoria": "formula",
+      "definicion": "Fórmula con la que la Administración ordena aportar algo o hacer algo en un plazo.",
+      "ejemplo": "Se le requiere para que aporte el certificado bancario.",
+      "traducciones": {
+        "en": "you are hereby required to…",
+        "fr": "vous êtes invité(e) à… (il vous est demandé de…)",
+        "de": "Sie werden aufgefordert, …",
+        "nl": "u wordt verzocht om…",
+        "ru": "вам предлагается (требуется)…",
+        "uk": "вам пропонується (вимагається)…"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "sin_perjuicio",
+      "es": "sin perjuicio de…",
+      "categoria": "formula",
+      "definicion": "Fórmula que indica que lo dicho no impide otra cosa (p. ej., una sanción posterior).",
+      "ejemplo": "Sin perjuicio de las actuaciones que procedan.",
+      "traducciones": {
+        "en": "without prejudice to…",
+        "fr": "sans préjudice de…",
+        "de": "unbeschadet …",
+        "nl": "onverminderd…",
+        "ru": "без ущерба для… (что не исключает…)",
+        "uk": "без шкоди для… (що не виключає…)"
+      },
+      "nota": "No significa \"sin daño\": significa \"esto no impide que además…\".",
+      "revisado": false
+    }
+  ]
+}

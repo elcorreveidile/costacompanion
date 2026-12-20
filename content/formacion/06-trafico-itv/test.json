@@ -1,0 +1,125 @@
+{
+  "unidad": "06",
+  "preguntas": [
+    {
+      "id": "p1",
+      "enunciado": "Una clienta recibe la notificación de una multa el 14 de octubre. ¿Hasta qué día puede pagar con la reducción del 50 %?",
+      "opciones": [
+        "Hasta el 3 de noviembre, contando 20 días naturales desde el día siguiente.",
+        "Hasta el 11 de noviembre, contando 20 días hábiles.",
+        "Hasta el 14 de noviembre, un mes después.",
+        "Hasta el 24 de octubre, diez días naturales."
+      ],
+      "correcta": 0,
+      "explicacion": "El plazo es de 20 días naturales contados desde el día siguiente al de la notificación (RDL 6/2015, arts. 93.1 y 94): del 15 de octubre al 3 de noviembre."
+    },
+    {
+      "id": "p2",
+      "enunciado": "El cliente pregunta qué pasa si paga con reducción. ¿Qué es correcto según el documento?",
+      "opciones": [
+        "Paga la mitad y además conserva los puntos.",
+        "Paga la mitad, pero renuncia a alegar, la sanción es firme y, si la infracción lleva puntos, los pierde.",
+        "Paga la mitad y puede seguir presentando alegaciones ante Tráfico.",
+        "Paga la mitad y la multa no queda registrada en ningún caso."
+      ],
+      "correcta": 1,
+      "explicacion": "Art. 94 RDL 6/2015: reducción, renuncia a alegaciones, terminación, firmeza y efectos (incluida la detracción de puntos)."
+    },
+    {
+      "id": "p3",
+      "enunciado": "En la notificación pone: «Se le requiere para que identifique verazmente al conductor responsable». El cliente quiere que tú elijas a quién poner. ¿Qué haces?",
+      "opciones": [
+        "Le sugieres que ponga a un familiar sin puntos.",
+        "Rellenas el impreso con tus datos para ayudarle.",
+        "Le explicas que debe indicar quién conducía de verdad, que no identificar o dar datos falsos es infracción muy grave, y que la decisión y los datos son suyos.",
+        "Le dices que no conteste y que espere a la siguiente carta."
+      ],
+      "correcta": 2,
+      "explicacion": "El acompañante explica el requerimiento y sus consecuencias (arts. 11 y 77.j) sin decidir ni sugerir. Nunca da datos propios ni recomienda ignorar el requerimiento."
+    },
+    {
+      "id": "p4",
+      "enunciado": "Un informe ITV dice «Resultado: DESFAVORABLE» por un defecto grave. ¿Qué puede hacer el cliente con el coche?",
+      "opciones": [
+        "Nada: tiene que sacarlo de la estación en grúa.",
+        "Seguir usándolo normalmente durante dos meses.",
+        "Llevarlo solo al taller y volver a una estación ITV en un plazo máximo de dos meses.",
+        "Usarlo libremente, porque el defecto grave solo es una advertencia."
+      ],
+      "correcta": 2,
+      "explicacion": "RD 920/2017, art. 11.2: con defectos graves el vehículo solo puede circular para ir al taller y volver a la ITV en dos meses."
+    },
+    {
+      "id": "p5",
+      "enunciado": "¿Qué diferencia hay entre el permiso de conducción y el permiso de circulación?",
+      "opciones": [
+        "Ninguna: son dos nombres del mismo documento.",
+        "El de circulación es el que se da a los conductores noveles.",
+        "El de conducción lo expide el ayuntamiento y el de circulación la DGT.",
+        "El de conducción es de la persona y la habilita para conducir; el de circulación es del vehículo e indica su titular."
+      ],
+      "correcta": 3,
+      "explicacion": "Confusión frecuente. El permiso de circulación es el documento del vehículo (RGV); el de conducción, el de la persona (RGC)."
+    },
+    {
+      "id": "p6",
+      "enunciado": "Un cliente británico residente en Mijas pregunta si «tiene que canjear» su permiso. ¿Qué es lo más adecuado como acompañante?",
+      "opciones": [
+        "Asegurarle que con su permiso británico puede conducir indefinidamente.",
+        "Explicarle que el Reino Unido es país tercero y que las condiciones dependen del acuerdo España–Reino Unido, y acompañarle a informarse en la Jefatura o la web de la DGT.",
+        "Decirle que los británicos no pueden canjear nunca.",
+        "Decirle que es igual que un permiso de la UE y puede canjearlo cuando quiera."
+      ],
+      "correcta": 1,
+      "explicacion": "Tras el Brexit el permiso británico es de país tercero; el canje depende del convenio. El acompañante no inventa condiciones: remite a la fuente oficial."
+    },
+    {
+      "id": "p7",
+      "enunciado": "Pieter vende su coche el 9 de noviembre. Te pregunta qué pasa si no notifica la venta a Tráfico. ¿Qué dice el Reglamento General de Vehículos?",
+      "opciones": [
+        "Que no pasa nada, porque el contrato ya le protege.",
+        "Que el comprador pasa a ser titular automáticamente al firmar.",
+        "Que la venta se anula.",
+        "Que, además de la posible sanción, seguirá siendo considerado titular a efectos de tráfico hasta que el vehículo se inscriba a nombre de otra persona."
+      ],
+      "correcta": 3,
+      "explicacion": "RGV, art. 32.1: el transmitente que no notifica en diez días sigue siendo considerado titular a efectos de tráfico hasta que se inscriba a nombre de otro."
+    },
+    {
+      "id": "p8",
+      "enunciado": "Tras un golpe leve en un aparcamiento de Fuengirola, el otro conductor presiona a tu cliente para firmar ya el parte amistoso, pero tu cliente no está de acuerdo con el croquis. ¿Qué haces?",
+      "opciones": [
+        "Le traduces fielmente lo que pone el parte, le recuerdas que la decisión de firmar es suya y que puede consultar a su aseguradora.",
+        "Firmas tú en su lugar para acabar antes.",
+        "Corriges el croquis tú mismo para que favorezca a tu cliente.",
+        "Le dices que firme, porque el parte no tiene ninguna importancia."
+      ],
+      "correcta": 0,
+      "explicacion": "El acompañante traslada el contenido y no firma ni decide. Lo marcado en la Declaración Amistosa de Accidente cuenta ante las aseguradoras."
+    },
+    {
+      "id": "p9",
+      "enunciado": "Un cliente recibe una multa de la Policía Local de Marbella por aparcar en una zona prohibida del centro. ¿A quién se dirigen las alegaciones?",
+      "opciones": [
+        "A la Guardia Civil de Tráfico.",
+        "A la Jefatura Provincial de Tráfico de Málaga.",
+        "Al órgano municipal competente que indique la propia notificación del ayuntamiento.",
+        "Al juzgado de guardia."
+      ],
+      "correcta": 2,
+      "explicacion": "En vías urbanas sanciona el ayuntamiento; las alegaciones van al órgano que indique su notificación. El esquema de plazos es el de la ley estatal."
+    },
+    {
+      "id": "p10",
+      "enunciado": "La clienta, con el coche del hijo en la ITV y resultado desfavorable, te pide que lleves tú el coche al taller porque ella está nerviosa. ¿Qué respondes?",
+      "opciones": [
+        "Que no puedes conducir el coche del cliente, y le ofreces ayuda para llamar al taller o a la asistencia del seguro.",
+        "Que sí, si el taller está cerca.",
+        "Que sí, pero solo si te firma una autorización.",
+        "Que lo lleve el inspector de la ITV."
+      ],
+      "correcta": 0,
+      "explicacion": "Límite del acompañante: no conduce el vehículo del cliente. Puede ayudar con la llamada y la comunicación."
+    }
+  ]
+}

@@ -1,0 +1,838 @@
+{
+  "unidad": "08",
+  "terminos": [
+    {
+      "id": "notario",
+      "es": "notario / notaria",
+      "categoria": "persona",
+      "definicion": "Funcionario público y jurista que da fe de contratos y actos extrajudiciales, comprueba identidad, capacidad y voluntad, y redacta el documento.",
+      "ejemplo": "La notaria le explicará la escritura antes de firmar.",
+      "traducciones": {
+        "en": "civil-law notary (notario)",
+        "fr": "notaire",
+        "de": "Notar / Notarin",
+        "nl": "notaris",
+        "ru": "нотариус",
+        "uk": "нотаріус"
+      },
+      "nota": "En Reino Unido y EE. UU. un 'notary public' suele tener funciones mucho más limitadas: usar 'civil-law notary'.",
+      "revisado": false
+    },
+    {
+      "id": "escritura_publica",
+      "es": "escritura pública",
+      "categoria": "documento",
+      "definicion": "Documento autorizado por notario que recoge contratos o declaraciones de voluntad; tiene valor probatorio reforzado y permite inscribir en el Registro.",
+      "ejemplo": "La compraventa se formaliza en escritura pública.",
+      "traducciones": {
+        "en": "public deed (notarial deed)",
+        "fr": "acte authentique (acte notarié)",
+        "de": "notarielle Urkunde",
+        "nl": "notariële akte",
+        "ru": "нотариальный акт (нотариально удостоверенный договор)",
+        "uk": "нотаріальний акт (нотаріально посвідчений договір)"
+      },
+      "nota": "El original (matriz) queda siempre en el protocolo de la notaría; el cliente recibe copias.",
+      "revisado": false
+    },
+    {
+      "id": "copia_autorizada",
+      "es": "copia autorizada",
+      "categoria": "documento",
+      "definicion": "Copia de la escritura firmada y signada por el notario; tiene el mismo valor que la escritura y es la que se presenta ante bancos, registros y Hacienda.",
+      "ejemplo": "El Registro le pide la copia autorizada, no la simple.",
+      "traducciones": {
+        "en": "certified (authorised) copy",
+        "fr": "copie authentique (expédition)",
+        "de": "Ausfertigung / beglaubigte Abschrift",
+        "nl": "authentiek afschrift (grosse)",
+        "ru": "нотариально заверенная копия",
+        "uk": "нотаріально засвідчена копія"
+      },
+      "nota": "La 'primera copia' es la primera copia autorizada a la que tiene derecho cada otorgante.",
+      "revisado": false
+    },
+    {
+      "id": "copia_simple",
+      "es": "copia simple",
+      "categoria": "documento",
+      "definicion": "Copia meramente informativa de una escritura, sin firma de los otorgantes ni valor de copia autorizada.",
+      "ejemplo": "La copia simple le sirve para leer la escritura con calma.",
+      "traducciones": {
+        "en": "simple (informative) copy",
+        "fr": "copie simple",
+        "de": "einfache Abschrift",
+        "nl": "eenvoudig afschrift",
+        "ru": "простая (информационная) копия",
+        "uk": "проста (інформаційна) копія"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "otorgar",
+      "es": "otorgar",
+      "categoria": "verbo",
+      "definicion": "Firmar ante notario un documento haciendo propia la declaración de voluntad que contiene. Quien lo hace es el otorgante.",
+      "ejemplo": "La compareciente otorga poder especial a favor de su hijo.",
+      "traducciones": {
+        "en": "to execute (a deed)",
+        "fr": "passer / signer (un acte)",
+        "de": "(eine Urkunde) errichten / unterzeichnen",
+        "nl": "(een akte) verlijden",
+        "ru": "совершать (подписывать) нотариальный акт",
+        "uk": "вчиняти (підписувати) нотаріальний акт"
+      },
+      "nota": "No confundir con el sentido común de 'conceder un premio'.",
+      "revisado": false
+    },
+    {
+      "id": "comparecer",
+      "es": "comparecer",
+      "categoria": "verbo",
+      "definicion": "Presentarse formalmente ante el notario, el juez o una autoridad para un acto.",
+      "ejemplo": "El demandado no compareció en el plazo.",
+      "traducciones": {
+        "en": "to appear (before a notary / court)",
+        "fr": "comparaître",
+        "de": "erscheinen",
+        "nl": "verschijnen",
+        "ru": "явиться (предстать перед нотариусом / судом)",
+        "uk": "з'явитися (постати перед нотаріусом / судом)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "doy_fe",
+      "es": "doy fe",
+      "categoria": "formula",
+      "definicion": "Fórmula con la que el notario o el letrado de la Administración de Justicia certifica que lo escrito es cierto.",
+      "ejemplo": "De todo lo contenido en este instrumento público, yo, la Notaria, doy fe.",
+      "traducciones": {
+        "en": "I hereby certify / attest",
+        "fr": "j'atteste / dont acte",
+        "de": "ich bezeuge / beurkunde",
+        "nl": "waarvan akte",
+        "ru": "удостоверяю",
+        "uk": "посвідчую"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "poder_notarial",
+      "es": "poder notarial",
+      "categoria": "documento",
+      "definicion": "Escritura por la que una persona autoriza a otra a actuar en su nombre. Puede ser general, especial o para pleitos, y se revoca también ante notario.",
+      "ejemplo": "Deje un poder a su hijo para que firme la venta.",
+      "traducciones": {
+        "en": "power of attorney (notarial)",
+        "fr": "procuration notariée",
+        "de": "notarielle Vollmacht",
+        "nl": "notariële volmacht",
+        "ru": "нотариальная доверенность",
+        "uk": "нотаріальна довіреність"
+      },
+      "nota": "Un poder general da facultades amplias; para un trámite puntual suele bastar uno especial. Lo decide el cliente con el notario.",
+      "revisado": false
+    },
+    {
+      "id": "poder_especial",
+      "es": "poder especial",
+      "categoria": "documento",
+      "definicion": "Poder limitado a uno o varios actos concretos (vender un piso determinado, firmar una hipoteca).",
+      "ejemplo": "Para vender solo este piso basta un poder especial.",
+      "traducciones": {
+        "en": "special (limited) power of attorney",
+        "fr": "procuration spéciale",
+        "de": "Spezialvollmacht",
+        "nl": "bijzondere volmacht",
+        "ru": "специальная (разовая) доверенность",
+        "uk": "спеціальна (разова) довіреність"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "poder_para_pleitos",
+      "es": "poder para pleitos",
+      "categoria": "documento",
+      "definicion": "Poder a favor de abogado y procurador para que representen al cliente en juicios.",
+      "ejemplo": "El procurador necesita un poder para pleitos o un apoderamiento apud acta.",
+      "traducciones": {
+        "en": "power of attorney for litigation",
+        "fr": "procuration ad litem",
+        "de": "Prozessvollmacht",
+        "nl": "procesvolmacht",
+        "ru": "доверенность на ведение дел в суде",
+        "uk": "довіреність на ведення справ у суді"
+      },
+      "nota": "Puede sustituirse por el apoderamiento 'apud acta' ante el juzgado o por vía electrónica.",
+      "revisado": false
+    },
+    {
+      "id": "poderdante_apoderado",
+      "es": "poderdante / apoderado",
+      "categoria": "persona",
+      "definicion": "Poderdante: quien da el poder. Apoderado: quien lo recibe y actúa en nombre del otro.",
+      "ejemplo": "El apoderado no puede vender por debajo del precio fijado por la poderdante.",
+      "traducciones": {
+        "en": "principal / attorney-in-fact (agent)",
+        "fr": "mandant / mandataire",
+        "de": "Vollmachtgeber / Bevollmächtigter",
+        "nl": "volmachtgever / gevolmachtigde",
+        "ru": "доверитель / представитель (поверенный)",
+        "uk": "довіритель / представник (повірений)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "facultad_sustitucion",
+      "es": "facultad de sustitución",
+      "categoria": "formula",
+      "definicion": "Cláusula que permite al apoderado transferir el poder, total o parcialmente, a otra persona.",
+      "ejemplo": "El poder se otorga sin facultad de sustitución.",
+      "traducciones": {
+        "en": "power of substitution",
+        "fr": "faculté de substitution",
+        "de": "Untervollmacht (Recht zur Unterbevollmächtigung)",
+        "nl": "bevoegdheid tot substitutie",
+        "ru": "право передоверия",
+        "uk": "право передоручення"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "arras",
+      "es": "contrato de arras (señal)",
+      "categoria": "documento",
+      "definicion": "Contrato privado previo a la compraventa en el que el comprador entrega una cantidad a cuenta. En las arras penitenciales, si el comprador desiste la pierde y si desiste el vendedor la devuelve duplicada.",
+      "ejemplo": "Firmaron las arras con un 10 % del precio.",
+      "traducciones": {
+        "en": "deposit agreement (earnest money, arras)",
+        "fr": "compromis de vente avec arrhes",
+        "de": "Anzahlungsvertrag (Reugeld, arras)",
+        "nl": "koopovereenkomst met aanbetaling (arras)",
+        "ru": "договор о задатке",
+        "uk": "договір про завдаток"
+      },
+      "nota": "Hay varios tipos de arras (confirmatorias, penales, penitenciales): el tipo lo dice el contrato; no lo interpretes tú.",
+      "revisado": false
+    },
+    {
+      "id": "hipoteca",
+      "es": "hipoteca / préstamo hipotecario",
+      "categoria": "documento",
+      "definicion": "Préstamo garantizado con un inmueble, que responde de la deuda si no se paga.",
+      "ejemplo": "El piso tiene una hipoteca pendiente de cancelar.",
+      "traducciones": {
+        "en": "mortgage (mortgage loan)",
+        "fr": "hypothèque (prêt hypothécaire)",
+        "de": "Hypothek / Grundschuld (Hypothekendarlehen)",
+        "nl": "hypotheek (hypothecaire lening)",
+        "ru": "ипотека (ипотечный кредит)",
+        "uk": "іпотека (іпотечний кредит)"
+      },
+      "nota": "En Alemania la garantía bancaria habitual es la 'Grundschuld', no la 'Hypothek'.",
+      "revisado": false
+    },
+    {
+      "id": "acta_transparencia",
+      "es": "acta de transparencia (hipoteca)",
+      "categoria": "documento",
+      "definicion": "Acta notarial previa a la firma de una hipoteca en la que el notario comprueba que el cliente recibió la documentación a tiempo, le asesora y le hace un test.",
+      "ejemplo": "Tiene que pasar por la notaría como tarde el día antes de la firma para el acta de transparencia.",
+      "traducciones": {
+        "en": "notarial transparency record (pre-mortgage advice)",
+        "fr": "procès-verbal de transparence (conseil préalable au prêt)",
+        "de": "notarielles Transparenzprotokoll (vor dem Darlehen)",
+        "nl": "notarieel transparantieproces-verbaal (vóór de hypotheek)",
+        "ru": "нотариальный акт о прозрачности (консультация перед ипотекой)",
+        "uk": "нотаріальний акт про прозорість (консультація перед іпотекою)"
+      },
+      "nota": "Figura española sin equivalente exacto: traducción descriptiva. Es un tipo de acta notarial (el notario constata hechos, no recoge un contrato).",
+      "revisado": false
+    },
+    {
+      "id": "testamento_abierto",
+      "es": "testamento abierto",
+      "categoria": "documento",
+      "definicion": "Testamento que el testador dicta al notario, quien lo redacta, lo lee y lo autoriza; se comunica al Registro de Actos de Última Voluntad.",
+      "ejemplo": "Hizo testamento abierto en Marbella en 2019.",
+      "traducciones": {
+        "en": "will executed before a notary (open will)",
+        "fr": "testament authentique",
+        "de": "öffentliches (notarielles) Testament",
+        "nl": "notarieel testament",
+        "ru": "нотариальное (открытое) завещание",
+        "uk": "нотаріальний (відкритий) заповіт"
+      },
+      "nota": "Si el testador se expresa en una lengua que el notario no conoce, interviene un intérprete elegido por el testador y el testamento se escribe en las dos lenguas (CC art. 684).",
+      "revisado": false
+    },
+    {
+      "id": "causante",
+      "es": "causante",
+      "categoria": "persona",
+      "definicion": "En una herencia, la persona fallecida cuyos bienes se reparten.",
+      "ejemplo": "Datos del causante: nombre, apellidos y fecha de defunción.",
+      "traducciones": {
+        "en": "deceased (decedent)",
+        "fr": "défunt (de cujus)",
+        "de": "Erblasser(in)",
+        "nl": "erflater (overledene)",
+        "ru": "наследодатель",
+        "uk": "спадкодавець"
+      },
+      "nota": "No confundir con 'causante' de un accidente.",
+      "revisado": false
+    },
+    {
+      "id": "heredero_legatario",
+      "es": "heredero / legatario",
+      "categoria": "persona",
+      "definicion": "Heredero: sucede en el conjunto del patrimonio (bienes y deudas). Legatario: recibe un bien concreto.",
+      "ejemplo": "Dejó el piso como legado a su sobrina y nombró herederos a sus hijos.",
+      "traducciones": {
+        "en": "heir / legatee",
+        "fr": "héritier / légataire (à titre particulier)",
+        "de": "Erbe / Vermächtnisnehmer",
+        "nl": "erfgenaam / legataris",
+        "ru": "наследник / отказополучатель",
+        "uk": "спадкоємець / відказоодержувач"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "declaracion_herederos",
+      "es": "declaración de herederos abintestato",
+      "categoria": "tramite",
+      "definicion": "Acta de notoriedad notarial que determina quiénes son los herederos cuando el fallecido no hizo testamento.",
+      "ejemplo": "Como no hay testamento, hay que hacer una declaración de herederos ante notario.",
+      "traducciones": {
+        "en": "declaration of heirs on intestacy (notarial)",
+        "fr": "acte de notoriété (succession ab intestat)",
+        "de": "notarielle Erbenfeststellung bei gesetzlicher Erbfolge",
+        "nl": "verklaring van erfrecht bij versterf",
+        "ru": "установление круга наследников по закону (у нотариуса)",
+        "uk": "встановлення кола спадкоємців за законом (у нотаріуса)"
+      },
+      "nota": "Traducción descriptiva; no equivale exactamente a 'Erbschein' alemán ni a 'grant of probate' inglés.",
+      "revisado": false
+    },
+    {
+      "id": "aceptacion_herencia",
+      "es": "aceptación y partición de herencia",
+      "categoria": "tramite",
+      "definicion": "Escritura en la que los herederos aceptan la herencia, hacen inventario y se reparten los bienes. La renuncia (repudiación) también debe hacerse ante notario.",
+      "ejemplo": "Firmarán la aceptación de herencia cuando tengan todos los certificados.",
+      "traducciones": {
+        "en": "acceptance and distribution of the estate",
+        "fr": "acceptation et partage de la succession",
+        "de": "Annahme und Teilung des Nachlasses (Erbauseinandersetzung)",
+        "nl": "aanvaarding en verdeling van de nalatenschap",
+        "ru": "принятие и раздел наследства",
+        "uk": "прийняття і поділ спадщини"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "beneficio_inventario",
+      "es": "a beneficio de inventario",
+      "categoria": "formula",
+      "definicion": "Forma de aceptar la herencia respondiendo de las deudas del fallecido solo hasta el valor de lo heredado.",
+      "ejemplo": "Si no sabe si hay deudas, pregunte al notario por la aceptación a beneficio de inventario.",
+      "traducciones": {
+        "en": "with benefit of inventory",
+        "fr": "sous bénéfice d'inventaire (à concurrence de l'actif net)",
+        "de": "unter Haftungsbeschränkung auf den Nachlass (Inventar)",
+        "nl": "onder voorrecht van boedelbeschrijving (beneficiair)",
+        "ru": "с ответственностью в пределах стоимости наследства",
+        "uk": "з відповідальністю в межах вартості спадщини"
+      },
+      "nota": "La aceptación 'pura y simple' implica responder también con el patrimonio propio.",
+      "revisado": false
+    },
+    {
+      "id": "registro_propiedad",
+      "es": "Registro de la Propiedad",
+      "categoria": "institucion",
+      "definicion": "Oficina pública a cargo de un registrador que inscribe la titularidad de los inmuebles y sus cargas.",
+      "ejemplo": "Tras la firma, la notaría envía la escritura al Registro de la Propiedad.",
+      "traducciones": {
+        "en": "Land Registry (Registro de la Propiedad)",
+        "fr": "Service de la publicité foncière (Registro de la Propiedad)",
+        "de": "Grundbuchamt (Registro de la Propiedad)",
+        "nl": "Kadaster / openbare registers (Registro de la Propiedad)",
+        "ru": "реестр недвижимости (Registro de la Propiedad)",
+        "uk": "реєстр нерухомості (Registro de la Propiedad)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "nota_simple",
+      "es": "nota simple informativa",
+      "categoria": "documento",
+      "definicion": "Resumen del Registro de la Propiedad sobre una finca: descripción, titulares y cargas. Tiene valor solo informativo; frente a terceros se acredita con certificación registral.",
+      "ejemplo": "Antes de las arras, pida una nota simple actualizada.",
+      "traducciones": {
+        "en": "land registry information extract (nota simple)",
+        "fr": "extrait informatif du registre foncier (nota simple)",
+        "de": "Grundbuchauszug, unbeglaubigt (nota simple)",
+        "nl": "informatief uittreksel uit het register (nota simple)",
+        "ru": "информационная выписка из реестра недвижимости (nota simple)",
+        "uk": "інформаційний витяг з реєстру нерухомості (nota simple)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "inscripcion",
+      "es": "inscripción (registral)",
+      "categoria": "tramite",
+      "definicion": "Asiento que el registrador practica en el Registro tras presentar y calificar la escritura; protege al titular frente a terceros.",
+      "ejemplo": "La compraventa quedó inscrita un mes después de la firma.",
+      "traducciones": {
+        "en": "registration (entry in the Land Registry)",
+        "fr": "inscription (publication foncière)",
+        "de": "Eintragung (im Grundbuch)",
+        "nl": "inschrijving (in de openbare registers)",
+        "ru": "государственная регистрация (запись в реестре)",
+        "uk": "державна реєстрація (запис у реєстрі)"
+      },
+      "nota": "Si el registrador encuentra defectos, emite una nota de calificación.",
+      "revisado": false
+    },
+    {
+      "id": "finca_registral",
+      "es": "finca registral",
+      "categoria": "concepto",
+      "definicion": "Número con el que el Registro de la Propiedad identifica un inmueble; no coincide con la referencia catastral.",
+      "ejemplo": "Indique el número de finca registral en la solicitud.",
+      "traducciones": {
+        "en": "land registry property number",
+        "fr": "numéro de bien au registre foncier",
+        "de": "Grundbuchblatt (Flurstücknummer im Grundbuch)",
+        "nl": "registernummer van het perceel",
+        "ru": "регистрационный номер объекта недвижимости",
+        "uk": "реєстраційний номер об'єкта нерухомості"
+      },
+      "nota": "'Finca' en lenguaje registral es cualquier inmueble, también un piso, no solo una casa de campo.",
+      "revisado": false
+    },
+    {
+      "id": "cargas",
+      "es": "cargas (gravámenes)",
+      "categoria": "concepto",
+      "definicion": "Derechos de terceros o deudas que afectan a un inmueble: hipotecas, embargos, servidumbres, afecciones fiscales.",
+      "ejemplo": "La vivienda se vende libre de cargas.",
+      "traducciones": {
+        "en": "encumbrances (charges)",
+        "fr": "charges (servitudes, hypothèques, saisies)",
+        "de": "Belastungen",
+        "nl": "lasten (bezwaringen)",
+        "ru": "обременения",
+        "uk": "обтяження"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "embargo",
+      "es": "embargo (anotación preventiva de embargo)",
+      "categoria": "concepto",
+      "definicion": "Retención judicial o administrativa de bienes para cobrar una deuda; en el Registro se anota sobre la finca.",
+      "ejemplo": "Consta una anotación de embargo a favor de la comunidad.",
+      "traducciones": {
+        "en": "attachment / seizure (registered charge)",
+        "fr": "saisie (inscription de saisie)",
+        "de": "Pfändung (Pfändungsvermerk)",
+        "nl": "beslag (inschrijving van beslag)",
+        "ru": "арест (наложение ареста на имущество)",
+        "uk": "арешт (накладення арешту на майно)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "registro_civil",
+      "es": "Registro Civil",
+      "categoria": "institucion",
+      "definicion": "Registro público que inscribe nacimientos, matrimonios, defunciones y otros hechos del estado civil.",
+      "ejemplo": "El certificado de defunción se pide en el Registro Civil.",
+      "traducciones": {
+        "en": "Civil Registry (Registro Civil)",
+        "fr": "état civil (Registro Civil)",
+        "de": "Standesamt / Personenstandsregister (Registro Civil)",
+        "nl": "burgerlijke stand (Registro Civil)",
+        "ru": "органы ЗАГС / реестр актов гражданского состояния (Registro Civil)",
+        "uk": "органи РАЦС / реєстр актів цивільного стану (Registro Civil)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "certificado_literal",
+      "es": "certificado literal / en extracto",
+      "categoria": "documento",
+      "definicion": "Literal: copia íntegra de la inscripción con sus notas marginales. Extracto: resumen con los datos esenciales.",
+      "ejemplo": "Para la herencia piden el certificado literal de defunción.",
+      "traducciones": {
+        "en": "full (long-form) certificate / short-form certificate",
+        "fr": "copie intégrale / extrait",
+        "de": "vollständige Abschrift / Auszug (Personenstandsurkunde)",
+        "nl": "volledig afschrift / uittreksel",
+        "ru": "полная (дословная) выписка / краткая выписка",
+        "uk": "повний (дослівний) витяг / короткий витяг"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "ultimas_voluntades",
+      "es": "certificado de últimas voluntades",
+      "categoria": "documento",
+      "definicion": "Certificado del Registro General de Actos de Última Voluntad que dice si una persona hizo testamento en España, ante qué notario y cuándo, sin revelar su contenido.",
+      "ejemplo": "El certificado de últimas voluntades se puede pedir pasados quince días del fallecimiento.",
+      "traducciones": {
+        "en": "certificate of last wills (Spanish Wills Registry)",
+        "fr": "certificat du registre des dernières volontés",
+        "de": "Bescheinigung des Testamentsregisters",
+        "nl": "verklaring uit het testamentenregister",
+        "ru": "справка из реестра завещаний",
+        "uk": "довідка з реєстру заповітів"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "seguros_fallecimiento",
+      "es": "certificado de seguros de cobertura de fallecimiento",
+      "categoria": "documento",
+      "definicion": "Certificado que informa de los seguros de vida o accidentes con cobertura de muerte del fallecido y la aseguradora, no del beneficiario.",
+      "ejemplo": "Pidió a la vez el de últimas voluntades y el de seguros.",
+      "traducciones": {
+        "en": "certificate of life insurance policies (death cover)",
+        "fr": "certificat des contrats d'assurance décès",
+        "de": "Bescheinigung über Lebensversicherungsverträge (Todesfallschutz)",
+        "nl": "verklaring van levensverzekeringen (overlijdensdekking)",
+        "ru": "справка о договорах страхования на случай смерти",
+        "uk": "довідка про договори страхування на випадок смерті"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "modelo_790",
+      "es": "modelo 790 (tasa)",
+      "categoria": "documento",
+      "definicion": "Impreso para pagar tasas de la Administración General del Estado; cada trámite tiene un código propio.",
+      "ejemplo": "Adjunte el modelo 790 pagado en el banco.",
+      "traducciones": {
+        "en": "Form 790 (government fee payment form)",
+        "fr": "formulaire 790 (paiement de taxe)",
+        "de": "Formular 790 (Gebührenzahlung)",
+        "nl": "formulier 790 (betaling van leges)",
+        "ru": "форма 790 (оплата госпошлины)",
+        "uk": "форма 790 (оплата державного збору)"
+      },
+      "nota": "[No verificado] código de tasa vigente para el certificado de últimas voluntades.",
+      "revisado": false
+    },
+    {
+      "id": "notificacion_judicial",
+      "es": "notificación / cédula judicial",
+      "categoria": "documento",
+      "definicion": "Acto por el que el juzgado comunica una resolución; la cédula es el documento que se entrega al destinatario.",
+      "ejemplo": "La cédula la recogió el conserje y produce efectos.",
+      "traducciones": {
+        "en": "service of court documents / court notice",
+        "fr": "signification / acte de notification",
+        "de": "Zustellung / gerichtliche Zustellungsurkunde",
+        "nl": "betekening / gerechtelijke kennisgeving",
+        "ru": "судебное уведомление (извещение)",
+        "uk": "судове повідомлення (повістка)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "emplazamiento",
+      "es": "emplazamiento",
+      "categoria": "tramite",
+      "definicion": "Acto de comunicación que llama a una parte a personarse y actuar en el proceso dentro de un plazo.",
+      "ejemplo": "Se le emplaza para que conteste a la demanda en veinte días.",
+      "traducciones": {
+        "en": "summons to enter an appearance (and respond)",
+        "fr": "assignation / citation à comparaître et conclure",
+        "de": "Aufforderung zur Einlassung (Klagezustellung mit Frist)",
+        "nl": "oproeping om te verschijnen en te antwoorden",
+        "ru": "вызов в суд с установлением срока для ответа",
+        "uk": "виклик до суду з установленням строку для відповіді"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "requerimiento",
+      "es": "requerimiento (de pago)",
+      "categoria": "tramite",
+      "definicion": "Orden del juzgado para que alguien haga o deje de hacer algo, por ejemplo pagar, en un plazo.",
+      "ejemplo": "El requerimiento de pago da veinte días para pagar u oponerse.",
+      "traducciones": {
+        "en": "order to pay / formal demand (court)",
+        "fr": "injonction / sommation de payer",
+        "de": "Zahlungsaufforderung (gerichtlich)",
+        "nl": "bevel tot betaling",
+        "ru": "требование (судебное) об уплате",
+        "uk": "вимога (судова) про сплату"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "apercibimiento",
+      "es": "con apercibimiento de",
+      "categoria": "formula",
+      "definicion": "Advertencia formal de la consecuencia que tendrá no cumplir lo que se ordena.",
+      "ejemplo": "Se le requiere para que pague, con apercibimiento de que, si no lo hace, se despachará ejecución.",
+      "traducciones": {
+        "en": "with a warning that (failing which)",
+        "fr": "sous peine de / avec l'avertissement que",
+        "de": "unter dem Hinweis / mit der Androhung, dass",
+        "nl": "onder waarschuwing dat",
+        "ru": "с предупреждением о том, что",
+        "uk": "з попередженням про те, що"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "demanda",
+      "es": "demanda",
+      "categoria": "documento",
+      "definicion": "Escrito con el que se inicia un juicio civil; quien la presenta es el demandante y contra quien se dirige, el demandado.",
+      "ejemplo": "La comunidad presentó demanda contra el propietario.",
+      "traducciones": {
+        "en": "statement of claim (lawsuit)",
+        "fr": "assignation / requête introductive d'instance",
+        "de": "Klage(schrift)",
+        "nl": "dagvaarding / verzoekschrift",
+        "ru": "исковое заявление",
+        "uk": "позовна заява"
+      },
+      "nota": "No confundir con 'denuncia' (penal).",
+      "revisado": false
+    },
+    {
+      "id": "juicio_verbal_ordinario",
+      "es": "juicio verbal / juicio ordinario",
+      "categoria": "tramite",
+      "definicion": "Procedimientos civiles: el verbal para asuntos de hasta 15.000 € y materias como desahucios; el ordinario para más de 15.000 € o cuantía indeterminable.",
+      "ejemplo": "Al oponerse al monitorio, el asunto pasa a juicio verbal.",
+      "traducciones": {
+        "en": "small-claims / fast-track procedure (juicio verbal) / ordinary civil proceedings (juicio ordinario)",
+        "fr": "procédure simplifiée (juicio verbal) / procédure ordinaire (juicio ordinario)",
+        "de": "vereinfachtes Verfahren (juicio verbal) / ordentliches Verfahren (juicio ordinario)",
+        "nl": "vereenvoudigde procedure (juicio verbal) / gewone procedure (juicio ordinario)",
+        "ru": "упрощённое производство (juicio verbal) / общее исковое производство (juicio ordinario)",
+        "uk": "спрощене провадження (juicio verbal) / загальне позовне провадження (juicio ordinario)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "monitorio",
+      "es": "proceso monitorio",
+      "categoria": "tramite",
+      "definicion": "Procedimiento rápido para reclamar deudas de dinero documentadas: el deudor tiene 20 días hábiles para pagar u oponerse; si no hace nada, se le puede embargar.",
+      "ejemplo": "La comunidad le reclama las cuotas por un monitorio.",
+      "traducciones": {
+        "en": "order for payment procedure (proceso monitorio)",
+        "fr": "procédure d'injonction de payer",
+        "de": "Mahnverfahren",
+        "nl": "betalingsbevelprocedure",
+        "ru": "приказное производство (взыскание долга)",
+        "uk": "наказне провадження (стягнення боргу)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "despachar_ejecucion",
+      "es": "despachar ejecución",
+      "categoria": "formula",
+      "definicion": "Orden judicial que inicia el cobro forzoso de una deuda, normalmente mediante embargo de bienes.",
+      "ejemplo": "Si no paga ni se opone, se despachará ejecución contra sus bienes.",
+      "traducciones": {
+        "en": "to issue an enforcement order",
+        "fr": "ordonner l'exécution forcée",
+        "de": "die Zwangsvollstreckung anordnen",
+        "nl": "de tenuitvoerlegging gelasten",
+        "ru": "возбудить исполнительное производство",
+        "uk": "відкрити виконавче провадження"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "desahucio",
+      "es": "desahucio",
+      "categoria": "tramite",
+      "definicion": "Juicio para recuperar la posesión de una vivienda, normalmente por impago del alquiler o fin del contrato.",
+      "ejemplo": "Ha recibido una demanda de desahucio por falta de pago.",
+      "traducciones": {
+        "en": "eviction proceedings",
+        "fr": "procédure d'expulsion",
+        "de": "Räumungsklage",
+        "nl": "ontruimingsprocedure",
+        "ru": "выселение (иск о выселении)",
+        "uk": "виселення (позов про виселення)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "rebeldia",
+      "es": "rebeldía (procesal)",
+      "categoria": "concepto",
+      "definicion": "Situación del demandado que no comparece en el procedimiento; el juicio continúa sin él.",
+      "ejemplo": "Si no se persona, será declarado en rebeldía.",
+      "traducciones": {
+        "en": "default (failure to appear)",
+        "fr": "défaut (procédure par défaut)",
+        "de": "Säumnis",
+        "nl": "verstek",
+        "ru": "неявка ответчика (заочное производство)",
+        "uk": "неявка відповідача (заочний розгляд)"
+      },
+      "nota": "Falso amigo: no es 'rebellion' ni 'бунт'.",
+      "revisado": false
+    },
+    {
+      "id": "abogado_procurador",
+      "es": "abogado / procurador",
+      "categoria": "persona",
+      "definicion": "Abogado: defiende y firma los escritos. Procurador: representa a la parte ante el juzgado y recibe las notificaciones.",
+      "ejemplo": "Para oponerse a más de 2.000 € necesita abogado y procurador.",
+      "traducciones": {
+        "en": "lawyer (abogado) / court representative (procurador)",
+        "fr": "avocat / représentant en justice (procurador)",
+        "de": "Rechtsanwalt / Prozessvertreter (procurador)",
+        "nl": "advocaat / procesvertegenwoordiger (procurador)",
+        "ru": "адвокат / процессуальный представитель (procurador)",
+        "uk": "адвокат / процесуальний представник (procurador)"
+      },
+      "nota": "El procurador no tiene equivalente exacto en la mayoría de países: traducción descriptiva.",
+      "revisado": false
+    },
+    {
+      "id": "asistencia_juridica_gratuita",
+      "es": "asistencia jurídica gratuita (justicia gratuita)",
+      "categoria": "tramite",
+      "definicion": "Derecho a abogado y procurador de oficio sin coste y a otras exenciones para personas con ingresos insuficientes, también extranjeros que estén en España.",
+      "ejemplo": "Pida la justicia gratuita en el Servicio de Orientación Jurídica.",
+      "traducciones": {
+        "en": "legal aid",
+        "fr": "aide juridictionnelle",
+        "de": "Prozesskostenhilfe",
+        "nl": "gefinancierde rechtsbijstand (pro deo)",
+        "ru": "бесплатная юридическая помощь",
+        "uk": "безоплатна правова допомога"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "masc_mediacion",
+      "es": "MASC / mediación",
+      "categoria": "sigla",
+      "definicion": "Medios adecuados de solución de controversias (mediación, conciliación, negociación…); desde 2025 son requisito previo para la mayoría de demandas civiles.",
+      "ejemplo": "Antes de demandar, la comunidad le ha invitado a una mediación.",
+      "traducciones": {
+        "en": "ADR (alternative dispute resolution) / mediation",
+        "fr": "MARD (modes alternatifs de règlement des différends) / médiation",
+        "de": "außergerichtliche Streitbeilegung / Mediation",
+        "nl": "alternatieve geschillenbeslechting / mediation",
+        "ru": "альтернативное урегулирование споров / медиация",
+        "uk": "альтернативне вирішення спорів / медіація"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "apostilla",
+      "es": "apostilla de La Haya",
+      "categoria": "documento",
+      "definicion": "Certificado que pone la autoridad del país que emitió un documento público para que sea válido en otro país del Convenio de La Haya de 1961.",
+      "ejemplo": "La partida de nacimiento debe llevar la apostilla de Ucrania.",
+      "traducciones": {
+        "en": "Hague apostille",
+        "fr": "apostille de La Haye",
+        "de": "Apostille (Haager Übereinkommen)",
+        "nl": "apostille (Haags Verdrag)",
+        "ru": "апостиль",
+        "uk": "апостиль"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "legalizacion",
+      "es": "legalización (diplomática o consular)",
+      "categoria": "tramite",
+      "definicion": "Cadena de autenticaciones (ministerio del país de origen y consulado) para documentos de países que no son parte del Convenio de La Haya.",
+      "ejemplo": "Como ese país no firmó el Convenio, el documento necesita legalización consular.",
+      "traducciones": {
+        "en": "consular (diplomatic) legalisation",
+        "fr": "légalisation consulaire",
+        "de": "Legalisation (konsularische)",
+        "nl": "legalisatie (consulaire)",
+        "ru": "консульская легализация",
+        "uk": "консульська легалізація"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "traduccion_jurada",
+      "es": "traducción jurada / traductor-intérprete jurado",
+      "categoria": "documento",
+      "definicion": "Traducción oficial firmada y sellada por un traductor-intérprete jurado nombrado por el Ministerio de Asuntos Exteriores, que certifica su fidelidad.",
+      "ejemplo": "El notario pide traducción jurada del certificado de matrimonio.",
+      "traducciones": {
+        "en": "sworn (certified) translation / sworn translator",
+        "fr": "traduction assermentée / traducteur assermenté",
+        "de": "beglaubigte Übersetzung / vereidigter Übersetzer",
+        "nl": "beëdigde vertaling / beëdigd vertaler",
+        "ru": "официальный (присяжный) перевод / присяжный переводчик",
+        "uk": "офіційний (присяжний) переклад / присяжний перекладач"
+      },
+      "nota": "El acompañante no puede hacer traducciones juradas salvo que tenga ese nombramiento.",
+      "revisado": false
+    },
+    {
+      "id": "interprete_designado",
+      "es": "intérprete designado por el otorgante",
+      "categoria": "persona",
+      "definicion": "Persona elegida por el otorgante que no conoce suficientemente el idioma de la escritura; traduce, declara la conformidad de la traducción y firma la escritura.",
+      "ejemplo": "Interviene como intérprete, designado por la compareciente, don…",
+      "traducciones": {
+        "en": "interpreter appointed by the party (signs the deed)",
+        "fr": "interprète désigné par le comparant",
+        "de": "vom Beteiligten benannte(r) Dolmetscher(in)",
+        "nl": "door de verschijnende partij aangewezen tolk",
+        "ru": "переводчик, назначенный стороной (подписывает акт)",
+        "uk": "перекладач, призначений стороною (підписує акт)"
+      },
+      "nota": "Distinto del acompañante: asume responsabilidad y su firma consta en la escritura.",
+      "revisado": false
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "unidad": "10",
+  "terminos": [
+    {
+      "id": "titular",
+      "es": "titular (de una cuenta)",
+      "categoria": "persona",
+      "definicion": "Persona dueña de la cuenta. Puede haber varios titulares (cotitulares).",
+      "ejemplo": "La cuenta tiene dos titulares con disposición indistinta.",
+      "traducciones": {
+        "en": "account holder",
+        "fr": "titulaire du compte",
+        "de": "Kontoinhaber",
+        "nl": "rekeninghouder",
+        "ru": "владелец счёта",
+        "uk": "власник рахунку"
+      },
+      "nota": "No confundir con el «autorizado», que puede operar pero no es dueño.",
+      "revisado": false
+    },
+    {
+      "id": "autorizado",
+      "es": "autorizado (en una cuenta)",
+      "categoria": "persona",
+      "definicion": "Persona a la que el titular permite operar en la cuenta sin ser dueña del dinero.",
+      "ejemplo": "Su hija figura como autorizada, no como titular.",
+      "traducciones": {
+        "en": "authorised signatory (on the account)",
+        "fr": "mandataire / procuration sur le compte",
+        "de": "Verfügungsberechtigter (Kontovollmacht)",
+        "nl": "gemachtigde",
+        "ru": "доверенное лицо по счёту",
+        "uk": "довірена особа за рахунком"
+      },
+      "nota": "Al fallecer el titular, el autorizado pierde el acceso a la cuenta.",
+      "revisado": false
+    },
+    {
+      "id": "cuenta_indistinta",
+      "es": "cuenta indistinta / cuenta mancomunada",
+      "categoria": "concepto",
+      "definicion": "Indistinta: cualquier titular puede operar solo. Mancomunada: hace falta la firma de todos.",
+      "ejemplo": "Para retirar dinero de una cuenta mancomunada firman los dos titulares.",
+      "traducciones": {
+        "en": "joint account (either to sign) / joint account (all to sign)",
+        "fr": "compte joint / compte en indivision",
+        "de": "Oder-Konto / Und-Konto",
+        "nl": "en/of-rekening / en-rekening",
+        "ru": "совместный счёт (с раздельным / совместным распоряжением)",
+        "uk": "спільний рахунок (з окремим / спільним розпорядженням)"
+      },
+      "nota": "En inglés ambas son «joint account»: hay que precisar quién puede firmar.",
+      "revisado": false
+    },
+    {
+      "id": "cuenta_pago_basica",
+      "es": "cuenta de pago básica",
+      "categoria": "documento",
+      "definicion": "Cuenta con servicios esenciales que los bancos están obligados a ofrecer a residentes legales en la UE y a otros colectivos, con comisiones limitadas.",
+      "ejemplo": "Si el banco deniega la cuenta de pago básica, debe explicar los motivos por escrito en 10 días hábiles.",
+      "traducciones": {
+        "en": "basic payment account",
+        "fr": "compte de paiement de base",
+        "de": "Basiskonto",
+        "nl": "basisbetaalrekening",
+        "ru": "базовый платёжный счёт",
+        "uk": "базовий платіжний рахунок"
+      },
+      "nota": "Regulada por el Real Decreto-ley 19/2017.",
+      "revisado": false
+    },
+    {
+      "id": "certificado_no_residencia",
+      "es": "certificado de no residencia",
+      "categoria": "documento",
+      "definicion": "Documento que acredita ante el banco que el cliente no reside en España, para abrir o mantener una cuenta de no residente.",
+      "ejemplo": "Para la cuenta de no residente necesitamos su certificado de no residencia actualizado.",
+      "traducciones": {
+        "en": "non-residence certificate",
+        "fr": "certificat de non-résidence",
+        "de": "Bescheinigung über die Nichtansässigkeit",
+        "nl": "verklaring van niet-ingezetenschap",
+        "ru": "справка о статусе нерезидента",
+        "uk": "довідка про статус нерезидента"
+      },
+      "nota": "[No verificado] Organismo emisor y periodicidad de renovación.",
+      "revisado": false
+    },
+    {
+      "id": "origen_fondos",
+      "es": "origen de los fondos",
+      "categoria": "concepto",
+      "definicion": "Procedencia del dinero que el cliente ingresa (pensión, venta de un inmueble, herencia…). El banco está obligado a preguntarlo.",
+      "ejemplo": "Indique el origen de los fondos del primer ingreso.",
+      "traducciones": {
+        "en": "source of funds",
+        "fr": "origine des fonds",
+        "de": "Mittelherkunft",
+        "nl": "herkomst van de middelen",
+        "ru": "происхождение средств",
+        "uk": "походження коштів"
+      },
+      "nota": "No es una acusación: lo exige la ley de prevención del blanqueo.",
+      "revisado": false
+    },
+    {
+      "id": "diligencia_debida",
+      "es": "diligencia debida / conocimiento del cliente (KYC)",
+      "categoria": "tramite",
+      "definicion": "Conjunto de comprobaciones que el banco hace sobre la identidad, la actividad y el dinero del cliente.",
+      "ejemplo": "Debe actualizar sus datos de diligencia debida o la cuenta podrá quedar limitada.",
+      "traducciones": {
+        "en": "customer due diligence (KYC)",
+        "fr": "obligation de vigilance / connaissance du client (KYC)",
+        "de": "Sorgfaltspflichten / Kundenidentifizierung (KYC)",
+        "nl": "cliëntenonderzoek (KYC)",
+        "ru": "проверка клиента (KYC, надлежащая проверка)",
+        "uk": "перевірка клієнта (KYC, належна перевірка)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "prp",
+      "es": "persona con responsabilidad pública (PRP)",
+      "categoria": "persona",
+      "definicion": "Persona que ocupa o ha ocupado un cargo público relevante, o su familiar o allegado; el banco le aplica controles reforzados.",
+      "ejemplo": "¿Es usted persona con responsabilidad pública?",
+      "traducciones": {
+        "en": "politically exposed person (PEP)",
+        "fr": "personne politiquement exposée (PPE)",
+        "de": "politisch exponierte Person (PEP)",
+        "nl": "politiek prominente persoon (PEP)",
+        "ru": "публичное должностное лицо (ПДЛ)",
+        "uk": "політично значуща особа (ПЗО)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "iban",
+      "es": "IBAN / BIC",
+      "categoria": "sigla",
+      "definicion": "IBAN: número internacional de cuenta (en España, ES + 22 cifras). BIC o SWIFT: código del banco.",
+      "ejemplo": "Indique el IBAN de la cuenta en la que quiere domiciliar los recibos.",
+      "traducciones": {
+        "en": "IBAN / BIC (SWIFT code)",
+        "fr": "IBAN / BIC",
+        "de": "IBAN / BIC",
+        "nl": "IBAN / BIC",
+        "ru": "IBAN / BIC (SWIFT-код)",
+        "uk": "IBAN / BIC (SWIFT-код)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "transferencia",
+      "es": "transferencia (SEPA / inmediata)",
+      "categoria": "tramite",
+      "definicion": "Envío de dinero de una cuenta a otra. SEPA: en euros dentro de la zona SEPA; inmediata: llega en segundos.",
+      "ejemplo": "He ordenado una transferencia inmediata a favor del propietario.",
+      "traducciones": {
+        "en": "bank transfer (SEPA / instant)",
+        "fr": "virement (SEPA / instantané)",
+        "de": "Überweisung (SEPA / Echtzeit)",
+        "nl": "overboeking (SEPA / instant)",
+        "ru": "банковский перевод (SEPA / мгновенный)",
+        "uk": "банківський переказ (SEPA / миттєвий)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "domiciliacion",
+      "es": "domiciliación (adeudo directo)",
+      "categoria": "tramite",
+      "definicion": "Autorización para que una empresa cobre sus recibos directamente de la cuenta del cliente.",
+      "ejemplo": "Tiene domiciliados la luz, el agua y el IBI.",
+      "traducciones": {
+        "en": "direct debit",
+        "fr": "prélèvement (domiciliation)",
+        "de": "Lastschrift (Einzugsermächtigung)",
+        "nl": "automatische incasso",
+        "ru": "автоплатёж (прямое дебетование)",
+        "uk": "автоплатіж (пряме дебетування)"
+      },
+      "nota": "No tiene relación con el «domicilio» del cliente.",
+      "revisado": false
+    },
+    {
+      "id": "devolucion_recibo",
+      "es": "devolución de un recibo",
+      "categoria": "tramite",
+      "definicion": "Petición al banco para que anule el cargo de un recibo domiciliado. Si estaba autorizado, hay 8 semanas.",
+      "ejemplo": "Puede solicitar la devolución del recibo desde la app.",
+      "traducciones": {
+        "en": "direct debit refund",
+        "fr": "remboursement d'un prélèvement",
+        "de": "Rückbuchung einer Lastschrift",
+        "nl": "terugboeking van een incasso",
+        "ru": "возврат автоплатежа",
+        "uk": "повернення автоплатежу"
+      },
+      "nota": "Para cargos no autorizados el plazo es de hasta 13 meses.",
+      "revisado": false
+    },
+    {
+      "id": "comision",
+      "es": "comisión (bancaria)",
+      "categoria": "concepto",
+      "definicion": "Cantidad que cobra el banco por un servicio: mantenimiento, transferencia, tarjeta, descubierto…",
+      "ejemplo": "Le han cobrado una comisión de mantenimiento trimestral.",
+      "traducciones": {
+        "en": "bank fee / charge",
+        "fr": "frais bancaires / commission",
+        "de": "Bankgebühr / Entgelt",
+        "nl": "bankkosten / provisie",
+        "ru": "банковская комиссия",
+        "uk": "банківська комісія"
+      },
+      "nota": "En inglés «commission» suele ser la de un intermediario; aquí es «fee».",
+      "revisado": false
+    },
+    {
+      "id": "tarjeta_credito_debito",
+      "es": "tarjeta de débito / de crédito",
+      "categoria": "documento",
+      "definicion": "Débito: el pago se carga al momento en la cuenta. Crédito: el banco adelanta el dinero y se paga a fin de mes o a plazos con intereses.",
+      "ejemplo": "Con la tarjeta de crédito en modalidad de pago aplazado pagará intereses.",
+      "traducciones": {
+        "en": "debit card / credit card",
+        "fr": "carte de débit / carte de crédit",
+        "de": "Debitkarte / Kreditkarte",
+        "nl": "betaalpas / creditcard",
+        "ru": "дебетовая / кредитная карта",
+        "uk": "дебетова / кредитна картка"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "autenticacion_reforzada",
+      "es": "autenticación reforzada (firma con código SMS / app)",
+      "categoria": "concepto",
+      "definicion": "Doble verificación obligatoria para pagos y operaciones a distancia, con un código o una confirmación en el móvil.",
+      "ejemplo": "Introduzca el código que le hemos enviado por SMS para firmar la operación.",
+      "traducciones": {
+        "en": "strong customer authentication (one-time passcode)",
+        "fr": "authentification forte (code à usage unique)",
+        "de": "starke Kundenauthentifizierung (TAN)",
+        "nl": "sterke klantauthenticatie (verificatiecode)",
+        "ru": "усиленная аутентификация (одноразовый код)",
+        "uk": "посилена автентифікація (одноразовий код)"
+      },
+      "nota": "El acompañante nunca debe conocer ni teclear estos códigos.",
+      "revisado": false
+    },
+    {
+      "id": "tin",
+      "es": "TIN (tipo de interés nominal)",
+      "categoria": "sigla",
+      "definicion": "Precio del dinero prestado, sin incluir comisiones ni otros gastos.",
+      "ejemplo": "El préstamo tiene un TIN del 2,90 % el primer año.",
+      "traducciones": {
+        "en": "nominal interest rate (borrowing rate)",
+        "fr": "taux débiteur (taux nominal)",
+        "de": "Sollzins (Nominalzins)",
+        "nl": "debetrentevoet (nominale rente)",
+        "ru": "номинальная процентная ставка",
+        "uk": "номінальна процентна ставка"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "tae",
+      "es": "TAE (tasa anual equivalente)",
+      "categoria": "sigla",
+      "definicion": "Coste total anual del préstamo, con intereses y gastos incluidos. Sirve para comparar ofertas.",
+      "ejemplo": "Compare siempre la TAE, no solo el tipo de interés.",
+      "traducciones": {
+        "en": "APR (annual percentage rate)",
+        "fr": "TAEG (taux annuel effectif global)",
+        "de": "effektiver Jahreszins",
+        "nl": "jaarlijks kostenpercentage (JKP)",
+        "ru": "полная стоимость кредита (эффективная годовая ставка)",
+        "uk": "реальна річна процентна ставка"
+      },
+      "nota": "No comparar el TIN de un banco con la TAE de otro.",
+      "revisado": false
+    },
+    {
+      "id": "euribor_diferencial",
+      "es": "Euríbor + diferencial",
+      "categoria": "concepto",
+      "definicion": "En un tipo variable, índice de referencia europeo (Euríbor) más un margen fijo que añade el banco.",
+      "ejemplo": "A partir del segundo año: Euríbor a un año + 0,85 %.",
+      "traducciones": {
+        "en": "Euribor + margin",
+        "fr": "Euribor + marge",
+        "de": "Euribor + Aufschlag (Marge)",
+        "nl": "Euribor + opslag",
+        "ru": "Euribor + маржа",
+        "uk": "Euribor + маржа"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "fein",
+      "es": "FEIN (Ficha Europea de Información Normalizada)",
+      "categoria": "documento",
+      "definicion": "Documento con las condiciones personalizadas de la hipoteca; es oferta vinculante y debe entregarse al menos 10 días naturales antes de la firma.",
+      "ejemplo": "La FEIN es válida hasta el 20 de marzo.",
+      "traducciones": {
+        "en": "ESIS (European Standardised Information Sheet)",
+        "fr": "FISE (fiche d'information standardisée européenne)",
+        "de": "ESIS-Merkblatt (Europäisches Standardisiertes Merkblatt)",
+        "nl": "ESIS (Europees gestandaardiseerd informatieblad)",
+        "ru": "Европейский стандартизированный информационный лист (ESIS)",
+        "uk": "Європейський стандартизований інформаційний лист (ESIS)"
+      },
+      "nota": "Ley 5/2019, art. 14.",
+      "revisado": false
+    },
+    {
+      "id": "fiae",
+      "es": "FiAE (Ficha de Advertencias Estandarizadas)",
+      "categoria": "documento",
+      "definicion": "Documento que avisa de las cláusulas más importantes de la hipoteca: índices, suelos, vencimiento anticipado, gastos.",
+      "ejemplo": "Lea la FiAE con atención antes de ir al notario.",
+      "traducciones": {
+        "en": "standardised warnings sheet (FiAE)",
+        "fr": "fiche d'avertissements standardisés (FiAE)",
+        "de": "Standardisiertes Warnblatt (FiAE)",
+        "nl": "gestandaardiseerd waarschuwingsblad (FiAE)",
+        "ru": "лист стандартизированных предупреждений (FiAE)",
+        "uk": "лист стандартизованих попереджень (FiAE)"
+      },
+      "nota": "Documento propio de España: mantener la sigla.",
+      "revisado": false
+    },
+    {
+      "id": "acta_transparencia",
+      "es": "acta de transparencia (acta notarial previa)",
+      "categoria": "documento",
+      "definicion": "Acta del notario, anterior a la firma de la hipoteca, en la que comprueba que el cliente recibió y entendió la documentación, con un test.",
+      "ejemplo": "Tienen que comparecer ante el notario como tarde el día anterior a la firma.",
+      "traducciones": {
+        "en": "notarial pre-contract transparency record",
+        "fr": "acte notarié préalable de transparence",
+        "de": "notarielles Transparenzprotokoll (vor Vertragsunterzeichnung)",
+        "nl": "notariële transparantieakte (voorafgaand)",
+        "ru": "предварительный нотариальный акт о прозрачности",
+        "uk": "попередній нотаріальний акт про прозорість"
+      },
+      "nota": "Ley 5/2019, art. 15. Sin acta no se firma la escritura.",
+      "revisado": false
+    },
+    {
+      "id": "amortizacion_anticipada",
+      "es": "amortización anticipada (reembolso anticipado)",
+      "categoria": "tramite",
+      "definicion": "Devolver todo o parte del préstamo antes de plazo; puede tener comisión.",
+      "ejemplo": "La amortización anticipada parcial reduce la cuota o el plazo.",
+      "traducciones": {
+        "en": "early repayment",
+        "fr": "remboursement anticipé",
+        "de": "vorzeitige Rückzahlung (Sondertilgung)",
+        "nl": "vervroegde aflossing",
+        "ru": "досрочное погашение",
+        "uk": "дострокове погашення"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "vencimiento_anticipado",
+      "es": "vencimiento anticipado",
+      "categoria": "concepto",
+      "definicion": "Si se dejan de pagar cuotas, el banco puede exigir de golpe toda la deuda pendiente.",
+      "ejemplo": "El impago podrá dar lugar al vencimiento anticipado del préstamo.",
+      "traducciones": {
+        "en": "acceleration (of the loan)",
+        "fr": "déchéance du terme",
+        "de": "Fälligstellung (Kündigung des Darlehens)",
+        "nl": "opeisbaarstelling",
+        "ru": "досрочное истребование долга",
+        "uk": "дострокова вимога повернення боргу"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "bloqueo_cuenta_fallecido",
+      "es": "bloqueo de la cuenta del fallecido",
+      "categoria": "tramite",
+      "definicion": "Cuando el banco conoce el fallecimiento, bloquea la parte del titular hasta que los herederos acrediten su derecho y el pago del impuesto.",
+      "ejemplo": "Para desbloquear la cuenta necesitamos el certificado de defunción, el de últimas voluntades y la declaración de herederos o el testamento.",
+      "traducciones": {
+        "en": "freezing of the deceased's account",
+        "fr": "blocage du compte du défunt",
+        "de": "Sperrung des Kontos des Verstorbenen",
+        "nl": "blokkering van de rekening van de overledene",
+        "ru": "блокировка счёта умершего",
+        "uk": "блокування рахунку померлого"
+      },
+      "nota": "Ver unidad 08 (herencias).",
+      "revisado": false
+    },
+    {
+      "id": "poliza",
+      "es": "póliza",
+      "categoria": "documento",
+      "definicion": "Documento del contrato de seguro, con condiciones generales, particulares y, a veces, especiales.",
+      "ejemplo": "Le entregamos la póliza firmada y las condiciones generales.",
+      "traducciones": {
+        "en": "insurance policy",
+        "fr": "police d'assurance",
+        "de": "Versicherungspolice (Versicherungsschein)",
+        "nl": "polis",
+        "ru": "страховой полис",
+        "uk": "страховий поліс"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "condiciones_particulares",
+      "es": "condiciones generales / particulares",
+      "categoria": "documento",
+      "definicion": "Generales: iguales para todos los clientes del producto. Particulares: datos concretos de este contrato (quién, qué, cuánto, desde cuándo).",
+      "ejemplo": "Las carencias figuran en las condiciones particulares.",
+      "traducciones": {
+        "en": "general terms / policy schedule (specific conditions)",
+        "fr": "conditions générales / conditions particulières",
+        "de": "Allgemeine Versicherungsbedingungen / Versicherungsschein (besondere Bedingungen)",
+        "nl": "algemene voorwaarden / bijzondere voorwaarden (polisblad)",
+        "ru": "общие / индивидуальные условия",
+        "uk": "загальні / індивідуальні умови"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "clausula_limitativa",
+      "es": "cláusula limitativa",
+      "categoria": "concepto",
+      "definicion": "Cláusula que recorta los derechos del asegurado; debe destacarse y aceptarse expresamente por escrito.",
+      "ejemplo": "Firme aquí la aceptación de las cláusulas limitativas.",
+      "traducciones": {
+        "en": "limiting clause (restriction of cover)",
+        "fr": "clause limitative (de garantie)",
+        "de": "leistungsbegrenzende Klausel",
+        "nl": "beperkende clausule",
+        "ru": "ограничительное условие",
+        "uk": "обмежувальне положення"
+      },
+      "nota": "Ley 50/1980, art. 3.",
+      "revisado": false
+    },
+    {
+      "id": "tomador",
+      "es": "tomador / asegurado / beneficiario",
+      "categoria": "persona",
+      "definicion": "Tomador: quien contrata y paga. Asegurado: persona o bien expuesto al riesgo. Beneficiario: quien cobra la indemnización.",
+      "ejemplo": "El tomador es la madre; los asegurados, ella y su hijo.",
+      "traducciones": {
+        "en": "policyholder / insured person / beneficiary",
+        "fr": "souscripteur (preneur d'assurance) / assuré / bénéficiaire",
+        "de": "Versicherungsnehmer / versicherte Person / Begünstigter",
+        "nl": "verzekeringnemer / verzekerde / begunstigde",
+        "ru": "страхователь / застрахованное лицо / выгодоприобретатель",
+        "uk": "страхувальник / застрахована особа / вигодонабувач"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "prima",
+      "es": "prima (de seguro)",
+      "categoria": "concepto",
+      "definicion": "Precio que se paga por el seguro.",
+      "ejemplo": "La prima anual se paga en doce recibos mensuales.",
+      "traducciones": {
+        "en": "premium",
+        "fr": "prime (cotisation)",
+        "de": "Prämie (Versicherungsbeitrag)",
+        "nl": "premie",
+        "ru": "страховая премия (взнос)",
+        "uk": "страхова премія (внесок)"
+      },
+      "nota": "No es un premio ni una paga extra.",
+      "revisado": false
+    },
+    {
+      "id": "franquicia",
+      "es": "franquicia",
+      "categoria": "concepto",
+      "definicion": "Parte de cada daño que siempre paga el asegurado.",
+      "ejemplo": "Su seguro a todo riesgo tiene una franquicia de 300 €.",
+      "traducciones": {
+        "en": "excess (UK) / deductible (US)",
+        "fr": "franchise",
+        "de": "Selbstbeteiligung",
+        "nl": "eigen risico",
+        "ru": "франшиза",
+        "uk": "франшиза"
+      },
+      "nota": "Falso amigo en inglés: «franchise» no es esto.",
+      "revisado": false
+    },
+    {
+      "id": "copago",
+      "es": "copago",
+      "categoria": "concepto",
+      "definicion": "Cantidad que paga el asegurado por cada acto médico en algunos seguros de salud.",
+      "ejemplo": "La póliza no tiene copagos dentro del cuadro médico.",
+      "traducciones": {
+        "en": "co-payment",
+        "fr": "ticket modérateur (participation aux frais)",
+        "de": "Zuzahlung",
+        "nl": "eigen bijdrage",
+        "ru": "доплата (соплатёж)",
+        "uk": "доплата (співоплата)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "carencia",
+      "es": "carencia (periodo de carencia)",
+      "categoria": "concepto",
+      "definicion": "Tiempo desde el alta en que ciertas coberturas todavía no funcionan.",
+      "ejemplo": "La hospitalización tiene una carencia de seis meses.",
+      "traducciones": {
+        "en": "waiting period",
+        "fr": "délai de carence",
+        "de": "Wartezeit",
+        "nl": "wachttijd",
+        "ru": "период ожидания",
+        "uk": "період очікування"
+      },
+      "nota": "En un préstamo, «carencia» significa periodo sin amortizar capital.",
+      "revisado": false
+    },
+    {
+      "id": "preexistencia",
+      "es": "preexistencia (enfermedad preexistente)",
+      "categoria": "concepto",
+      "definicion": "Enfermedad o lesión que el asegurado ya tenía antes de contratar; suele quedar excluida.",
+      "ejemplo": "Quedan excluidas las preexistencias declaradas.",
+      "traducciones": {
+        "en": "pre-existing condition",
+        "fr": "maladie préexistante (antécédent)",
+        "de": "Vorerkrankung",
+        "nl": "bestaande aandoening (pre-existente)",
+        "ru": "ранее существовавшее заболевание",
+        "uk": "раніше наявне захворювання"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "cuestionario_salud",
+      "es": "cuestionario de salud (declaración del riesgo)",
+      "categoria": "documento",
+      "definicion": "Preguntas previas al contrato sobre la salud o el riesgo; ocultar información puede reducir o anular la indemnización.",
+      "ejemplo": "Responda con exactitud al cuestionario de salud.",
+      "traducciones": {
+        "en": "health questionnaire (risk declaration)",
+        "fr": "questionnaire de santé (déclaration du risque)",
+        "de": "Gesundheitsfragebogen",
+        "nl": "gezondheidsverklaring",
+        "ru": "анкета о состоянии здоровья",
+        "uk": "анкета про стан здоров'я"
+      },
+      "nota": "Ley 50/1980, art. 10.",
+      "revisado": false
+    },
+    {
+      "id": "cuadro_medico",
+      "es": "cuadro médico",
+      "categoria": "documento",
+      "definicion": "Lista de médicos y centros concertados por la aseguradora; fuera de él no hay cobertura salvo reembolso o urgencia.",
+      "ejemplo": "Este traumatólogo no está en el cuadro médico.",
+      "traducciones": {
+        "en": "list of approved providers (medical network)",
+        "fr": "réseau de soins (praticiens conventionnés)",
+        "de": "Ärzteverzeichnis (Vertragsärzte)",
+        "nl": "lijst van gecontracteerde zorgverleners",
+        "ru": "перечень медучреждений и врачей страховщика",
+        "uk": "перелік медзакладів і лікарів страховика"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "siniestro",
+      "es": "siniestro",
+      "categoria": "concepto",
+      "definicion": "Hecho cubierto que activa el seguro: accidente, robo, daños por agua, enfermedad…",
+      "ejemplo": "Debe comunicar el siniestro en un plazo de siete días.",
+      "traducciones": {
+        "en": "insured event / loss (claim)",
+        "fr": "sinistre",
+        "de": "Schadenfall (Versicherungsfall)",
+        "nl": "schadegeval",
+        "ru": "страховой случай",
+        "uk": "страховий випадок"
+      },
+      "nota": "No significa algo «siniestro».",
+      "revisado": false
+    },
+    {
+      "id": "parte",
+      "es": "dar parte / parte de siniestro",
+      "categoria": "tramite",
+      "definicion": "Comunicar el siniestro a la aseguradora (en 7 días, salvo plazo mayor en la póliza). En coche, el parte amistoso lo firman ambos conductores.",
+      "ejemplo": "Dé parte a la compañía y guarde las fotos de los daños.",
+      "traducciones": {
+        "en": "to file a claim / claim notification (accident report form)",
+        "fr": "déclarer un sinistre / constat amiable",
+        "de": "Schadenmeldung / Unfallbericht",
+        "nl": "schade melden / schadeformulier",
+        "ru": "заявить о страховом случае / европротокол",
+        "uk": "повідомити про страховий випадок / європротокол"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "peritacion",
+      "es": "peritación / perito",
+      "categoria": "tramite",
+      "definicion": "Valoración de los daños de un siniestro, hecha por un perito de la aseguradora o del asegurado.",
+      "ejemplo": "El perito vendrá el martes a valorar los daños.",
+      "traducciones": {
+        "en": "loss assessment / loss adjuster",
+        "fr": "expertise / expert",
+        "de": "Begutachtung / Gutachter (Schadensachverständiger)",
+        "nl": "expertise / schade-expert",
+        "ru": "экспертиза ущерба / эксперт-оценщик",
+        "uk": "експертиза збитків / експерт-оцінювач"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "indemnizacion",
+      "es": "indemnización (prestación)",
+      "categoria": "concepto",
+      "definicion": "Lo que paga la aseguradora tras el siniestro: dinero, reparación o servicio.",
+      "ejemplo": "La aseguradora debe pagar el importe mínimo en 40 días.",
+      "traducciones": {
+        "en": "indemnity / insurance payout",
+        "fr": "indemnisation",
+        "de": "Entschädigung (Versicherungsleistung)",
+        "nl": "schadevergoeding (uitkering)",
+        "ru": "страховое возмещение",
+        "uk": "страхове відшкодування"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "renovacion_tacita",
+      "es": "renovación tácita (prórroga) / oposición a la prórroga",
+      "categoria": "formula",
+      "definicion": "El seguro se renueva solo cada año; para no renovar, el tomador debe avisar por escrito al menos un mes antes del vencimiento.",
+      "ejemplo": "Si no desea renovar, comuníquelo por escrito con un mes de antelación.",
+      "traducciones": {
+        "en": "automatic renewal / notice of non-renewal",
+        "fr": "tacite reconduction / résiliation à échéance",
+        "de": "stillschweigende Verlängerung / Kündigung zum Ablauf",
+        "nl": "stilzwijgende verlenging / opzegging",
+        "ru": "автоматическое продление / отказ от продления",
+        "uk": "автоматичне продовження / відмова від продовження"
+      },
+      "nota": "Ley 50/1980, art. 22.",
+      "revisado": false
+    },
+    {
+      "id": "seguro_decesos",
+      "es": "seguro de decesos",
+      "categoria": "documento",
+      "definicion": "Seguro que paga el servicio funerario (entierro, incineración, a veces repatriación).",
+      "ejemplo": "Tiene un seguro de decesos con repatriación a su país.",
+      "traducciones": {
+        "en": "funeral plan insurance",
+        "fr": "assurance obsèques",
+        "de": "Sterbegeldversicherung (Bestattungsvorsorge)",
+        "nl": "uitvaartverzekering",
+        "ru": "страхование ритуальных услуг",
+        "uk": "страхування ритуальних послуг"
+      },
+      "nota": "Muy común en España y poco conocido por muchos extranjeros.",
+      "revisado": false
+    },
+    {
+      "id": "responsabilidad_civil",
+      "es": "responsabilidad civil (RC)",
+      "categoria": "concepto",
+      "definicion": "Cobertura de los daños que el asegurado causa a otras personas o a sus bienes.",
+      "ejemplo": "El seguro de hogar incluye responsabilidad civil frente a los vecinos.",
+      "traducciones": {
+        "en": "third-party liability",
+        "fr": "responsabilité civile",
+        "de": "Haftpflicht",
+        "nl": "aansprakelijkheid (WA)",
+        "ru": "гражданская ответственность",
+        "uk": "цивільна відповідальність"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "dgsfp",
+      "es": "DGSFP (Dirección General de Seguros y Fondos de Pensiones)",
+      "categoria": "institucion",
+      "definicion": "Supervisor de las aseguradoras; tiene un servicio de reclamaciones al que se acude tras reclamar a la compañía.",
+      "ejemplo": "Si la aseguradora no responde en plazo, puede reclamar ante la DGSFP.",
+      "traducciones": {
+        "en": "Spanish insurance supervisor (DGSFP)",
+        "fr": "autorité espagnole de contrôle des assurances (DGSFP)",
+        "de": "spanische Versicherungsaufsicht (DGSFP)",
+        "nl": "Spaanse verzekeringstoezichthouder (DGSFP)",
+        "ru": "Генеральное управление страхования и пенсионных фондов Испании (DGSFP)",
+        "uk": "Генеральне управління страхування та пенсійних фондів Іспанії (DGSFP)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "sac",
+      "es": "Servicio de Atención al Cliente (SAC) / Defensor de la Clientela",
+      "categoria": "institucion",
+      "definicion": "Servicio interno de un banco o aseguradora que resuelve reclamaciones; es el primer paso obligatorio antes del Banco de España o la DGSFP.",
+      "ejemplo": "Presente primero la reclamación por escrito al Servicio de Atención al Cliente.",
+      "traducciones": {
+        "en": "customer service / complaints department (customer ombudsman)",
+        "fr": "service clientèle / service réclamations (médiateur interne)",
+        "de": "Kundenbeschwerdestelle (Kundenombudsmann)",
+        "nl": "klachtenafdeling (interne ombudsman)",
+        "ru": "служба по работе с жалобами клиентов",
+        "uk": "служба розгляду скарг клієнтів"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "reclamacion_bde",
+      "es": "reclamación ante el Banco de España",
+      "categoria": "tramite",
+      "definicion": "Reclamación al supervisor bancario cuando el banco no responde en plazo o la rechaza; termina con un informe que no obliga al banco.",
+      "ejemplo": "Adjunte la respuesta del banco a su reclamación ante el Banco de España.",
+      "traducciones": {
+        "en": "complaint to the Bank of Spain",
+        "fr": "réclamation auprès de la Banque d'Espagne",
+        "de": "Beschwerde bei der Banco de España",
+        "nl": "klacht bij de Banco de España",
+        "ru": "жалоба в Банк Испании",
+        "uk": "скарга до Банку Іспанії"
+      },
+      "nota": "Plazo de resolución: 90 días naturales.",
+      "revisado": false
+    },
+    {
+      "id": "hoja_reclamaciones",
+      "es": "hoja de quejas y reclamaciones",
+      "categoria": "documento",
+      "definicion": "Formulario oficial que los comercios y empresas de Andalucía deben tener y entregar al consumidor que lo pida.",
+      "ejemplo": "Pida la hoja de quejas y reclamaciones y quédese con su ejemplar.",
+      "traducciones": {
+        "en": "official consumer complaint form (hoja de quejas y reclamaciones)",
+        "fr": "formulaire officiel de réclamation (hoja de quejas y reclamaciones)",
+        "de": "offizielles Beschwerdeformular (hoja de quejas y reclamaciones)",
+        "nl": "officieel klachtenformulier (hoja de quejas y reclamaciones)",
+        "ru": "официальный бланк жалобы потребителя (hoja de quejas y reclamaciones)",
+        "uk": "офіційний бланк скарги споживача (hoja de quejas y reclamaciones)"
+      },
+      "nota": "Formulario propio de Andalucía; mantener el nombre en español.",
+      "revisado": false
+    },
+    {
+      "id": "omic",
+      "es": "OMIC (Oficina Municipal de Información al Consumidor)",
+      "categoria": "institucion",
+      "definicion": "Oficina del ayuntamiento que informa a los consumidores, recibe reclamaciones y media con las empresas.",
+      "ejemplo": "Lleve la hoja de reclamaciones a la OMIC de Marbella.",
+      "traducciones": {
+        "en": "municipal consumer advice office (OMIC)",
+        "fr": "bureau municipal d'information des consommateurs (OMIC)",
+        "de": "städtische Verbraucherberatungsstelle (OMIC)",
+        "nl": "gemeentelijk consumentenloket (OMIC)",
+        "ru": "муниципальное бюро защиты прав потребителей (OMIC)",
+        "uk": "муніципальне бюро захисту прав споживачів (OMIC)"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "junta_arbitral",
+      "es": "Junta Arbitral de Consumo / laudo",
+      "categoria": "institucion",
+      "definicion": "Órgano que resuelve conflictos de consumo por arbitraje voluntario; su decisión (laudo) es vinculante para las partes.",
+      "ejemplo": "La empresa está adherida al Sistema Arbitral de Consumo.",
+      "traducciones": {
+        "en": "consumer arbitration board / arbitration award",
+        "fr": "commission d'arbitrage de la consommation / sentence arbitrale",
+        "de": "Verbraucherschiedsstelle / Schiedsspruch",
+        "nl": "geschillencommissie consumentenzaken / bindend advies",
+        "ru": "потребительский арбитраж / арбитражное решение",
+        "uk": "споживчий арбітраж / арбітражне рішення"
+      },
+      "nota": "Regulado por el Real Decreto 713/2024.",
+      "revisado": false
+    },
+    {
+      "id": "garantia_legal",
+      "es": "garantía legal (falta de conformidad)",
+      "categoria": "concepto",
+      "definicion": "Responsabilidad del vendedor por los defectos de un producto: 3 años desde la entrega en bienes nuevos (desde 2022).",
+      "ejemplo": "La lavadora tiene 14 meses: está dentro de la garantía legal.",
+      "traducciones": {
+        "en": "legal guarantee (lack of conformity)",
+        "fr": "garantie légale de conformité",
+        "de": "gesetzliche Gewährleistung (Vertragswidrigkeit)",
+        "nl": "wettelijke garantie (non-conformiteit)",
+        "ru": "законная гарантия (несоответствие товара)",
+        "uk": "законна гарантія (невідповідність товару)"
+      },
+      "nota": "Distinta de la garantía comercial del fabricante.",
+      "revisado": false
+    },
+    {
+      "id": "desistimiento",
+      "es": "derecho de desistimiento",
+      "categoria": "concepto",
+      "definicion": "Derecho a echarse atrás sin dar motivos en compras a distancia o fuera del establecimiento, en 14 días naturales.",
+      "ejemplo": "Puede ejercer el derecho de desistimiento hasta 14 días después de recibir el pedido.",
+      "traducciones": {
+        "en": "right of withdrawal (cooling-off period)",
+        "fr": "droit de rétractation",
+        "de": "Widerrufsrecht",
+        "nl": "herroepingsrecht (bedenktijd)",
+        "ru": "право на отказ от договора",
+        "uk": "право на відмову від договору"
+      },
+      "nota": "No se aplica a compras en tienda física (allí depende de la política del comercio).",
+      "revisado": false
+    }
+  ]
+}

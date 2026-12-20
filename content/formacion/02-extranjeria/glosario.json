@@ -1,0 +1,906 @@
+{
+  "unidad": "02",
+  "terminos": [
+    {
+      "id": "oficina_extranjeria",
+      "es": "Oficina de Extranjería",
+      "categoria": "institucion",
+      "definicion": "Oficina de la Subdelegación del Gobierno que tramita y resuelve las autorizaciones de residencia y trabajo de los extranjeros.",
+      "ejemplo": "La renovación se presenta en la Oficina de Extranjería de Málaga.",
+      "traducciones": {
+        "en": "Immigration Office (Oficina de Extranjería)",
+        "fr": "Bureau des étrangers (Oficina de Extranjería)",
+        "de": "Ausländerbehörde (Oficina de Extranjería)",
+        "nl": "Vreemdelingenkantoor (Oficina de Extranjería)",
+        "ru": "Управление по делам иностранцев (Oficina de Extranjería)",
+        "uk": "Управління у справах іноземців (Oficina de Extranjería)"
+      },
+      "nota": "No es la Policía: la Oficina resuelve; la Policía documenta (NIE, TIE, huellas).",
+      "revisado": false
+    },
+    {
+      "id": "subdelegacion_gobierno",
+      "es": "Subdelegación del Gobierno",
+      "categoria": "institucion",
+      "definicion": "Representación de la Administración General del Estado en una provincia que no es capital de comunidad autónoma. En Málaga, de ella depende la Oficina de Extranjería.",
+      "ejemplo": "Resolución de la Subdelegación del Gobierno en Málaga.",
+      "traducciones": {
+        "en": "Government Sub-Delegation in the province (Subdelegación del Gobierno)",
+        "fr": "Sous-délégation du Gouvernement dans la province (Subdelegación del Gobierno)",
+        "de": "Subdelegation der Zentralregierung in der Provinz (Subdelegación del Gobierno)",
+        "nl": "Subdelegatie van de centrale regering in de provincie (Subdelegación del Gobierno)",
+        "ru": "Субделегация центрального правительства в провинции (Subdelegación del Gobierno)",
+        "uk": "Субделегація центрального уряду в провінції (Subdelegación del Gobierno)"
+      },
+      "nota": "No confundir con la Junta de Andalucía (gobierno autonómico) ni con la Diputación.",
+      "revisado": false
+    },
+    {
+      "id": "comisaria_policia_nacional",
+      "es": "comisaría de Policía Nacional",
+      "categoria": "institucion",
+      "definicion": "Dependencia de la Policía Nacional donde se asigna el NIE, se expide el certificado de registro UE, se toman las huellas y se entrega la TIE.",
+      "ejemplo": "Tiene que pedir cita para huellas en la comisaría de Fuengirola.",
+      "traducciones": {
+        "en": "National Police station (comisaría de Policía Nacional)",
+        "fr": "commissariat de la Police nationale",
+        "de": "Wache der Nationalpolizei (comisaría de Policía Nacional)",
+        "nl": "bureau van de Nationale Politie (comisaría de Policía Nacional)",
+        "ru": "отделение Национальной полиции (comisaría)",
+        "uk": "відділок Національної поліції (comisaría)"
+      },
+      "nota": "No confundir con la Guardia Civil ni con la Policía Local, que no hacen trámites de extranjería.",
+      "revisado": false
+    },
+    {
+      "id": "cita_previa",
+      "es": "cita previa",
+      "categoria": "tramite",
+      "definicion": "Reserva obligatoria de día y hora para hacer el trámite. Se pide en la sede electrónica eligiendo provincia, oficina y trámite.",
+      "ejemplo": "Sin cita previa no le atienden en ventanilla.",
+      "traducciones": {
+        "en": "prior appointment",
+        "fr": "rendez-vous préalable",
+        "de": "Terminvereinbarung",
+        "nl": "afspraak vooraf",
+        "ru": "предварительная запись",
+        "uk": "попередній запис"
+      },
+      "nota": "Es gratuita: nadie debe cobrar por conseguir una cita.",
+      "revisado": false
+    },
+    {
+      "id": "nie",
+      "es": "Número de Identidad de Extranjero (NIE)",
+      "categoria": "sigla",
+      "definicion": "Número personal y único que identifica al extranjero en España. No es un permiso de residencia.",
+      "ejemplo": "Para firmar la escritura necesita el NIE.",
+      "traducciones": {
+        "en": "Foreigner Identity Number (NIE)",
+        "fr": "numéro d'identité d'étranger (NIE)",
+        "de": "Ausländeridentifikationsnummer (NIE)",
+        "nl": "identificatienummer voor buitenlanders (NIE)",
+        "ru": "идентификационный номер иностранца (NIE)",
+        "uk": "ідентифікаційний номер іноземця (NIE)"
+      },
+      "nota": "Error típico: creer que tener NIE equivale a ser residente.",
+      "revisado": false
+    },
+    {
+      "id": "tie",
+      "es": "Tarjeta de Identidad de Extranjero (TIE)",
+      "categoria": "documento",
+      "definicion": "Tarjeta física que identifica al extranjero y acredita su situación legal en España. Tiene la misma vigencia que la autorización que la respalda.",
+      "ejemplo": "Deberá solicitar personalmente la TIE en el plazo de un mes.",
+      "traducciones": {
+        "en": "Foreigner Identity Card (TIE)",
+        "fr": "carte d'identité d'étranger (TIE)",
+        "de": "Ausländeridentitätskarte (TIE)",
+        "nl": "identiteitskaart voor buitenlanders (TIE)",
+        "ru": "карта иностранца (TIE)",
+        "uk": "картка іноземця (TIE)"
+      },
+      "nota": "La tarjeta no es la autorización: es el documento que la acredita.",
+      "revisado": false
+    },
+    {
+      "id": "certificado_registro_ue",
+      "es": "certificado de registro de ciudadano de la Unión",
+      "categoria": "documento",
+      "definicion": "Documento que acredita que un ciudadano de la UE, del EEE o de Suiza está inscrito como residente en España. Contiene su NIE.",
+      "ejemplo": "Al inscribirse le expiden de forma inmediata el certificado de registro.",
+      "traducciones": {
+        "en": "EU citizen registration certificate",
+        "fr": "certificat d'enregistrement de citoyen de l'Union",
+        "de": "Anmeldebescheinigung für Unionsbürger (certificado de registro)",
+        "nl": "registratiecertificaat voor EU-burgers",
+        "ru": "свидетельство о регистрации гражданина ЕС",
+        "uk": "свідоцтво про реєстрацію громадянина ЄС"
+      },
+      "nota": "Coloquialmente, 'el papel verde' o 'la tarjeta verde'. No es una TIE.",
+      "revisado": false
+    },
+    {
+      "id": "tarjeta_familiar_ue",
+      "es": "tarjeta de residencia de familiar de ciudadano de la Unión",
+      "categoria": "documento",
+      "definicion": "Tarjeta para el familiar no comunitario (cónyuge, pareja registrada, hijos, ascendientes a cargo) de un ciudadano de la UE que reside en España. Vale cinco años.",
+      "ejemplo": "Amina ha solicitado la tarjeta de residencia de familiar de ciudadano de la Unión.",
+      "traducciones": {
+        "en": "residence card of a family member of a Union citizen",
+        "fr": "carte de séjour de membre de la famille d'un citoyen de l'Union",
+        "de": "Aufenthaltskarte für Familienangehörige von Unionsbürgern",
+        "nl": "verblijfskaart voor familieleden van een burger van de Unie",
+        "ru": "вид на жительство члена семьи гражданина ЕС",
+        "uk": "посвідка на проживання члена сім'ї громадянина ЄС"
+      },
+      "nota": "Desde 2025, los familiares de españoles tienen una autorización propia (arts. 93–99 del Reglamento).",
+      "revisado": false
+    },
+    {
+      "id": "acuerdo_retirada",
+      "es": "Acuerdo de Retirada",
+      "categoria": "concepto",
+      "definicion": "Tratado de salida del Reino Unido de la UE. Protege los derechos de los británicos que ya residían en España antes del fin del periodo transitorio.",
+      "ejemplo": "Como beneficiario del Acuerdo de Retirada, tiene derecho a una TIE específica.",
+      "traducciones": {
+        "en": "Withdrawal Agreement",
+        "fr": "accord de retrait",
+        "de": "Austrittsabkommen",
+        "nl": "terugtrekkingsakkoord",
+        "ru": "Соглашение о выходе (Великобритании из ЕС)",
+        "uk": "Угода про вихід (Великої Британії з ЄС)"
+      },
+      "nota": "Los británicos llegados después no son beneficiarios: aplican el régimen general.",
+      "revisado": false
+    },
+    {
+      "id": "autorizacion_residencia",
+      "es": "autorización de residencia",
+      "categoria": "concepto",
+      "definicion": "Permiso que la Administración concede a un extranjero no comunitario para vivir en España durante un tiempo y por un motivo concreto.",
+      "ejemplo": "Se le concede autorización de residencia temporal no lucrativa.",
+      "traducciones": {
+        "en": "residence authorisation / residence permit",
+        "fr": "autorisation de séjour",
+        "de": "Aufenthaltserlaubnis",
+        "nl": "verblijfsvergunning",
+        "ru": "разрешение на проживание",
+        "uk": "дозвіл на проживання"
+      },
+      "nota": "En el habla corriente, 'los papeles' o 'el permiso de residencia'.",
+      "revisado": false
+    },
+    {
+      "id": "residencia_no_lucrativa",
+      "es": "residencia temporal no lucrativa",
+      "categoria": "tramite",
+      "definicion": "Autorización para vivir en España sin trabajar, acreditando medios económicos y seguro de enfermedad. Se solicita con visado en el consulado.",
+      "ejemplo": "Los jubilados británicos llegados después del Brexit suelen pedir la residencia no lucrativa.",
+      "traducciones": {
+        "en": "non-lucrative (non-working) temporary residence",
+        "fr": "résidence temporaire non lucrative (sans activité professionnelle)",
+        "de": "nicht erwerbstätiger befristeter Aufenthalt (residencia no lucrativa)",
+        "nl": "tijdelijk verblijf zonder arbeid (residencia no lucrativa)",
+        "ru": "временное проживание без права на работу (residencia no lucrativa)",
+        "uk": "тимчасове проживання без права на роботу (residencia no lucrativa)"
+      },
+      "nota": "'No lucrativa' no significa 'sin ánimo de lucro' (non-profit): significa 'sin trabajar'.",
+      "revisado": false
+    },
+    {
+      "id": "residencia_trabajo",
+      "es": "autorización de residencia temporal y trabajo",
+      "categoria": "tramite",
+      "definicion": "Autorización que permite vivir y trabajar en España, por cuenta ajena (con contrato) o por cuenta propia (autónomo).",
+      "ejemplo": "Ha solicitado la renovación de su autorización de residencia temporal y trabajo por cuenta ajena.",
+      "traducciones": {
+        "en": "temporary residence and work authorisation",
+        "fr": "autorisation de séjour temporaire et de travail",
+        "de": "befristete Aufenthalts- und Arbeitserlaubnis",
+        "nl": "tijdelijke verblijfs- en werkvergunning",
+        "ru": "разрешение на временное проживание и работу",
+        "uk": "дозвіл на тимчасове проживання та роботу"
+      },
+      "nota": "'Por cuenta ajena' = asalariado; 'por cuenta propia' = autónomo.",
+      "revisado": false
+    },
+    {
+      "id": "arraigo",
+      "es": "arraigo",
+      "categoria": "concepto",
+      "definicion": "Vía para obtener residencia por circunstancias excepcionales de quien ya está en España y tiene vínculos (laborales, sociales, familiares, formativos). Hay cinco tipos.",
+      "ejemplo": "Lleva más de dos años en España y ha presentado un arraigo sociolaboral.",
+      "traducciones": {
+        "en": "settlement / roots-based residence (arraigo)",
+        "fr": "enracinement (arraigo)",
+        "de": "Verwurzelung (arraigo)",
+        "nl": "verankering / maatschappelijke binding (arraigo)",
+        "ru": "«укоренённость» — ВНЖ по исключительным обстоятельствам (arraigo)",
+        "uk": "«укоріненість» — посвідка за виняткових обставин (arraigo)"
+      },
+      "nota": "Término sin equivalente exacto: conviene mantener 'arraigo' y explicarlo.",
+      "revisado": false
+    },
+    {
+      "id": "reagrupacion_familiar",
+      "es": "reagrupación familiar",
+      "categoria": "tramite",
+      "definicion": "Procedimiento por el que un extranjero residente trae a España a determinados familiares.",
+      "ejemplo": "Para la reagrupación familiar debe acreditar recursos suficientes.",
+      "traducciones": {
+        "en": "family reunification",
+        "fr": "regroupement familial",
+        "de": "Familiennachzug / Familienzusammenführung",
+        "nl": "gezinshereniging",
+        "ru": "воссоединение семьи",
+        "uk": "возз'єднання сім'ї"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "residencia_larga_duracion",
+      "es": "residencia de larga duración",
+      "categoria": "tramite",
+      "definicion": "Situación que permite residir y trabajar en España indefinidamente tras cinco años de residencia legal continuada. Existe la nacional y la de larga duración-UE.",
+      "ejemplo": "Concedida la residencia de larga duración-UE, debe pedir la TIE en un mes.",
+      "traducciones": {
+        "en": "long-term residence",
+        "fr": "résidence de longue durée",
+        "de": "Daueraufenthalt (Daueraufenthalt-EU)",
+        "nl": "langdurig ingezetenschap (EU-langdurig ingezetene)",
+        "ru": "долгосрочное проживание (ПМЖ)",
+        "uk": "довгострокове проживання (ПМП)"
+      },
+      "nota": "La tarjeta se renueva periódicamente aunque la autorización sea indefinida.",
+      "revisado": false
+    },
+    {
+      "id": "proteccion_temporal",
+      "es": "protección temporal",
+      "categoria": "concepto",
+      "definicion": "Régimen excepcional de la UE para personas desplazadas por el conflicto de Ucrania, que da residencia y trabajo.",
+      "ejemplo": "Tiene la protección temporal y su tarjeta caduca el mes que viene.",
+      "traducciones": {
+        "en": "temporary protection",
+        "fr": "protection temporaire",
+        "de": "vorübergehender Schutz",
+        "nl": "tijdelijke bescherming",
+        "ru": "временная защита",
+        "uk": "тимчасовий захист"
+      },
+      "nota": "No es asilo (protección internacional) ni arraigo.",
+      "revisado": false
+    },
+    {
+      "id": "toma_huellas",
+      "es": "toma de huellas",
+      "categoria": "tramite",
+      "definicion": "Cita en comisaría en la que se toman las huellas dactilares, la foto y la firma para fabricar la TIE.",
+      "ejemplo": "Pida cita para toma de huellas en una comisaría de la provincia.",
+      "traducciones": {
+        "en": "fingerprinting appointment",
+        "fr": "prise d'empreintes digitales",
+        "de": "Abnahme der Fingerabdrücke",
+        "nl": "afname van vingerafdrukken",
+        "ru": "сдача отпечатков пальцев",
+        "uk": "здача відбитків пальців"
+      },
+      "nota": "Es el mismo acto en que se presenta la solicitud de TIE (EX-17).",
+      "revisado": false
+    },
+    {
+      "id": "recogida_tarjeta",
+      "es": "recogida de tarjeta",
+      "categoria": "tramite",
+      "definicion": "Segunda visita a la comisaría para recoger personalmente la TIE ya fabricada.",
+      "ejemplo": "En el resguardo consta la fecha a partir de la cual puede hacer la recogida de la tarjeta.",
+      "traducciones": {
+        "en": "card collection",
+        "fr": "retrait de la carte",
+        "de": "Abholung der Karte",
+        "nl": "ophalen van de kaart",
+        "ru": "получение карты",
+        "uk": "отримання картки"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "resguardo",
+      "es": "resguardo",
+      "categoria": "documento",
+      "definicion": "Papel que se entrega al presentar una solicitud y prueba que se ha presentado. A veces acredita la estancia legal mientras se tramita.",
+      "ejemplo": "Se le entregará un resguardo acreditativo de la presentación.",
+      "traducciones": {
+        "en": "receipt / proof of submission",
+        "fr": "récépissé",
+        "de": "Eingangsbestätigung / Quittung",
+        "nl": "ontvangstbewijs",
+        "ru": "расписка / квитанция о подаче",
+        "uk": "розписка / квитанція про подання"
+      },
+      "nota": "Guárdalo siempre: el cliente tiende a tirarlo.",
+      "revisado": false
+    },
+    {
+      "id": "expediente",
+      "es": "expediente",
+      "categoria": "concepto",
+      "definicion": "Conjunto de documentos de un trámite concreto, identificado con un número. Es 'el caso' del cliente.",
+      "ejemplo": "Indique el número de expediente al presentar la documentación.",
+      "traducciones": {
+        "en": "case file",
+        "fr": "dossier",
+        "de": "Akte / Vorgang",
+        "nl": "dossier",
+        "ru": "дело",
+        "uk": "справа"
+      },
+      "nota": "Falso amigo: no es 'expedient' en inglés (conveniente).",
+      "revisado": false
+    },
+    {
+      "id": "solicitud",
+      "es": "solicitud",
+      "categoria": "documento",
+      "definicion": "Petición formal a la Administración, normalmente en un modelo oficial (EX-17, EX-18...).",
+      "ejemplo": "Presentó la solicitud el 20 de noviembre.",
+      "traducciones": {
+        "en": "application",
+        "fr": "demande",
+        "de": "Antrag",
+        "nl": "aanvraag",
+        "ru": "заявление",
+        "uk": "заява"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "requerimiento",
+      "es": "requerimiento",
+      "categoria": "documento",
+      "definicion": "Escrito en el que la Administración exige al interesado que haga algo o aporte documentos, en un plazo.",
+      "ejemplo": "Le ha llegado un requerimiento de la Oficina de Extranjería.",
+      "traducciones": {
+        "en": "formal request / requirement notice",
+        "fr": "mise en demeure / demande de pièces complémentaires",
+        "de": "Aufforderung (Nachforderung von Unterlagen)",
+        "nl": "verzoek om aanvulling",
+        "ru": "требование (о предоставлении документов)",
+        "uk": "вимога (про надання документів)"
+      },
+      "nota": "No es una multa ni una denegación: es una oportunidad de corregir.",
+      "revisado": false
+    },
+    {
+      "id": "subsanar",
+      "es": "subsanar",
+      "categoria": "verbo",
+      "definicion": "Corregir un defecto o completar lo que falta en una solicitud.",
+      "ejemplo": "Se le requiere para que subsane los defectos observados.",
+      "traducciones": {
+        "en": "to remedy / to rectify",
+        "fr": "régulariser / remédier à",
+        "de": "beheben / nachreichen",
+        "nl": "herstellen / aanvullen",
+        "ru": "устранить недостатки",
+        "uk": "усунути недоліки"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "tener_por_desistido",
+      "es": "se le tendrá por desistido",
+      "categoria": "formula",
+      "definicion": "Si no hace lo que se le pide en plazo, la Administración considera que el interesado ha renunciado a su solicitud y la archiva.",
+      "ejemplo": "De no hacerlo, se le tendrá por desistido de su petición.",
+      "traducciones": {
+        "en": "your application will be deemed withdrawn",
+        "fr": "vous serez réputé(e) avoir renoncé à votre demande",
+        "de": "Ihr Antrag gilt als zurückgenommen",
+        "nl": "uw aanvraag wordt geacht te zijn ingetrokken",
+        "ru": "ваше заявление будет считаться отозванным",
+        "uk": "вашу заяву вважатимуть відкликаною"
+      },
+      "nota": "Consecuencia grave: se pierde la solicitud (y, probablemente, la tasa pagada [No verificado]).",
+      "revisado": false
+    },
+    {
+      "id": "archivo_expediente",
+      "es": "archivo del expediente",
+      "categoria": "formula",
+      "definicion": "Cierre del caso sin decidir sobre el fondo, por ejemplo por desistimiento.",
+      "ejemplo": "Se procederá al archivo de su expediente.",
+      "traducciones": {
+        "en": "closure of the case file",
+        "fr": "classement du dossier",
+        "de": "Einstellung des Verfahrens",
+        "nl": "seponering / afsluiting van het dossier",
+        "ru": "прекращение производства по делу",
+        "uk": "закриття справи"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "resolucion",
+      "es": "resolución",
+      "categoria": "documento",
+      "definicion": "Decisión formal de la Administración que pone fin a un procedimiento. Puede ser favorable o desfavorable.",
+      "ejemplo": "Ha recibido la resolución de su solicitud de arraigo.",
+      "traducciones": {
+        "en": "decision",
+        "fr": "décision",
+        "de": "Bescheid",
+        "nl": "besluit / beschikking",
+        "ru": "решение",
+        "uk": "рішення"
+      },
+      "nota": "Falso amigo: no es 'resolution' en el sentido de 'propósito'.",
+      "revisado": false
+    },
+    {
+      "id": "se_le_concede",
+      "es": "se le concede",
+      "categoria": "formula",
+      "definicion": "Fórmula de una resolución favorable: la Administración dice que sí.",
+      "ejemplo": "Se le concede autorización de residencia temporal por un año.",
+      "traducciones": {
+        "en": "you are granted",
+        "fr": "il vous est accordé",
+        "de": "Ihnen wird ... erteilt",
+        "nl": "u wordt ... verleend",
+        "ru": "вам предоставляется",
+        "uk": "вам надається"
+      },
+      "nota": "Puede haber condiciones o pasos posteriores (alta, TIE).",
+      "revisado": false
+    },
+    {
+      "id": "se_le_deniega",
+      "es": "se le deniega",
+      "categoria": "formula",
+      "definicion": "Fórmula de una resolución desfavorable: la Administración dice que no.",
+      "ejemplo": "Se le deniega la renovación por no acreditar medios económicos.",
+      "traducciones": {
+        "en": "you are refused / your application is refused",
+        "fr": "il vous est refusé / votre demande est rejetée",
+        "de": "Ihr Antrag wird abgelehnt",
+        "nl": "uw aanvraag wordt afgewezen",
+        "ru": "вам отказано",
+        "uk": "вам відмовлено"
+      },
+      "nota": "Señal para derivar a abogado: corren plazos de recurso.",
+      "revisado": false
+    },
+    {
+      "id": "estimar_desestimar",
+      "es": "estimar / desestimar",
+      "categoria": "verbo",
+      "definicion": "Decir que sí (estimar) o que no (desestimar) a una solicitud o recurso, tras estudiarlo.",
+      "ejemplo": "Transcurrido el plazo, se entenderá desestimada la solicitud.",
+      "traducciones": {
+        "en": "to uphold / to reject (dismiss)",
+        "fr": "faire droit / rejeter",
+        "de": "stattgeben / ablehnen (abweisen)",
+        "nl": "toewijzen / afwijzen",
+        "ru": "удовлетворить / отклонить",
+        "uk": "задовольнити / відхилити"
+      },
+      "nota": "No confundir con 'inadmitir' (no entrar en el fondo).",
+      "revisado": false
+    },
+    {
+      "id": "inadmitir_tramite",
+      "es": "inadmitir a trámite",
+      "categoria": "formula",
+      "definicion": "Rechazar una solicitud sin estudiar el fondo, por no cumplir un requisito básico.",
+      "ejemplo": "La solicitud se inadmitió a trámite por estar fuera de plazo.",
+      "traducciones": {
+        "en": "to declare inadmissible",
+        "fr": "déclarer irrecevable",
+        "de": "als unzulässig zurückweisen",
+        "nl": "niet-ontvankelijk verklaren",
+        "ru": "отказать в приёме к рассмотрению",
+        "uk": "відмовити в прийнятті до розгляду"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "silencio_administrativo",
+      "es": "silencio administrativo",
+      "categoria": "concepto",
+      "definicion": "Lo que la ley decide cuando la Administración no responde en plazo: positivo (se entiende que sí) o negativo (se entiende que no).",
+      "ejemplo": "En la renovación de la no lucrativa, el silencio es positivo.",
+      "traducciones": {
+        "en": "administrative silence (deemed decision)",
+        "fr": "silence de l'administration (décision implicite)",
+        "de": "Schweigen der Behörde (fiktive Entscheidung)",
+        "nl": "fictieve beschikking bij uitblijven van besluit",
+        "ru": "молчание администрации (молчаливое решение)",
+        "uk": "мовчання адміністрації (мовчазне рішення)"
+      },
+      "nota": "Varía según el trámite: no generalizar.",
+      "revisado": false
+    },
+    {
+      "id": "recurso_reposicion",
+      "es": "recurso de reposición",
+      "categoria": "tramite",
+      "definicion": "Recurso voluntario ('potestativo') ante el mismo órgano que dictó la resolución. Plazo: un mes si la resolución es expresa.",
+      "ejemplo": "Podrá interponer recurso potestativo de reposición en el plazo de un mes.",
+      "traducciones": {
+        "en": "application for reconsideration (recurso de reposición)",
+        "fr": "recours gracieux",
+        "de": "Widerspruch / Antrag auf Überprüfung (recurso de reposición)",
+        "nl": "bezwaarschrift",
+        "ru": "ходатайство о пересмотре решения (recurso de reposición)",
+        "uk": "клопотання про перегляд рішення (recurso de reposición)"
+      },
+      "nota": "Falso amigo: 'recurso' no es 'resource' ni 'ресурс'.",
+      "revisado": false
+    },
+    {
+      "id": "recurso_contencioso",
+      "es": "recurso contencioso-administrativo",
+      "categoria": "tramite",
+      "definicion": "Demanda ante los juzgados contra una decisión de la Administración. Plazo general: dos meses. Requiere abogado.",
+      "ejemplo": "O bien recurso contencioso-administrativo en el plazo de dos meses.",
+      "traducciones": {
+        "en": "judicial review / administrative appeal before the courts",
+        "fr": "recours contentieux administratif",
+        "de": "verwaltungsgerichtliche Klage",
+        "nl": "beroep bij de bestuursrechter",
+        "ru": "административный иск в суд",
+        "uk": "адміністративний позов до суду"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "fin_via_administrativa",
+      "es": "pone fin a la vía administrativa",
+      "categoria": "formula",
+      "definicion": "La decisión es la última de la Administración; contra ella solo cabe reposición o ir al juzgado.",
+      "ejemplo": "Contra la presente resolución, que pone fin a la vía administrativa...",
+      "traducciones": {
+        "en": "this decision is final at administrative level",
+        "fr": "cette décision met fin à la voie administrative",
+        "de": "dieser Bescheid ist verwaltungsintern unanfechtbar",
+        "nl": "dit besluit is in administratieve fase definitief",
+        "ru": "решение является окончательным в административном порядке",
+        "uk": "рішення є остаточним в адміністративному порядку"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "notificacion",
+      "es": "notificación",
+      "categoria": "documento",
+      "definicion": "Comunicación oficial de un acto al interesado. Desde ella empiezan a contar los plazos.",
+      "ejemplo": "El plazo se cuenta desde el día siguiente a la notificación.",
+      "traducciones": {
+        "en": "notification / service",
+        "fr": "notification",
+        "de": "Zustellung",
+        "nl": "kennisgeving / betekening",
+        "ru": "уведомление",
+        "uk": "повідомлення"
+      },
+      "nota": "Electrónica: si no se abre en diez días naturales, se entiende rechazada.",
+      "revisado": false
+    },
+    {
+      "id": "plazo_mes_entrada",
+      "es": "en el plazo de un mes desde la entrada en España",
+      "categoria": "formula",
+      "definicion": "Plazo para pedir la TIE cuando se viene con visado. Cuenta desde la fecha de entrada.",
+      "ejemplo": "En el plazo de un mes desde la entrada en España, deberá solicitar la TIE.",
+      "traducciones": {
+        "en": "within one month of entering Spain",
+        "fr": "dans un délai d'un mois à compter de l'entrée en Espagne",
+        "de": "innerhalb eines Monats nach der Einreise nach Spanien",
+        "nl": "binnen een maand na binnenkomst in Spanje",
+        "ru": "в течение одного месяца с даты въезда в Испанию",
+        "uk": "протягом одного місяця з дати в'їзду до Іспанії"
+      },
+      "nota": "Distinto de 'un mes desde la notificación'.",
+      "revisado": false
+    },
+    {
+      "id": "dias_habiles",
+      "es": "días hábiles",
+      "categoria": "concepto",
+      "definicion": "Días que cuentan en un plazo administrativo: se excluyen sábados, domingos y festivos.",
+      "ejemplo": "Tiene diez días hábiles para aportar la documentación.",
+      "traducciones": {
+        "en": "working days",
+        "fr": "jours ouvrables",
+        "de": "Werktage",
+        "nl": "werkdagen",
+        "ru": "рабочие дни",
+        "uk": "робочі дні"
+      },
+      "nota": "Los plazos en meses no se cuentan en días hábiles.",
+      "revisado": false
+    },
+    {
+      "id": "renovacion",
+      "es": "renovación",
+      "categoria": "tramite",
+      "definicion": "Solicitud de una nueva autorización al acabar la anterior. Se pide en los dos meses anteriores a la caducidad (o en los tres posteriores, con posible sanción).",
+      "ejemplo": "Presentó la renovación un mes antes de que caducara.",
+      "traducciones": {
+        "en": "renewal",
+        "fr": "renouvellement",
+        "de": "Verlängerung",
+        "nl": "verlenging",
+        "ru": "продление",
+        "uk": "продовження"
+      },
+      "nota": "No es lo mismo que la prórroga de la validez mientras se tramita.",
+      "revisado": false
+    },
+    {
+      "id": "prorroga",
+      "es": "prórroga",
+      "categoria": "concepto",
+      "definicion": "Ampliación de la validez de algo que ya existe, por ejemplo de la autorización mientras se resuelve la renovación.",
+      "ejemplo": "La presentación en plazo prorroga la validez de la autorización anterior.",
+      "traducciones": {
+        "en": "extension",
+        "fr": "prorogation",
+        "de": "Verlängerung (der Gültigkeit)",
+        "nl": "verlenging (van de geldigheid)",
+        "ru": "продление срока действия",
+        "uk": "продовження строку дії"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "duplicado",
+      "es": "duplicado de tarjeta",
+      "categoria": "tramite",
+      "definicion": "Nueva tarjeta por robo, extravío, destrucción o cambio de datos. No es una renovación: vale hasta la fecha de la anterior.",
+      "ejemplo": "Le robaron la cartera y tiene que pedir un duplicado de la TIE.",
+      "traducciones": {
+        "en": "replacement card",
+        "fr": "duplicata",
+        "de": "Ersatzkarte",
+        "nl": "duplicaat",
+        "ru": "дубликат карты",
+        "uk": "дублікат картки"
+      },
+      "nota": "En caso de robo, conviene llevar la denuncia (ver unidad 03).",
+      "revisado": false
+    },
+    {
+      "id": "tasa_790",
+      "es": "tasa (modelo 790)",
+      "categoria": "documento",
+      "definicion": "Impreso de pago de tasas. Código 012 para trámites de Policía; código 052 para autorizaciones de Extranjería.",
+      "ejemplo": "Pague la tasa 790 código 012 antes de la cita.",
+      "traducciones": {
+        "en": "fee payment form (modelo 790)",
+        "fr": "formulaire de paiement de la taxe (modelo 790)",
+        "de": "Gebührenformular (modelo 790)",
+        "nl": "betalingsformulier voor leges (modelo 790)",
+        "ru": "бланк оплаты пошлины (modelo 790)",
+        "uk": "бланк сплати збору (modelo 790)"
+      },
+      "nota": "Revisa la casilla del trámite antes de pagar.",
+      "revisado": false
+    },
+    {
+      "id": "abonar",
+      "es": "abonar",
+      "categoria": "verbo",
+      "definicion": "Pagar (en lenguaje administrativo).",
+      "ejemplo": "Deberá acreditar haber abonado la tasa.",
+      "traducciones": {
+        "en": "to pay",
+        "fr": "acquitter / régler",
+        "de": "entrichten / bezahlen",
+        "nl": "betalen / voldoen",
+        "ru": "оплатить",
+        "uk": "сплатити"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "aportar",
+      "es": "aportar",
+      "categoria": "verbo",
+      "definicion": "Entregar o presentar documentos.",
+      "ejemplo": "Aporte copia completa del pasaporte.",
+      "traducciones": {
+        "en": "to submit / to provide",
+        "fr": "fournir / produire",
+        "de": "vorlegen / einreichen",
+        "nl": "overleggen / indienen",
+        "ru": "предоставить",
+        "uk": "надати"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "comparecer_personalmente",
+      "es": "comparecer personalmente / personarse",
+      "categoria": "verbo",
+      "definicion": "Presentarse en persona ante la Administración. No vale enviar a otra persona.",
+      "ejemplo": "Deberá comparecer personalmente para la toma de huellas.",
+      "traducciones": {
+        "en": "to appear in person",
+        "fr": "se présenter en personne",
+        "de": "persönlich erscheinen",
+        "nl": "persoonlijk verschijnen",
+        "ru": "явиться лично",
+        "uk": "з'явитися особисто"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "apostilla",
+      "es": "apostilla de La Haya",
+      "categoria": "documento",
+      "definicion": "Certificación que legaliza un documento público extranjero para que tenga validez en España (Convenio de La Haya de 1961).",
+      "ejemplo": "El certificado de matrimonio debe estar apostillado.",
+      "traducciones": {
+        "en": "Hague Apostille",
+        "fr": "apostille de La Haye",
+        "de": "Haager Apostille",
+        "nl": "apostille (Verdrag van Den Haag)",
+        "ru": "гаагский апостиль",
+        "uk": "гаазький апостиль"
+      },
+      "nota": "Si el país no es parte del Convenio, se exige legalización consular.",
+      "revisado": false
+    },
+    {
+      "id": "traduccion_jurada",
+      "es": "traducción jurada",
+      "categoria": "documento",
+      "definicion": "Traducción firmada y sellada por un traductor-intérprete jurado nombrado por el Ministerio de Asuntos Exteriores. Tiene valor oficial.",
+      "ejemplo": "Aporte traducción jurada al castellano del certificado.",
+      "traducciones": {
+        "en": "sworn translation",
+        "fr": "traduction assermentée",
+        "de": "beglaubigte Übersetzung (eines vereidigten Übersetzers)",
+        "nl": "beëdigde vertaling",
+        "ru": "присяжный (официальный) перевод",
+        "uk": "присяжний (офіційний) переклад"
+      },
+      "nota": "El acompañante no puede hacer traducciones juradas.",
+      "revisado": false
+    },
+    {
+      "id": "antecedentes_penales",
+      "es": "certificado de antecedentes penales",
+      "categoria": "documento",
+      "definicion": "Documento oficial que indica si una persona tiene condenas penales. Suele pedirse del país de origen o de residencia, apostillado y traducido.",
+      "ejemplo": "Aporte certificado de antecedentes penales de los países donde residió en los últimos cinco años.",
+      "traducciones": {
+        "en": "criminal record certificate",
+        "fr": "extrait de casier judiciaire",
+        "de": "Führungszeugnis / Strafregisterauszug",
+        "nl": "verklaring omtrent het gedrag / uittreksel strafregister",
+        "ru": "справка об отсутствии (наличии) судимости",
+        "uk": "довідка про несудимість"
+      },
+      "nota": "Dato sensible: confidencialidad absoluta.",
+      "revisado": false
+    },
+    {
+      "id": "medios_economicos",
+      "es": "medios económicos suficientes",
+      "categoria": "concepto",
+      "definicion": "Dinero o ingresos que hay que acreditar para vivir sin depender de ayudas. A menudo se calculan como porcentaje del IPREM.",
+      "ejemplo": "Debe acreditar medios económicos suficientes para todo el periodo.",
+      "traducciones": {
+        "en": "sufficient financial means",
+        "fr": "ressources suffisantes",
+        "de": "ausreichende Existenzmittel",
+        "nl": "voldoende middelen van bestaan",
+        "ru": "достаточные финансовые средства",
+        "uk": "достатні фінансові засоби"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "iprem",
+      "es": "Indicador Público de Renta de Efectos Múltiples (IPREM)",
+      "categoria": "sigla",
+      "definicion": "Cifra oficial de referencia que se usa para calcular, entre otras cosas, los medios económicos exigidos en extranjería.",
+      "ejemplo": "Para la no lucrativa se exige el 400 % del IPREM mensual.",
+      "traducciones": {
+        "en": "Public Multiple-Effect Income Indicator (IPREM)",
+        "fr": "indicateur public de revenu à effets multiples (IPREM)",
+        "de": "öffentlicher Einkommensindikator (IPREM)",
+        "nl": "publieke inkomensindicator (IPREM)",
+        "ru": "публичный индикатор доходов (IPREM)",
+        "uk": "публічний індикатор доходів (IPREM)"
+      },
+      "nota": "No es el salario mínimo (SMI).",
+      "revisado": false
+    },
+    {
+      "id": "seguro_enfermedad",
+      "es": "seguro de enfermedad",
+      "categoria": "concepto",
+      "definicion": "Seguro médico público o privado que cubre la asistencia sanitaria en España. A veces se exige sin copagos ni carencias.",
+      "ejemplo": "Debe contar con un seguro de enfermedad que cubra todos los riesgos en España.",
+      "traducciones": {
+        "en": "health insurance",
+        "fr": "assurance maladie",
+        "de": "Krankenversicherung",
+        "nl": "ziektekostenverzekering",
+        "ru": "медицинская страховка",
+        "uk": "медичне страхування"
+      },
+      "nota": "'Carencia' = periodo de espera sin cobertura; 'copago' = pago parcial del asegurado.",
+      "revisado": false
+    },
+    {
+      "id": "alta_seguridad_social",
+      "es": "alta en la Seguridad Social",
+      "categoria": "tramite",
+      "definicion": "Inscripción del trabajador en la Seguridad Social, la hace normalmente el empleador. A veces condiciona la eficacia de la autorización.",
+      "ejemplo": "La eficacia queda condicionada al alta en la Seguridad Social en el plazo de un mes.",
+      "traducciones": {
+        "en": "registration with Social Security",
+        "fr": "affiliation à la Sécurité sociale",
+        "de": "Anmeldung bei der Sozialversicherung",
+        "nl": "inschrijving bij de sociale zekerheid",
+        "ru": "регистрация в системе социального страхования",
+        "uk": "реєстрація в системі соціального страхування"
+      },
+      "nota": "",
+      "revisado": false
+    },
+    {
+      "id": "interesado",
+      "es": "interesado / interesada",
+      "categoria": "persona",
+      "definicion": "La persona a la que se refiere el expediente y que tiene derechos en el procedimiento.",
+      "ejemplo": "Se notificará a la interesada en el domicilio indicado.",
+      "traducciones": {
+        "en": "the applicant / data subject / party concerned",
+        "fr": "la personne intéressée",
+        "de": "die betroffene Person / der Antragsteller",
+        "nl": "de belanghebbende",
+        "ru": "заинтересованное лицо / заявитель",
+        "uk": "заінтересована особа / заявник"
+      },
+      "nota": "No significa 'interesado' en el sentido de 'curioso'.",
+      "revisado": false
+    },
+    {
+      "id": "representante",
+      "es": "representante",
+      "categoria": "persona",
+      "definicion": "Persona autorizada formalmente para actuar en nombre del interesado. El acompañante no lo es.",
+      "ejemplo": "Datos del representante a efectos de presentación de la solicitud.",
+      "traducciones": {
+        "en": "representative",
+        "fr": "représentant",
+        "de": "Vertreter",
+        "nl": "vertegenwoordiger",
+        "ru": "представитель",
+        "uk": "представник"
+      },
+      "nota": "Para representar hace falta acreditar la representación.",
+      "revisado": false
+    }
+  ]
+}
