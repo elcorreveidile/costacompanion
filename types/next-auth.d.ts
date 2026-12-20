@@ -19,5 +19,7 @@ declare module "next-auth/jwt" {
   interface JWT {
     rol?: string;
     uid?: string;
+    /** Momento (ms) en que el superadmin verificó el segundo factor. */
+    mfaAt?: number;
   }
 }

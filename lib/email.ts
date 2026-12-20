@@ -79,6 +79,27 @@ export async function emailMagicLink(opts: {
   });
 }
 
+// ── Segundo factor (superadmin) ───────────────────────────────────────────────
+
+/**
+ * Código para confirmar el alta del segundo factor. Solo superadmin; en
+ * español. NO captura el error: la acción debe saber si no salió.
+ */
+export async function emailCodigoAlta2fa(opts: { to: string; codigo: string }) {
+  const h = escHtml(opts);
+  await sendMail({
+    from: FROM,
+    to: [opts.to],
+    subject: 'Código para activar la verificación en dos pasos',
+    html: html(`
+      <h2 style="margin:0 0 14px;font-size:20px">Activar la verificación en dos pasos</h2>
+      <p>Introduce este código en la pantalla de activación. Caduca en 15 minutos.</p>
+      <p style="font-size:28px;font-weight:700;letter-spacing:6px;margin:18px 0">${h.codigo}</p>
+      <p style="color:#999;font-size:12px;margin-top:14px">Si no lo has pedido tú, alguien conoce tu acceso: cambia tu PIN y revisa tu cuenta.</p>
+    `),
+  });
+}
+
 // ── Reservas ──────────────────────────────────────────────────────────────────
 
 export async function emailNuevaReserva(opts: {

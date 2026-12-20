@@ -2,8 +2,8 @@ import type { NextConfig } from "next";
 
 /**
  * Cabeceras de seguridad para todas las respuestas.
- * (La CSP completa queda pendiente: Stripe, Google OAuth y los scripts inline
- * de Next exigen ajustarla y probarla antes de activarla.)
+ * La Content-Security-Policy va en middleware.ts (lib/seguridad/csp.ts),
+ * porque necesita un nonce distinto en cada petición.
  */
 const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000" },

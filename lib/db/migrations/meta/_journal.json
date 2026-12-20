@@ -64,6 +64,13 @@
       "when": 1797784785417,
       "tag": "0008_seguridad",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797788906468,
+      "tag": "0009_dos_factores",
+      "breakpoints": true
     }
   ]
 }

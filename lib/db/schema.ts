@@ -6,6 +6,7 @@ import {
   text,
   boolean,
   integer,
+  bigint,
   numeric,
   timestamp,
   jsonb,
@@ -130,6 +131,12 @@ export const profiles = pgTable(
     numeroUsuario: text("numero_usuario").unique(),
     pinIntentos: integer("pin_intentos").notNull().default(0),
     pinBloqueadoHasta: timestamp("pin_bloqueado_hasta", { withTimezone: true }),
+    // Segundo factor (TOTP), obligatorio para superadmin. Secretos cifrados
+    // con AES-GCM (clave derivada de AUTH_SECRET); recuperación como hashes.
+    totpSecreto: text("totp_secreto"),
+    totpUltimoPaso: bigint("totp_ultimo_paso", { mode: "number" }),
+    totpRecuperacion: text("totp_recuperacion").array(),
+    totpPendiente: text("totp_pendiente"),
     // Antecedente de no-shows con pago en efectivo (≥2) ⇒ prepago obligatorio.
     efectivoBloqueado: boolean("efectivo_bloqueado").notNull().default(false),
     createdAt: timestamp("created_at", { withTimezone: true })
