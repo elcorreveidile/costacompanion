@@ -23,14 +23,15 @@ import { getStripe } from "@/lib/stripe";
  *
  * Requiere precios en Stripe:
  *   STRIPE_PRICE_ACOMP_SETUP  → 49 € pago único
- *   STRIPE_PRICE_ACOMP_CUOTA  → 19 €/mes recurrente (fallback: STRIPE_PRICE_ACOMP_STANDARD)
+ *   STRIPE_PRICE_ACOMP_CUOTA  → 19 €/mes recurrente (fallback: STRIPE_PRICE_ACOMP_LAUNCH, también 19 €)
+ * STRIPE_PRICE_ACOMP_STANDARD (39 €/mes) es del modelo antiguo: no se usa.
  */
 export async function iniciarCobroAcompanante(
   acompananteId: string
 ): Promise<{ error?: string; yaActivo?: boolean }> {
   const SETUP = process.env.STRIPE_PRICE_ACOMP_SETUP;
   const CUOTA =
-    process.env.STRIPE_PRICE_ACOMP_CUOTA ?? process.env.STRIPE_PRICE_ACOMP_STANDARD;
+    process.env.STRIPE_PRICE_ACOMP_CUOTA ?? process.env.STRIPE_PRICE_ACOMP_LAUNCH;
 
   if (!SETUP || !CUOTA) {
     return { error: "Precios STRIPE_PRICE_ACOMP_SETUP/CUOTA no configurados." };
