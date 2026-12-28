@@ -276,7 +276,7 @@ const es = {
         "Una sesión en vivo con la formadora, para practicar.",
         "Evaluación final y certificado propio de Costa Companion.",
         "En español, con glosarios en otros idiomas.",
-        "Empiezas sin pagar nada. Con tu primer cliente en la plataforma pagas {alta} de alta y {cuota} al mes, con el curso incluido.",
+        "Empiezas sin pagar nada. Con tu primer cliente en la plataforma pagas {alta} de alta y {cuota} al mes (IVA incluido), con el curso incluido.",
         "Es solo para acompañantes de la red; no se ofrece aparte.",
         "¿Eres bilingüe y crees que no lo necesitas? Cuéntanoslo en «Cómo entrar» y lo vemos contigo.",
       ],

@@ -275,7 +275,7 @@ const nl: Dictionary = {
         "Eén live sessie met de docente, om te oefenen.",
         "Eindbeoordeling en een eigen certificaat van Costa Companion.",
         "In het Spaans, met woordenlijsten in andere talen.",
-        "U begint zonder iets te betalen. Bij uw eerste klant op het platform betaalt u {alta} inschrijfgeld en {cuota} per maand, inclusief de cursus.",
+        "U begint zonder iets te betalen. Bij uw eerste klant op het platform betaalt u {alta} inschrijfgeld en {cuota} per maand (incl. btw), inclusief de cursus.",
         "De cursus is alleen voor begeleiders in het netwerk en wordt niet apart aangeboden.",
         "Bent u tweetalig en denkt u dat u de cursus niet nodig hebt? Laat het ons weten onder ‘Hoe u toetreedt’, dan bekijken we het samen met u.",
       ],

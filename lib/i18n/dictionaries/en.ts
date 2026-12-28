@@ -275,7 +275,7 @@ const en: Dictionary = {
         "One live session with the trainer, to practise.",
         "Final assessment and Costa Companion's own certificate.",
         "In Spanish, with glossaries in other languages.",
-        "You start without paying anything. With your first client on the platform you pay a {alta} joining fee and {cuota} a month, course included.",
+        "You start without paying anything. With your first client on the platform you pay a {alta} joining fee and {cuota} a month (VAT included), course included.",
         "It's only for companions in the network; it isn't offered separately.",
         "Are you bilingual and think you don't need it? Tell us under “How to join” and we'll look at it with you.",
       ],

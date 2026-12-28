@@ -275,7 +275,7 @@ const de: Dictionary = {
         "Eine Live-Sitzung mit der Kursleiterin zum Üben.",
         "Abschlussprüfung und eigenes Zertifikat von Costa Companion.",
         "Auf Spanisch, mit Glossaren in anderen Sprachen.",
-        "Sie starten, ohne etwas zu zahlen. Mit Ihrem ersten Kunden auf der Plattform zahlen Sie {alta} Anmeldegebühr und {cuota} im Monat, der Kurs ist inbegriffen.",
+        "Sie starten, ohne etwas zu zahlen. Mit Ihrem ersten Kunden auf der Plattform zahlen Sie {alta} Anmeldegebühr und {cuota} im Monat (inkl. MwSt.), der Kurs ist inbegriffen.",
         "Er ist nur für Sprachbegleitungen im Netzwerk und wird nicht separat angeboten.",
         "Sie sind zweisprachig und glauben, ihn nicht zu brauchen? Sagen Sie es uns unter „So werden Sie Teil“, und wir schauen es uns gemeinsam an.",
       ],

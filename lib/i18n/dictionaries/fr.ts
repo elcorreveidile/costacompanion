@@ -275,7 +275,7 @@ const fr: Dictionary = {
         "Une séance en direct avec la formatrice, pour pratiquer.",
         "Évaluation finale et certificat propre à Costa Companion.",
         "En espagnol, avec des glossaires dans d’autres langues.",
-        "Vous commencez sans rien payer. À votre premier client sur la plateforme, vous payez {alta} de frais d’inscription et {cuota} par mois, formation comprise.",
+        "Vous commencez sans rien payer. À votre premier client sur la plateforme, vous payez {alta} de frais d’inscription et {cuota} par mois (TVA comprise), formation comprise.",
         "Elle est réservée aux accompagnateurs du réseau ; elle n’est pas proposée séparément.",
         "Vous êtes bilingue et pensez ne pas en avoir besoin ? Dites-le-nous dans « Comment nous rejoindre » et nous verrons cela avec vous.",
       ],
