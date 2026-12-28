@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
     "/acompanante/formacion/**": ["./content/formacion/**/*"],
     "/admin/formacion": ["./content/formacion/**/*"],
     "/admin/formacion/**": ["./content/formacion/**/*"],
+    "/para-acompanantes/muestra": ["./content/formacion/**/*"],
     "/api/formacion/**": ["./content/formacion/**/*"],
   },
   async headers() {

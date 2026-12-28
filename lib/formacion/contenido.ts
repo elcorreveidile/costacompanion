@@ -174,3 +174,21 @@ export function rutaPdf(nombre: string): string | null {
   const p = path.join(RAIZ_PDF, `${nombre}.pdf`);
   return fs.existsSync(p) ? p : null;
 }
+
+/**
+ * Muestra pública del curso (/para-acompanantes/muestra): copia revisada de la
+ * unidad 07, sin las notas internas ni los puntos pendientes de verificar.
+ */
+export function leerMuestra(): { secciones: { titulo: string; html: string }[]; cartaHtml: string } {
+  return memoizar("muestra", () => {
+    const leer = (f: string) => fs.readFileSync(path.join(RAIZ, "muestra", f), "utf8");
+    const secciones = leer("leccion.md")
+      .split(/^## /m)
+      .slice(1)
+      .map((s) => {
+        const corte = s.indexOf("\n");
+        return { titulo: s.slice(0, corte).trim(), html: markdownAHtml(s.slice(corte)) };
+      });
+    return { secciones, cartaHtml: markdownAHtml(leer("documentos/propuesta-liquidacion.md")) };
+  });
+}
