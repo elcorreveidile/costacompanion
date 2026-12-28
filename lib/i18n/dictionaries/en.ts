@@ -165,6 +165,17 @@ const en: Dictionary = {
     ],
   },
   home: {
+    videos: {
+      reproducir: "Play",
+      reelH2: "Seven languages in twelve seconds",
+      reelTexto: "In which one is it easiest to explain what hurts, what you signed or what happened to you? That's the one that matters.",
+      reelIa: "Voices created with AI.",
+      serieH2: "The chair beside you",
+      serieTexto: "One-minute stories about what changes when someone who understands you sits down beside you. In Spanish.",
+      ep1: "Nikolai says he's fine. It isn't true, and nobody at the doctor's knows it.",
+      ep2: "Willem gets by with a little Spanish. Until he has to sign for his house.",
+      serieIa: "Animation and voices created with AI.",
+    },
     hero: {
       eyebrow: "Language accompaniment on the Costa del Sol",
       titleLine1: "By your side,",

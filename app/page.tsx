@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ScrollReveal } from '@/components/home/ScrollReveal';
+import { Video } from '@/components/Video';
 import { LocalPartnersDestacados } from '@/components/LocalPartnersDestacados';
 import {
   IconSalud, IconTramites, IconNotaria, IconPropiedad,
@@ -13,6 +14,11 @@ const SERVICIO_ICONS = [
   IconSalud, IconTramites, IconNotaria, IconPropiedad,
   IconBanca, IconTelefono, IconEntrevista, IconEspanol,
 ];
+// Serie «La silla de al lado»: los títulos de los episodios no se traducen.
+const EPISODIOS = [
+  { archivo: 'la-silla-1-bien', titulo: '1 · «Bien»', texto: 'ep1' },
+  { archivo: 'la-silla-2-un-poquito', titulo: '2 · «Un poquito»', texto: 'ep2' },
+] as const;
 const PASO_NUMS = ['01', '02', '03'];
 
 export default async function Home() {
@@ -94,6 +100,24 @@ export default async function Home() {
             <p>
               {t.problema.p2pre}
               <span className="font-medium" style={{ color: 'var(--terra)' }}>{t.problema.p2em}</span>
+            </p>
+          </div>
+        </ScrollReveal>
+      </section>
+
+      {/* ── Reel de idiomas ──────────────────────────────────────────────── */}
+      <section className="px-6 pb-20" style={{ background: 'var(--bone)' }}>
+        <ScrollReveal className="mx-auto grid max-w-3xl items-center gap-10 sm:grid-cols-[280px_1fr]">
+          <Video archivo="idiomas" titulo={t.videos.reelH2} reproducir={t.videos.reproducir} />
+          <div className="text-center sm:text-left">
+            <h2 className="font-display mb-4 text-2xl font-semibold sm:text-3xl" style={{ color: 'var(--green)' }}>
+              {t.videos.reelH2}
+            </h2>
+            <p className="text-base leading-relaxed" style={{ color: 'var(--ink)' }}>
+              {t.videos.reelTexto}
+            </p>
+            <p className="mt-4 text-xs" style={{ color: 'var(--ink)', opacity: 0.65 }}>
+              {t.videos.reelIa}
             </p>
           </div>
         </ScrollReveal>
@@ -202,6 +226,36 @@ export default async function Home() {
               </ScrollReveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ── Serie «La silla de al lado» ──────────────────────────────────── */}
+      <section id="la-silla-de-al-lado" className="scroll-mt-16 px-6 pt-20" style={{ background: 'var(--bone)' }}>
+        <div className="mx-auto max-w-5xl">
+          <ScrollReveal className="mb-12 text-center">
+            <h2 className="font-display text-3xl font-semibold sm:text-4xl" style={{ color: 'var(--green)' }}>
+              {t.videos.serieH2}
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
+              {t.videos.serieTexto}
+            </p>
+          </ScrollReveal>
+          <div className="flex flex-wrap justify-center gap-12">
+            {EPISODIOS.map((ep, i) => (
+              <ScrollReveal key={ep.archivo} delay={i * 100} className="w-full max-w-[280px]">
+                <Video archivo={ep.archivo} titulo={ep.titulo} reproducir={t.videos.reproducir} idioma="es" />
+                <h3 lang="es" className="font-display mt-5 text-lg font-medium" style={{ color: 'var(--green)' }}>
+                  {ep.titulo}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
+                  {t.videos[ep.texto]}
+                </p>
+              </ScrollReveal>
+            ))}
+          </div>
+          <p className="mt-10 text-center text-xs" style={{ color: 'var(--ink)', opacity: 0.65 }}>
+            {t.videos.serieIa}
+          </p>
         </div>
       </section>
 

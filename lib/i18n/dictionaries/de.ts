@@ -165,6 +165,17 @@ const de: Dictionary = {
     ],
   },
   home: {
+    videos: {
+      reproducir: "Abspielen",
+      reelH2: "Sieben Sprachen in zwölf Sekunden",
+      reelTexto: "In welcher können Sie am leichtesten erklären, was wehtut, was Sie unterschrieben haben oder was passiert ist? Auf diese kommt es an.",
+      reelIa: "Stimmen mit KI erstellt.",
+      serieH2: "Der Stuhl nebenan",
+      serieTexto: "Geschichten von einer Minute darüber, was sich ändert, wenn sich jemand neben Sie setzt, der Sie versteht. Auf Spanisch.",
+      ep1: "Nikolai sagt, es gehe ihm gut. Das stimmt nicht, und in der Praxis weiß es niemand.",
+      ep2: "Willem kommt mit ein bisschen Spanisch zurecht. Bis er den Kauf seines Hauses unterschreiben muss.",
+      serieIa: "Animation und Stimmen mit KI erstellt.",
+    },
     hero: {
       eyebrow: "Sprachbegleitung an der Costa del Sol",
       titleLine1: "An Ihrer Seite,",
