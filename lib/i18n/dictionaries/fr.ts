@@ -165,6 +165,17 @@ const fr: Dictionary = {
     ],
   },
   home: {
+    videos: {
+      reproducir: "Lire la vidéo",
+      reelH2: "Sept langues en douze secondes",
+      reelTexto: "Dans laquelle est-il plus facile d’expliquer où vous avez mal, ce que vous avez signé ou ce qui vous est arrivé ? C’est celle-là qui compte.",
+      reelIa: "Voix créées avec l’IA.",
+      serieH2: "La chaise d’à côté",
+      serieTexto: "Des histoires d’une minute sur ce qui change quand quelqu’un qui vous comprend s’assoit à côté de vous. En espagnol.",
+      ep1: "Nikolai dit que ça va. Ce n’est pas vrai, et personne au cabinet ne le sait.",
+      ep2: "Willem se débrouille avec un peu d’espagnol. Jusqu’au jour où il doit signer l’achat de sa maison.",
+      serieIa: "Animation et voix créées avec l’IA.",
+    },
     hero: {
       eyebrow: "Accompagnement linguistique sur la Costa del Sol",
       titleLine1: "À vos côtés,",

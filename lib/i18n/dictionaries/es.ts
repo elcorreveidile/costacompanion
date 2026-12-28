@@ -166,6 +166,17 @@ const es = {
     ],
   },
   home: {
+    videos: {
+      reproducir: "Reproducir",
+      reelH2: "Siete idiomas en doce segundos",
+      reelTexto: "¿En cuál te cuesta menos explicar qué te duele, qué has firmado o qué te ha pasado? Ese es el que importa.",
+      reelIa: "Voces creadas con IA.",
+      serieH2: "La silla de al lado",
+      serieTexto: "Historias de un minuto sobre lo que cambia cuando alguien que te entiende se sienta a tu lado.",
+      ep1: "Nikolái dice que está bien. No es verdad, y en la consulta nadie lo sabe.",
+      ep2: "Willem se apaña con un poquito de español. Hasta que tiene que firmar la compra de su casa.",
+      serieIa: "Animación y voces creadas con IA.",
+    },
     hero: {
       eyebrow: "Acompañamiento lingüístico en la Costa del Sol",
       titleLine1: "A tu lado,",

@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { FormAcompanante } from './FormAcompanante';
 import { FormListaCurso } from './FormListaCurso';
+import { Video } from '@/components/Video';
 import { BotonEnlace } from '@/components/formacion/Basicos';
 import { getI18n } from '@/lib/i18n/server';
 import { localePath } from '@/lib/i18n/config';
@@ -97,16 +98,29 @@ export default async function ParaAcompanantesPage() {
           <p className="text-sm leading-relaxed mb-6" style={{ color: 'var(--ink)', opacity: 0.72 }}>
             {t.curso.texto}
           </p>
-          <ul className="space-y-3 mb-8">
-            {t.curso.puntos.map((punto) => (
-              <li key={punto} className="flex gap-4">
-                <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: 'var(--terra)' }} />
-                <span className="text-sm leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
-                  {punto.replace('{alta}', altaDisplay).replace('{cuota}', cuotaDisplay)}
-                </span>
-              </li>
-            ))}
-          </ul>
+          <div className="mb-8 grid items-center gap-8 sm:grid-cols-[1fr_240px]">
+            <ul className="space-y-3">
+              {t.curso.puntos.map((punto) => (
+                <li key={punto} className="flex gap-4">
+                  <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: 'var(--terra)' }} />
+                  <span className="text-sm leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
+                    {punto.replace('{alta}', altaDisplay).replace('{cuota}', cuotaDisplay)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <div>
+              <Video
+                archivo="hablas-hacienda"
+                titulo="¿Hablas Hacienda?"
+                reproducir={dict.home.videos.reproducir}
+                idioma="es"
+              />
+              <p className="mt-3 text-center text-xs" style={{ color: 'var(--ink)', opacity: 0.65 }}>
+                {dict.home.videos.reelIa}
+              </p>
+            </div>
+          </div>
           <div className="mb-8">
             <BotonEnlace href={localePath(locale, '/para-acompanantes/muestra')} secundario>
               {t.curso.muestra.enlace}

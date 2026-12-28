@@ -165,6 +165,17 @@ const nl: Dictionary = {
     ],
   },
   home: {
+    videos: {
+      reproducir: "Afspelen",
+      reelH2: "Zeven talen in twaalf seconden",
+      reelTexto: "In welke taal kunt u het makkelijkst uitleggen wat pijn doet, wat u hebt getekend of wat er is gebeurd? Die taal telt.",
+      reelIa: "Stemmen gemaakt met AI.",
+      serieH2: "De stoel naast u",
+      serieTexto: "Verhalen van één minuut over wat er verandert als iemand die u begrijpt naast u komt zitten. In het Spaans.",
+      ep1: "Nikolai zegt dat het goed gaat. Dat is niet waar, en in de spreekkamer weet niemand het.",
+      ep2: "Willem redt zich met een beetje Spaans. Tot hij moet tekenen voor de koop van zijn huis.",
+      serieIa: "Animatie en stemmen gemaakt met AI.",
+    },
     hero: {
       eyebrow: "Taalbegeleiding aan de Costa del Sol",
       titleLine1: "Aan uw zijde,",
