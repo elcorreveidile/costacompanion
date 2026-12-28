@@ -1,5 +1,5 @@
 import "server-only";
-import { and, eq, isNotNull, or, sql } from "drizzle-orm";
+import { and, desc, eq, isNotNull, or, sql } from "drizzle-orm";
 import { db } from "@/lib/db";
 import {
   acompanantes,
@@ -7,8 +7,10 @@ import {
   formacionInscripciones,
   formacionProgreso,
   profiles,
+  solicitudesAcompanante,
 } from "@/lib/db/schema";
 import type { SessionUser } from "@/lib/auth/session";
+import { MARCA_LISTA_CURSO } from "./lista";
 import { faseCurso, UNIDADES, type FaseCurso } from "./logica";
 
 export type Inscripcion = typeof formacionInscripciones.$inferSelect;
@@ -186,6 +188,21 @@ export async function listarAcompanantesSinInscripcion() {
       )
     )
     .orderBy(profiles.nombre);
+}
+
+/** Personas apuntadas a la lista de espera desde /para-acompanantes#curso. */
+export async function listarListaCurso() {
+  return db
+    .select({
+      id: solicitudesAcompanante.id,
+      nombre: solicitudesAcompanante.nombre,
+      email: solicitudesAcompanante.email,
+      idiomas: solicitudesAcompanante.idiomas,
+      createdAt: solicitudesAcompanante.createdAt,
+    })
+    .from(solicitudesAcompanante)
+    .where(eq(solicitudesAcompanante.mensaje, MARCA_LISTA_CURSO))
+    .orderBy(desc(solicitudesAcompanante.createdAt));
 }
 
 export async function perfilBasico(profileId: string) {

@@ -5,7 +5,7 @@ import { revalidatePath } from "next/cache";
 import { and, eq, ne } from "drizzle-orm";
 import bcrypt from "bcryptjs";
 import { db } from "@/lib/db";
-import { profiles, acompanantes } from "@/lib/db/schema";
+import { profiles, acompanantes, solicitudesAcompanante } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
 import { zonaGestionPorKey } from "@/lib/zonas";
 
@@ -206,6 +206,14 @@ export async function toggleDestacado(
   if (!(await requireSuperadmin()).ok) return;
   await db.update(acompanantes).set({ destacado }).where(eq(acompanantes.id, id));
   revalidatePath("/admin/acompanantes");
+}
+
+/** Marca como leída (o sin leer) una candidatura llegada por la web. */
+export async function marcarCandidaturaLeida(id: string, leida: boolean): Promise<void> {
+  if (!(await requireSuperadmin()).ok) return;
+  await db.update(solicitudesAcompanante).set({ leida }).where(eq(solicitudesAcompanante.id, id));
+  revalidatePath("/admin/acompanantes");
+  revalidatePath("/admin");
 }
 
 /** Reinicia el PIN de un acompañante (genera uno nuevo) y lo devuelve. */
