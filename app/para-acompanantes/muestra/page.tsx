@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { MarcaCurso, BotonEnlace, Prose } from '@/components/formacion/Basicos';
+import { MarcaCurso, BotonEnlace, Prose, Tarjeta } from '@/components/formacion/Basicos';
 import { leerMuestra, metaUnidad } from '@/lib/formacion/contenido';
 import { getI18n } from '@/lib/i18n/server';
 import { localePath } from '@/lib/i18n/config';
@@ -27,6 +27,14 @@ const PREGUNTAS = [
     respuesta:
       'Que esa decisión es suya, con su asesor. Tú le explicas qué dice la carta, qué plazo hay y qué opciones menciona, y le ofreces pedir cita con la gestoría.',
   },
+];
+
+// PDF en public/muestra/ (npm run formacion:pdf -- muestra).
+const DOCUMENTOS = [
+  { archivo: 'modelo-030', titulo: 'Modelo 030: cambio de domicilio y datos en Hacienda' },
+  { archivo: 'propuesta-liquidacion', titulo: 'Carta de Hacienda: propuesta de liquidación' },
+  { archivo: 'solicitud-numero-seguridad-social', titulo: 'Solicitud del número de la Seguridad Social' },
+  { archivo: 'vida-laboral', titulo: 'Informe de vida laboral comentado' },
 ];
 
 function Desplegable({ titulo, abierto = false, children }: { titulo: string; abierto?: boolean; children: ReactNode }) {
@@ -98,6 +106,38 @@ export default async function MuestraPage() {
               <Desplegable key={s.titulo} titulo={s.titulo} abierto={i === 0}>
                 <Prose html={s.html} />
               </Desplegable>
+            ))}
+          </div>
+        </section>
+
+        <section id="documentos" className="scroll-mt-24">
+          <h2 className="font-display mb-2 text-2xl font-semibold" style={{ color: 'var(--green)' }}>
+            {t.documentos}
+          </h2>
+          <p className="mb-4 text-sm leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
+            {t.documentosTexto}
+          </p>
+          <div className="space-y-3">
+            {DOCUMENTOS.map((d) => (
+              <Tarjeta key={d.archivo} className="flex flex-wrap items-center justify-between gap-3">
+                <p id={d.archivo} lang="es" className="font-medium" style={{ color: 'var(--green)' }}>
+                  {d.titulo}
+                </p>
+                <div className="flex gap-2">
+                  <BotonEnlace href={`/muestra/${d.archivo}.pdf`} externo>
+                    {t.ver}
+                  </BotonEnlace>
+                  <a
+                    href={`/muestra/${d.archivo}.pdf`}
+                    download={`costacompanion-${d.archivo}.pdf`}
+                    aria-describedby={d.archivo}
+                    className="inline-flex items-center rounded-lg px-4 py-2 text-sm font-medium transition-opacity hover:opacity-85"
+                    style={{ border: '1px solid var(--green)', color: 'var(--green)' }}
+                  >
+                    {t.descargar}
+                  </a>
+                </div>
+              </Tarjeta>
             ))}
           </div>
         </section>

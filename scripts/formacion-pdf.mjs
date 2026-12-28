@@ -1,5 +1,6 @@
 // Genera los PDF del curso (documentos y ejercicios) con la marca Costa Companion.
-// Uso: npm run formacion:pdf   → content/formacion/pdf/*.pdf
+// Uso: npm run formacion:pdf              → content/formacion/pdf/*.pdf y public/muestra/*.pdf
+//      npm run formacion:pdf -- muestra   → solo los de la muestra pública
 // Requiere Playwright con Chromium (preinstalado en el entorno de desarrollo en la nube).
 import fs from "node:fs";
 import path from "node:path";
@@ -73,14 +74,29 @@ function trabajos() {
   return lista;
 }
 
-const browser = await chromium.launch();
+// Documentos de la muestra pública (/para-acompanantes/muestra) → public/muestra/*.pdf
+function trabajosMuestra() {
+  const docs = path.join(RAIZ, "muestra", "documentos");
+  const destino = path.join(process.cwd(), "public", "muestra");
+  fs.mkdirSync(destino, { recursive: true });
+  return fs.readdirSync(docs).filter((f) => f.endsWith(".md")).sort().map((f) => ({
+    nombre: f.replace(/\.md$/, ""),
+    subtitulo: "Unidad de muestra · Hacienda y Seguridad Social · Documento de formación",
+    md: fs.readFileSync(path.join(docs, f), "utf8"),
+    destino,
+  }));
+}
+
+const soloMuestra = process.argv.includes("muestra");
+// PW_CHANNEL=chrome usa el Chrome instalado en lugar del Chromium de Playwright.
+const browser = await chromium.launch({ channel: process.env.PW_CHANNEL || undefined });
 const page = await browser.newPage();
 let n = 0;
-for (const t of trabajos()) {
+for (const t of [...(soloMuestra ? [] : trabajos()), ...trabajosMuestra()]) {
   await page.setContent(html(t.nombre, t.subtitulo, t.md), { waitUntil: "networkidle", timeout: 30000 }).catch(() => {});
   await page.evaluate(() => document.fonts.ready);
   await page.pdf({
-    path: path.join(SALIDA, `${t.nombre}.pdf`),
+    path: path.join(t.destino ?? SALIDA, `${t.nombre}.pdf`),
     format: "A4",
     printBackground: true,
     displayHeaderFooter: true,
@@ -91,4 +107,4 @@ for (const t of trabajos()) {
   n++;
 }
 await browser.close();
-console.log(`${n} PDF generados en ${path.relative(process.cwd(), SALIDA)}`);
+console.log(`${n} PDF generados`);

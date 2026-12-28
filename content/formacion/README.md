@@ -34,9 +34,10 @@ sin validez oficial), `ejercicios.md`, `solucionario.md` (solo formadora),
 
 ## Muestra pública
 
-`muestra/leccion.md` y `muestra/carta.md` son una copia de la unidad 07 que se lee
+`muestra/leccion.md` y `muestra/documentos/` son una copia de la unidad 07 que se lee
 sin registro en `/para-acompanantes/muestra`. No llevan notas de la formadora ni
-puntos sin verificar. Si se corrige la unidad 07, corregir también la muestra.
+puntos sin verificar. Si se corrige la unidad 07, corregir también la muestra
+y rehacer sus PDF (`npm run formacion:pdf -- muestra`, salen en `public/muestra/`).
 
 ## Políticas de Costa Companion que el curso da por supuestas (pendientes de decidir)
 

@@ -189,6 +189,6 @@ export function leerMuestra(): { secciones: { titulo: string; html: string }[]; 
         const corte = s.indexOf("\n");
         return { titulo: s.slice(0, corte).trim(), html: markdownAHtml(s.slice(corte)) };
       });
-    return { secciones, cartaHtml: markdownAHtml(leer("carta.md")) };
+    return { secciones, cartaHtml: markdownAHtml(leer("documentos/propuesta-liquidacion.md")) };
   });
 }

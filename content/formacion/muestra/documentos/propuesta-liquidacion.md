@@ -89,7 +89,7 @@ Las alegaciones y la documentación podrán presentarse a través de la **Sede
 electrónica de la Agencia Tributaria** (sede.agenciatributaria.gob.es),
  indicando el número de referencia que figura en el
 encabezamiento, o en cualquiera de los registros previstos en el artículo
-16.4 de la Ley 39/2015, de 1 de octubre .
+16.4 de la Ley 39/2015, de 1 de octubre.
 
 Si usted **está conforme** con la propuesta, **no es necesario que realice
 ninguna actuación**. Transcurrido el plazo concedido sin que se hayan
@@ -118,7 +118,7 @@ el documento de ingreso.
 
 Los datos personales recogidos se tratarán conforme al Reglamento (UE)
 2016/679 y a la Ley Orgánica 3/2018. Responsable: Agencia Estatal de
-Administración Tributaria .
+Administración Tributaria.
 
 En Marbella, a 30 de octubre de 2026.
 

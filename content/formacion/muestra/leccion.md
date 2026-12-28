@@ -280,8 +280,9 @@ SEPE · SAE · SAS · ITP · ISD (Impuesto sobre Sucesiones y Donaciones) · IBI
 
 La unidad completa trabaja con cuatro documentos recreados: el modelo 030, la
 propuesta de liquidación de Hacienda, la solicitud del número de la Seguridad
-Social y un informe de vida laboral. En esta muestra puedes leer uno: la carta
-de Hacienda que recibe Olga. La tienes más abajo, con sus claves de lectura.
+Social y un informe de vida laboral. Los tienes más abajo en PDF, con sus
+claves de lectura. La carta de Hacienda que recibe Olga puedes leerla también
+en esta misma página.
 
 ## Errores y malentendidos frecuentes
 
