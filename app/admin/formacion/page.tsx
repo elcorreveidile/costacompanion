@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { requireRole } from "@/lib/auth/session";
 import { getI18n } from "@/lib/i18n/server";
-import { localePath } from "@/lib/i18n/config";
-import { listarAcompanantesSinInscripcion, listarAlumnos, listarFormadores } from "@/lib/formacion/datos";
+import { languageName, localePath } from "@/lib/i18n/config";
+import { listarAcompanantesSinInscripcion, listarAlumnos, listarFormadores, listarListaCurso } from "@/lib/formacion/datos";
 import { asignarFormador, inscribirAlumno, marcarFormador } from "@/lib/formacion/actions";
 import { BotonEnlace, Tarjeta } from "@/components/formacion/Basicos";
 import { TablaAlumnos } from "@/components/formacion/TablaAlumnos";
@@ -16,10 +16,11 @@ export default async function AdminFormacionPage() {
   await requireRole("superadmin");
   const { locale } = await getI18n();
   const lp = (p: string) => localePath(locale, p);
-  const [alumnos, formadores, pendientes] = await Promise.all([
+  const [alumnos, formadores, pendientes, lista] = await Promise.all([
     listarAlumnos(),
     listarFormadores(),
     listarAcompanantesSinInscripcion(),
+    listarListaCurso(),
   ]);
 
   return (
@@ -114,6 +115,32 @@ export default async function AdminFormacionPage() {
           <p className="mt-3 text-xs text-(--ink)/60">
             Un acompañante también queda inscrito automáticamente la primera vez que abre Formación en su panel.
           </p>
+        </Tarjeta>
+
+        <Tarjeta>
+          <h2 className="font-display text-xl font-medium text-(--green) mb-4">Lista del curso ({lista.length})</h2>
+          {lista.length === 0 ? (
+            <p className="text-sm text-(--ink)/60">Todavía no se ha apuntado nadie desde la web.</p>
+          ) : (
+            <ul className="divide-y" style={{ borderColor: "var(--line)" }}>
+              {lista.map((p) => (
+                <li key={p.id} className="flex flex-wrap items-baseline justify-between gap-2 py-2 text-sm">
+                  <span>
+                    {p.nombre}
+                    <span className="text-(--ink)/60"> · {p.email}</span>
+                    {p.idiomas.length > 0 && (
+                      <span className="block text-xs text-(--ink)/60">
+                        {p.idiomas.map((i) => languageName(i, locale)).join(", ")}
+                      </span>
+                    )}
+                  </span>
+                  <span className="text-xs text-(--ink)/60">
+                    {p.createdAt.toLocaleDateString("es-ES", { timeZone: "Europe/Madrid" })}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
         </Tarjeta>
       </div>
     </div>

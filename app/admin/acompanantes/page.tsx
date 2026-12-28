@@ -4,6 +4,7 @@ import { db } from '@/lib/db';
 import { acompanantes as acompanantesTable, profiles } from '@/lib/db/schema';
 import { toggleActivo, toggleDestacado } from '@/lib/admin/acompanantes';
 import { activarConStripe, cancelarSuscripcionAdmin, reactivarSuscripcionAdmin } from '@/lib/admin/billing';
+import { Candidaturas } from '@/components/admin/Candidaturas';
 import { getI18n } from '@/lib/i18n/server';
 import { localePath } from '@/lib/i18n/config';
 
@@ -116,6 +117,8 @@ export default async function AdminAcompanantesPage() {
             </p>
           </div>
         )}
+
+        <Candidaturas locale={locale} />
 
         {lista.length === 0 ? (
           <div

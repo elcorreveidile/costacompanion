@@ -4,6 +4,7 @@ import { db } from "@/lib/db";
 import { profiles, reservas } from "@/lib/db/schema";
 import { getSessionUser } from "@/lib/auth/session";
 import { signOut } from "@/lib/auth/actions";
+import { contarCandidaturasSinLeer } from "@/components/admin/Candidaturas";
 import { RealtimeRefresher } from "@/components/RealtimeRefresher";
 import { getI18n } from "@/lib/i18n/server";
 import { localePath } from "@/lib/i18n/config";
@@ -40,6 +41,7 @@ export default async function AdminDashboard() {
         eq(reservas.estado, "pendiente")
       )
     );
+  const candidaturas = await contarCandidaturasSinLeer();
 
   return (
     <div className="min-h-screen bg-(--bone)">
@@ -111,6 +113,11 @@ export default async function AdminDashboard() {
             <p className="text-sm text-(--ink)/60">
               {t.dashboard.cardAcompanantesDesc}
             </p>
+            {candidaturas > 0 && (
+              <p className="mt-3 text-sm font-medium" style={{ color: 'var(--terra)' }}>
+                {candidaturas === 1 ? '1 candidatura sin leer' : `${candidaturas} candidaturas sin leer`}
+              </p>
+            )}
           </Link>
 
           <Link

@@ -1,6 +1,8 @@
 import Image from 'next/image';
 import { FormAcompanante } from './FormAcompanante';
+import { FormListaCurso } from './FormListaCurso';
 import { getI18n } from '@/lib/i18n/server';
+import { localePath } from '@/lib/i18n/config';
 
 export const metadata = {
   title: 'Para acompañantes lingüísticos | Costa Companion',
@@ -9,6 +11,10 @@ export const metadata = {
 
 const waNum = process.env.NEXT_PUBLIC_WHATSAPP ?? '';
 const waHref = waNum ? `https://wa.me/${waNum.replace(/\D/g, '')}` : '#';
+
+// Mismas variables que el panel del acompañante (/acompanante).
+const altaDisplay = process.env.NEXT_PUBLIC_PRICE_DISPLAY_ACOMP_ALTA ?? '49 €';
+const cuotaDisplay = process.env.NEXT_PUBLIC_PRICE_DISPLAY_ACOMP_CUOTA ?? '19 €';
 
 export default async function ParaAcompanantesPage() {
   const { locale, dict } = await getI18n();
@@ -80,6 +86,32 @@ export default async function ParaAcompanantesPage() {
           <p className="text-sm leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
             {t.quePedimos.texto}
           </p>
+        </section>
+
+        {/* Curso: destino del reel (/para-acompanantes#curso) */}
+        <section id="curso" className="scroll-mt-24">
+          <h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--green)' }}>
+            {t.curso.h2}
+          </h2>
+          <p className="text-sm leading-relaxed mb-6" style={{ color: 'var(--ink)', opacity: 0.72 }}>
+            {t.curso.texto}
+          </p>
+          <ul className="space-y-3 mb-8">
+            {t.curso.puntos.map((punto) => (
+              <li key={punto} className="flex gap-4">
+                <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: 'var(--terra)' }} />
+                <span className="text-sm leading-relaxed" style={{ color: 'var(--ink)', opacity: 0.72 }}>
+                  {punto.replace('{alta}', altaDisplay).replace('{cuota}', cuotaDisplay)}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <FormListaCurso
+            locale={locale}
+            t={t.curso}
+            campos={t.form}
+            privacidadHref={localePath(locale, '/legal/privacidad')}
+          />
         </section>
 
         {/* Cómo entrar */}

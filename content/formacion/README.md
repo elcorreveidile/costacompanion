@@ -1,6 +1,9 @@
 # Curso de formación de acompañantes lingüísticos
 
-Curso obligatorio para darse de alta como acompañante en Costa Companion.
+Curso para quienes entran como acompañantes en Costa Companion. No se ofrece
+aparte. Va incluido en la cuota (49 € de alta y 19 €/mes, IVA incluido), que empieza
+con el primer cliente en la plataforma. Costa Companion puede eximir a quien no lo necesite (por ejemplo,
+personas bilingües).
 Online, más una sesión en vivo con la formadora. En español, con un glosario
 en los idiomas de cada acompañante.
 
