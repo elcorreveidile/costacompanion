@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { FormAcompanante } from './FormAcompanante';
 import { FormListaCurso } from './FormListaCurso';
+import { BotonEnlace } from '@/components/formacion/Basicos';
 import { getI18n } from '@/lib/i18n/server';
 import { localePath } from '@/lib/i18n/config';
 
@@ -106,6 +107,11 @@ export default async function ParaAcompanantesPage() {
               </li>
             ))}
           </ul>
+          <div className="mb-8">
+            <BotonEnlace href={localePath(locale, '/para-acompanantes/muestra')} secundario>
+              {t.curso.muestra.enlace}
+            </BotonEnlace>
+          </div>
           <FormListaCurso
             locale={locale}
             t={t.curso}

@@ -102,3 +102,11 @@ test("contenido: cada unidad tiene sus archivos y cada documento su PDF", () => 
     assert.ok(fs.existsSync(path.join(raiz, "pdf", `${d.slice(0, 2)}-ejercicios.pdf`)), `ejercicios ${d}`);
   }
 });
+
+test("muestra pública: sin notas internas ni puntos sin verificar", () => {
+  const dir = path.join(process.cwd(), "content", "formacion", "muestra");
+  for (const f of ["leccion.md", "carta.md"]) {
+    const s = fs.readFileSync(path.join(dir, f), "utf8");
+    assert.doesNotMatch(s, /No\s+verificado|Pendiente de verificar|formadora|Puntos de\s+observación|solucionario/i, f);
+  }
+});

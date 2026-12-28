@@ -32,6 +32,12 @@ Cada unidad: `unidad.md` (contenido), `documentos/` (documentos recreados,
 sin validez oficial), `ejercicios.md`, `solucionario.md` (solo formadora),
 `glosario.json` y `test.json` (aprobado: 8/10).
 
+## Muestra pública
+
+`muestra/leccion.md` y `muestra/carta.md` son una copia de la unidad 07 que se lee
+sin registro en `/para-acompanantes/muestra`. No llevan notas de la formadora ni
+puntos sin verificar. Si se corrige la unidad 07, corregir también la muestra.
+
 ## Políticas de Costa Companion que el curso da por supuestas (pendientes de decidir)
 
 - El acompañante nunca interpreta para un detenido ni en un juicio (unidad 03).
